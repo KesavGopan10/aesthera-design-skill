@@ -1,0 +1,246 @@
+/* A stand-in for Reddit Sans, sized so that lines break the same way before it arrives. */
+@font-face {
+  font-family: "Reddit Sans fallback";
+  src: local("Arial");
+  size-adjust: 100%;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: auto; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--color-ground);
+  color: var(--color-ink);
+  font: var(--font-text-weight) var(--step-0)/var(--font-text-leading) var(--font-text);
+}
+h1, h2, h3, p, dl, dd, ol, fieldset { margin: 0; padding: 0; border: 0; }
+h1, h2 {
+  font-weight: var(--font-display-weight);
+  letter-spacing: var(--font-display-tracking);
+  line-height: var(--font-display-leading);
+  text-wrap: balance;
+}
+h1 { font-size: var(--step-4); }
+h2 { font-size: var(--step-2); }
+h3, dt { font-size: inherit; font-weight: 600; }
+p, dd { max-width: var(--measure); text-wrap: pretty; }
+button, input { font: inherit; color: inherit; }
+::selection { background: var(--color-accent); color: var(--color-on-accent); }
+
+a {
+  color: var(--color-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 4px;
+  border-radius: var(--radius-control);
+}
+.keep { white-space: nowrap; }
+
+/* A fact that is still missing. Delete the mark when the fact is in. */
+mark {
+  display: inline-block; /* moves to the next line whole */
+  background: none;
+  color: inherit;
+  border-bottom: 2px dashed var(--color-edge);
+}
+
+.wrap {
+  width: min(100% - 2 * var(--gutter), var(--page));
+  margin-inline: auto;
+}
+.defs { position: absolute; }
+
+/* Top of the page: the wall above the rail */
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0 var(--space-5);
+  padding-block: var(--space-4);
+}
+.top a { padding-block: var(--space-3); }
+.name { font-weight: 600; font-size: var(--step-1); letter-spacing: var(--font-display-tracking); }
+
+.opening { position: relative; z-index: 1; padding-block: var(--space-6) var(--space-4); } /* above the drawing, so the focus ring stays whole */
+.intro { margin-top: var(--space-5); }
+.ring { max-width: none; margin-top: var(--space-5); }
+.ring-words { display: block; max-width: var(--measure); }
+.number {
+  display: inline-block;
+  margin-top: var(--space-3);
+  font-size: clamp(2.75rem, 1.1rem + 5.3vw, 5.25rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  white-space: nowrap;
+  text-decoration: none; /* it stands on the rail instead */
+}
+.number:hover { color: var(--color-ink); }
+
+/* The handrail */
+.rail { position: relative; height: 0; overflow-x: clip; overflow-y: visible; pointer-events: none; }
+.rail svg {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 3400px;
+  height: 330px;
+  margin-left: -1700px;
+  margin-top: -30px;
+}
+.wall-above { fill: var(--color-ground); }
+.rail-wood, .rail-varnish, .rail-shadow { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.rail-wood { stroke: var(--color-accent); stroke-width: 14; }
+.rail-varnish { stroke: var(--color-varnish); stroke-width: 2.5; }
+.rail-shadow { stroke: var(--color-ink); stroke-width: 14; opacity: 0.09; }
+.bracket-arm { fill: none; stroke: var(--color-muted); stroke-width: 6; }
+.bracket-plate { fill: var(--color-muted); }
+
+/* Below the rail */
+.below { background: var(--color-surface); }
+.landings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 7.5rem;
+  padding-bottom: var(--space-9);
+}
+.choose { display: none; }
+.visit { padding-top: var(--space-8); }
+.write { padding-top: 19rem; position: relative; }
+.rail-in { display: none; }
+
+.steps { list-style: none; counter-reset: step; margin-top: var(--space-5); }
+.steps li {
+  counter-increment: step;
+  position: relative;
+  padding-left: 3rem;
+}
+.steps li + li { margin-top: var(--space-5); }
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  font-size: var(--step-2);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-muted);
+}
+
+.asked { margin-top: var(--space-5); }
+.asked div + div { margin-top: var(--space-5); }
+section[aria-labelledby="asked-title"] { margin-top: var(--space-8); }
+
+/* The form */
+#form-part > p { margin-top: var(--space-4); }
+form { margin-top: var(--space-6); }
+label, legend { display: block; padding: 0; font-weight: 600; }
+label span, legend span { font-weight: 400; }
+fieldset { min-width: 0; margin-block: var(--space-6); }
+legend { margin-bottom: var(--space-3); }
+fieldset label { font-weight: 400; }
+fieldset .field + .field { margin-top: var(--space-4); }
+input {
+  display: block;
+  width: 100%;
+  min-height: 3.5rem;
+  margin-top: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-field);
+  color: var(--color-on-field);
+  border: var(--border-width) solid var(--color-edge);
+  border-radius: var(--radius-control);
+}
+input:hover { border-color: var(--color-ink); }
+input:focus-visible { outline-offset: 2px; border-color: var(--color-ink); }
+input[aria-invalid="true"] { border-color: var(--color-danger); border-width: 3px; }
+.error { color: var(--color-danger); font-weight: 600; margin-top: var(--space-2); }
+.error:empty { display: none; }
+.hint, .unset { margin-top: var(--space-5); }
+form:not([action=""]) .unset { display: none; }
+
+.button {
+  display: inline-block;
+  min-height: 3.75rem;
+  margin-top: var(--space-5);
+  padding: 0.85rem 2rem;
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-button);
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease);
+}
+.button:hover { background: var(--color-ink); border-color: var(--color-ink); }
+.button.plain { background: transparent; color: var(--color-accent); }
+.button.plain:hover { background: var(--color-field); border-color: var(--color-ink); color: var(--color-ink); }
+.button[aria-disabled="true"] { background: var(--color-muted); border-color: var(--color-muted); cursor: progress; }
+
+.failed:empty { display: none; }
+.failed {
+  margin-top: var(--space-5);
+  padding: var(--space-4) var(--space-5);
+  background: var(--color-field);
+  border: 3px solid var(--color-danger);
+  border-radius: var(--radius-control);
+}
+.failed p + p { margin-top: var(--space-2); }
+.sent p { margin-top: var(--space-4); }
+.sent { scroll-margin-top: var(--space-8); }
+.sent:focus { outline: none; } /* a message, not a control */
+
+/* Address and hours */
+footer { background: var(--color-surface); border-top: 2px solid var(--color-line); }
+footer .wrap { padding-block: var(--space-8); }
+.facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5) 7.5rem;
+  margin-top: var(--space-5);
+}
+.facts .keep { display: inline-block; font-size: var(--step-2); font-weight: 600; line-height: 1.2; padding-block: var(--space-2); }
+.urgent { margin-top: var(--space-7); }
+
+@media (min-width: 900px) and (max-width: 1239px) {
+  .bracket-far { display: none; } /* the edge of the window would cut through it */
+}
+
+@media (max-width: 899px) {
+  .opening { padding-top: var(--space-4); }
+  .landings { display: block; padding-bottom: var(--space-8); }
+  .choose { display: flex; flex-wrap: wrap; gap: var(--space-3); max-width: none; padding-top: 3.75rem; }
+  .choose .button { margin-top: 0; padding-inline: 1.5rem; }
+  .visit { padding-top: var(--space-8); }
+  .write { padding-top: 0; margin-top: var(--space-8); }
+  .facts { grid-template-columns: minmax(0, 1fr); }
+
+  /* The same drawing at a smaller size. The level part sits under the number
+     and the rail leaves the screen on the right. */
+  .rail svg { width: 1870px; height: 181.5px; margin-top: -16.5px; left: calc(100% - 2.6rem); margin-left: -935px; }
+
+  /* It comes back from the left and ends above the form. */
+  .rail-in { display: block; height: 11rem; margin-inline: calc(-1 * var(--gutter)); }
+  .rail-in svg { left: 0; margin-left: -960px; }
+}
+
+/* For people who like it on paper: everything but the form, still at a readable size */
+@media print {
+  html { font-size: 70%; }
+  body, .below, footer { background: none; }
+  .rail, .choose, .write, .top a { display: none; }
+  .landings { display: block; padding-bottom: 0; }
+  .visit, footer .wrap { padding-block: var(--space-7) 0; }
+  section[aria-labelledby="asked-title"] { margin-top: var(--space-7); }
+  h2, dt, h3 { break-after: avoid; }
+  li, dl div { break-inside: avoid; }
+  footer { border: 0; }
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); }
+}

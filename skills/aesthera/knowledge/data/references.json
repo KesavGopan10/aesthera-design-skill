@@ -1,0 +1,1784 @@
+{
+ "about": "Live sites opened and looked at on the date in \"checked\". Fields under \"measured\" were read from the page at 1440x900 by the dna command. Sites change: re-check before quoting a detail.",
+ "items": [
+  {
+   "id": "anthropic",
+   "name": "Anthropic",
+   "url": "https://www.anthropic.com",
+   "industry": [
+    "ai"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "editorial",
+    "organic"
+   ],
+   "does": "Opens with a two-voice sentence: the claim in bold sans, the context in serif, at one size.",
+   "learn": "Change the voice inside a sentence, not its colour. A full paragraph can be a headline when type carries it.",
+   "watch": "Warm cream with serif is now the most copied AI look. Borrow the sentence structure, not the palette.",
+   "measured": {
+    "ground": "#faf9f5",
+    "ink": "#30302e",
+    "display": {
+     "family": "anthropicSans",
+     "size": 41,
+     "weight": "600",
+     "tracking": -0.01,
+     "lineHeight": 1.25
+    },
+    "textFace": "anthropicSans",
+    "typeSizes": 7,
+    "structure": [
+     "column",
+     "split",
+     "bleed",
+     "grid3",
+     "grid4",
+     "list"
+    ],
+    "kb": 2103,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "are-na",
+   "name": "Are.na",
+   "url": "https://www.are.na",
+   "industry": [
+    "saas",
+    "education"
+   ],
+   "surface": "read",
+   "styles": [
+    "minimalism",
+    "digital-brutalism"
+   ],
+   "does": "The homepage reads as a dictionary entry: \"Are.na is\", then lettered definitions at body size.",
+   "learn": "Confidence can be small. A page with no headline makes people read, if the writing earns it.",
+   "watch": "Works because the audience already half-knows the product. Risky for cold traffic.",
+   "measured": {
+    "ground": "#000000",
+    "ink": "#e5e5e5",
+    "display": {
+     "family": "areal",
+     "size": 19,
+     "weight": "400",
+     "tracking": 0,
+     "lineHeight": 1.45
+    },
+    "textFace": "areal",
+    "typeSizes": 5,
+    "structure": [
+     "column",
+     "split",
+     "column",
+     "grid3",
+     "column",
+     "list",
+     "column",
+     "mosaic"
+    ],
+    "kb": 5656,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "area17",
+   "name": "AREA 17",
+   "url": "https://area17.com",
+   "industry": [
+    "agency"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "swiss"
+   ],
+   "does": "One statement set large and left, with half the first screen left empty above the work.",
+   "learn": "Space is composition when one thing is anchored to an edge. Centre it and the same space looks unfinished.",
+   "watch": "Page weight was very high when measured. Keep the calm, not the payload.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#1a1a1a",
+    "display": {
+     "family": "SuisseIntl",
+     "size": 55,
+     "weight": "500",
+     "tracking": -0.015,
+     "lineHeight": 1.1
+    },
+    "textFace": "SuisseIntl",
+    "typeSizes": 5,
+    "structure": [
+     "grid3",
+     "column",
+     "grid6",
+     "list",
+     "list",
+     "column"
+    ],
+    "kb": 22383,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "basecamp",
+   "name": "Basecamp",
+   "url": "https://basecamp.com",
+   "industry": [
+    "saas"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "analog",
+    "maximalism"
+   ],
+   "does": "Three real product screens fanned under the headline, with handwritten notes pointing at them.",
+   "learn": "Annotate the real product. A hand-drawn arrow explains faster than a feature card.",
+   "watch": "Dense navigation is a deliberate personality choice; most sites need fewer links.",
+   "measured": {
+    "ground": "#1b2930",
+    "ink": "#e1e5e8",
+    "display": {
+     "family": "Graphik",
+     "size": 50,
+     "weight": "800",
+     "tracking": -0.026,
+     "lineHeight": 1.15
+    },
+    "textFace": "Graphik",
+    "typeSizes": 10,
+    "structure": [
+     "column",
+     "list",
+     "halves",
+     "column",
+     "grid3",
+     "column",
+     "grid3",
+     "column"
+    ],
+    "kb": 3816,
+    "libraries": [
+     "three r170"
+    ]
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "bellroy",
+   "name": "Bellroy",
+   "url": "https://bellroy.com",
+   "industry": [
+    "ecommerce"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "editorial",
+    "kinetic-type"
+   ],
+   "does": "Ultra-heavy display type over a photograph of someone mid-leap wearing the product.",
+   "learn": "Let the photograph perform the verb in the headline.",
+   "watch": "Carousels hide everything after the first slide. Choose one picture.",
+   "measured": {
+    "ground": "#efefef",
+    "ink": "#333333",
+    "display": {
+     "family": "GTUltra",
+     "size": 70,
+     "weight": "900",
+     "tracking": 0,
+     "lineHeight": 1.1
+    },
+    "textFace": "GTUltra",
+    "typeSizes": 12,
+    "structure": [
+     "split",
+     "bleed",
+     "grid6",
+     "grid6",
+     "grid6",
+     "grid6",
+     "column+media",
+     "grid5"
+    ],
+    "kb": 6037,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "big",
+   "name": "BIG (Bjarke Ingels Group)",
+   "url": "https://big.dk",
+   "industry": [
+    "architecture"
+   ],
+   "surface": "experience",
+   "styles": [
+    "swiss",
+    "constructivism"
+   ],
+   "does": "Projects run down a narrow filmstrip; each has a pictogram that reduces the building to its idea.",
+   "learn": "Invent a small sign system from your subject and let it do the labelling.",
+   "watch": "Tiny grey captions are hard to read. Keep the pictograms, raise the contrast.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#000000",
+    "display": {
+     "family": "everett",
+     "size": 18,
+     "weight": "400",
+     "tracking": 0,
+     "lineHeight": 1.11
+    },
+    "textFace": "everett",
+    "typeSizes": 5,
+    "structure": [
+     "column",
+     "column"
+    ],
+    "kb": 14628,
+    "libraries": [
+     "lenis"
+    ]
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "brilliant",
+   "name": "Brilliant",
+   "url": "https://brilliant.org",
+   "industry": [
+    "education"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "organic",
+    "interactive-story"
+   ],
+   "does": "A fan of tilted lesson cards shows the actual exercises across the first screen.",
+   "learn": "Show many real pieces of the product at once, overlapped, rather than one mock-up in a frame.",
+   "watch": "The cream ground, serif and pill buttons around it are common now.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#000000",
+    "display": {
+     "family": "CoFo Robert",
+     "size": 54,
+     "weight": "500",
+     "tracking": -0.019,
+     "lineHeight": 1.1
+    },
+    "textFace": "CoFo Brilliant",
+    "typeSizes": 9,
+    "structure": [
+     "column+media",
+     "column",
+     "column+media",
+     "column+media",
+     "column+media",
+     "column+media",
+     "list",
+     "bleed"
+    ],
+    "kb": 5369,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "brittanychiang",
+   "name": "Brittany Chiang",
+   "url": "https://brittanychiang.com",
+   "industry": [
+    "portfolio"
+   ],
+   "surface": "experience",
+   "styles": [
+    "minimalism"
+   ],
+   "does": "Name and navigation stay fixed on the left while the work scrolls on the right.",
+   "learn": "A sticky identity column keeps context without a header bar.",
+   "watch": "Copied so widely that the exact navy-and-teal version reads as a template.",
+   "measured": {
+    "ground": "#0f172a",
+    "ink": "#94a3b8",
+    "display": {
+     "family": "__inter_20b187",
+     "size": 48,
+     "weight": "700",
+     "tracking": -0.025,
+     "lineHeight": 1
+    },
+    "textFace": "__inter_20b187",
+    "typeSizes": 5,
+    "kb": 2931,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "bruno-simon",
+   "name": "Bruno Simon",
+   "url": "https://bruno-simon.com",
+   "industry": [
+    "portfolio"
+   ],
+   "surface": "experience",
+   "styles": [
+    "webgl",
+    "spatial"
+   ],
+   "does": "The portfolio is a small world you drive a car around.",
+   "learn": "The medium is the proof: a 3D developer shows 3D. Ask what your own medium of proof is.",
+   "watch": "Heavy, and slow to reach content. Right for a portfolio, wrong for almost everything else.",
+   "measured": {
+    "kb": 7372,
+    "libraries": [
+     "three r187"
+    ],
+    "note": "Canvas-led page: only weight and libraries were measured."
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "ciechanow",
+   "name": "Bartosz Ciechanowski",
+   "url": "https://ciechanow.ski",
+   "industry": [
+    "education",
+    "media"
+   ],
+   "surface": "read",
+   "styles": [
+    "interactive-story"
+   ],
+   "does": "Long essays in which every diagram is a model you can turn, with sliders in the text column.",
+   "learn": "Put the interaction beside the sentence that needs it. The chrome stays almost plain so the models shine.",
+   "watch": "Each article takes months. One good interactive figure is a realistic version of this.",
+   "measured": {
+    "ground": "#000000",
+    "ink": "#dddddd",
+    "display": {
+     "family": "Inter",
+     "size": 45,
+     "weight": "600",
+     "tracking": 0,
+     "lineHeight": "normal"
+    },
+    "textFace": "IBM Plex Sans",
+    "typeSizes": 12,
+    "structure": [
+     "column",
+     "column",
+     "column",
+     "column",
+     "table",
+     "column",
+     "column",
+     "column"
+    ],
+    "kb": 6917,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "elevenlabs",
+   "name": "ElevenLabs",
+   "url": "https://elevenlabs.io",
+   "industry": [
+    "ai"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "minimalism",
+    "organic"
+   ],
+   "does": "Playable voices sit in the first screen, each drawn as a textured sphere.",
+   "learn": "Let people use the product before they scroll.",
+   "watch": "Iridescent spheres have become shorthand for AI. Find a picture that belongs to your own subject.",
+   "measured": {
+    "ground": "#fdfcfc",
+    "ink": "#000000",
+    "display": {
+     "family": "Waldenburg",
+     "size": 44,
+     "weight": "300",
+     "tracking": -0.02,
+     "lineHeight": 1.09
+    },
+    "textFace": "Inter",
+    "typeSizes": 11,
+    "structure": [
+     "halves",
+     "mosaic",
+     "list",
+     "column",
+     "mosaic",
+     "halves",
+     "halves",
+     "split"
+    ],
+    "kb": 2749,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "hem",
+   "name": "Hem",
+   "url": "https://hem.com",
+   "industry": [
+    "ecommerce"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "editorial",
+    "minimalism"
+   ],
+   "does": "A full-bleed furnished room stands in for a hero; furniture is shown in use, not on white.",
+   "learn": "Sell the room, then the chair.",
+   "watch": "The region picker blocks the first impression. Ask later, or guess and offer a change.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#242427",
+    "display": {
+     "family": "Hem Sans",
+     "size": 14,
+     "weight": "500",
+     "tracking": 0,
+     "lineHeight": 1.43
+    },
+    "textFace": "Hem Sans",
+    "typeSizes": 1,
+    "kb": 1895,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "linear",
+   "name": "Linear",
+   "url": "https://linear.app",
+   "industry": [
+    "saas",
+    "devtools"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "dark-technical"
+   ],
+   "does": "A short left-aligned claim above the real interface, shown at working size.",
+   "learn": "Tight type, one bright button, and the product itself as the only picture.",
+   "watch": "The most imitated look in software. Its value was being first; a copy says \"startup template\".",
+   "measured": {
+    "ground": "#08090a",
+    "ink": "#8a8f98",
+    "display": {
+     "family": "Inter Variable",
+     "size": 72,
+     "weight": "510",
+     "tracking": -0.02,
+     "lineHeight": 1
+    },
+    "textFace": "Inter Variable",
+    "typeSizes": 12,
+    "structure": [
+     "list",
+     "halves",
+     "list",
+     "grid3",
+     "split",
+     "split",
+     "halves",
+     "halves"
+    ],
+    "kb": 4639,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "lusion",
+   "name": "Lusion",
+   "url": "https://lusion.co",
+   "industry": [
+    "agency"
+   ],
+   "surface": "experience",
+   "styles": [
+    "webgl",
+    "spatial"
+   ],
+   "does": "Physical connectors tumble in a framed window; the rest of the page stays quiet and flat.",
+   "learn": "Contain the 3D in a frame so the page around it stays readable and fast to use.",
+   "watch": "About 11 MB before you can explore. Measure that cost against your audience.",
+   "measured": {
+    "kb": 10827,
+    "libraries": [
+     "three r158"
+    ],
+    "note": "Canvas-led page: only weight and libraries were measured."
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "mercury",
+   "name": "Mercury",
+   "url": "https://mercury.com",
+   "industry": [
+    "finance"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "dark-technical",
+    "cinematic"
+   ],
+   "does": "Very large, soft display type on a dusk-coloured ground, with sign-up in the first screen.",
+   "learn": "One oversized calm sentence can feel more trustworthy than a wall of proof.",
+   "watch": "The centred hero carries it only because the typeface is their own.",
+   "measured": {
+    "ground": "#171721",
+    "ink": "#ededf3",
+    "display": {
+     "family": "arcadiaDisplay",
+     "size": 120,
+     "weight": "500",
+     "tracking": 0,
+     "lineHeight": 0.9
+    },
+    "textFace": "arcadia",
+    "typeSizes": 11,
+    "structure": [
+     "list",
+     "bleed",
+     "bleed",
+     "mosaic",
+     "grid3",
+     "halves",
+     "column",
+     "halves"
+    ],
+    "kb": 15947,
+    "libraries": [
+     "three r174"
+    ]
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "mistral",
+   "name": "Mistral",
+   "url": "https://mistral.ai",
+   "industry": [
+    "ai"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "pixel",
+    "constructivism"
+   ],
+   "does": "Orange and yellow blocks with pixel characters climb the edges of a black screen.",
+   "learn": "A tiny set of building blocks can make a world. The motif reappears in icons, dividers and buttons.",
+   "watch": "Needs a consistent illustrator. Loose pixel art without rules looks like clip art.",
+   "measured": {
+    "ground": "#101013",
+    "ink": "#fafaf4",
+    "display": {
+     "family": "ALTMistral",
+     "size": 96,
+     "weight": "500",
+     "tracking": -0.02,
+     "lineHeight": 1
+    },
+    "textFace": "ALTMistral",
+    "typeSizes": 9,
+    "structure": [
+     "column",
+     "grid6",
+     "bleed",
+     "column",
+     "split",
+     "split",
+     "column",
+     "grid3"
+    ],
+    "kb": 1931,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "obys",
+   "name": "Obys",
+   "url": "https://obys.agency",
+   "industry": [
+    "agency",
+    "portfolio"
+   ],
+   "surface": "experience",
+   "styles": [
+    "swiss",
+    "kinetic-type"
+   ],
+   "does": "A vertical reel of work runs through the middle, with project names listed at the edge as an index.",
+   "learn": "Give the same content two views: a list for people who know what they want, a reel for browsers.",
+   "watch": "Very small text. Only an audience of designers forgives that.",
+   "measured": {
+    "kb": 2901,
+    "libraries": [],
+    "note": "Canvas-led page: only weight and libraries were measured."
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "oryzo",
+   "name": "Oryzo",
+   "url": "https://oryzo.ai",
+   "industry": [
+    "ecommerce"
+   ],
+   "surface": "experience",
+   "styles": [
+    "webgl",
+    "cinematic"
+   ],
+   "does": "A cork coaster, treated with the seriousness of a car launch, on a photoreal cutting mat.",
+   "learn": "Realistic material and light make an ordinary object desirable. The props tell the story of making.",
+   "watch": "About 16 MB. A still render with one small moving part gets most of the effect.",
+   "measured": {
+    "kb": 15991,
+    "libraries": [
+     "three r178"
+    ],
+    "note": "Canvas-led page: only weight and libraries were measured."
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "oxide",
+   "name": "Oxide",
+   "url": "https://oxide.computer",
+   "industry": [
+    "devtools"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "dark-technical",
+    "spatial"
+   ],
+   "does": "The server rack stands full height as the hero, labelled \"FIG. 1\" like an engineering plate.",
+   "learn": "If you make a physical thing, show the whole thing, at scale, and label it like documentation.",
+   "watch": "Green on black is a cliché unless the hardware really glows green, as this does.",
+   "measured": {
+    "ground": "#0b0e12",
+    "ink": "#818284",
+    "display": {
+     "family": "SuisseIntl",
+     "size": 65,
+     "weight": "400",
+     "tracking": -0.025,
+     "lineHeight": 1
+    },
+    "textFace": "SuisseIntl",
+    "typeSizes": 11,
+    "structure": [
+     "grid3",
+     "split",
+     "halves",
+     "halves",
+     "split",
+     "column",
+     "grid3",
+     "split"
+    ],
+    "kb": 1470,
+    "libraries": [
+     "three r182"
+    ]
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "pentagram",
+   "name": "Pentagram",
+   "url": "https://www.pentagram.com",
+   "industry": [
+    "agency"
+   ],
+   "surface": "experience",
+   "styles": [
+    "swiss",
+    "editorial"
+   ],
+   "does": "The work fills the screen edge to edge; the studio's own voice is a few words of type.",
+   "learn": "When the work is strong, the site should be a wall, not a sculpture.",
+   "watch": "Captions placed over images lose contrast. Protect them.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#ffffff",
+    "display": {
+     "family": "Plain",
+     "size": 52,
+     "weight": "400",
+     "tracking": -0.02,
+     "lineHeight": 1.05
+    },
+    "textFace": "Plain",
+    "typeSizes": 6,
+    "structure": [
+     "bleed",
+     "grid4",
+     "grid3",
+     "mosaic",
+     "column",
+     "grid3",
+     "grid4",
+     "grid3"
+    ],
+    "kb": 4424,
+    "libraries": [
+     "gsap"
+    ]
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "planetscale",
+   "name": "PlanetScale",
+   "url": "https://planetscale.com",
+   "industry": [
+    "devtools"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "digital-brutalism"
+   ],
+   "does": "The homepage is plain monospace paragraphs and a ruled table of customers.",
+   "learn": "Writing can be the design. A table is an honest way to show proof.",
+   "watch": "Works for engineers who distrust marketing. It would puzzle a general audience.",
+   "measured": {
+    "ground": "#111111",
+    "ink": "#e1e1e1",
+    "display": {
+     "family": "ui-monospace",
+     "size": 16,
+     "weight": "600",
+     "tracking": 0,
+     "lineHeight": 1.5
+    },
+    "textFace": "ui-monospace",
+    "typeSizes": 2,
+    "structure": [
+     "grid5",
+     "column"
+    ],
+    "kb": 1110,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "posthog",
+   "name": "PostHog",
+   "url": "https://posthog.com",
+   "industry": [
+    "devtools",
+    "saas"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "maximalism",
+    "analog"
+   ],
+   "does": "The site is a desktop: windows, icons down the sides, hedgehogs in a meadow behind.",
+   "learn": "Commit to one metaphor completely, down to the scroll bars and the cookie notice.",
+   "watch": "Learnable only because it borrows an interface everyone knows. Invented navigation is not the lesson.",
+   "measured": {
+    "ground": "#d3dac6",
+    "ink": "#65675e",
+    "display": {
+     "family": "RoundHog",
+     "size": 36,
+     "weight": "800",
+     "tracking": -0.025,
+     "lineHeight": 1.11
+    },
+    "textFace": "RoundHog",
+    "typeSizes": 16,
+    "kb": 4727,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "pudding",
+   "name": "The Pudding",
+   "url": "https://pudding.cool",
+   "industry": [
+    "media"
+   ],
+   "surface": "read",
+   "styles": [
+    "analog",
+    "maximalism"
+   ],
+   "does": "Hand-lettered logo and sticker navigation around flat colour tiles, one per story.",
+   "learn": "Give each item its own colour and drawing and a grid stops feeling like a grid.",
+   "watch": "Sticker-style navigation needs real text labels, which these have.",
+   "measured": {
+    "ground": "#191919",
+    "ink": "#a8a8a8",
+    "display": {
+     "family": "Gooper SemiCondensed",
+     "size": 32,
+     "weight": "700",
+     "tracking": -0.025,
+     "lineHeight": 1
+    },
+    "textFace": "Atlas Grotesk",
+    "typeSizes": 5,
+    "structure": [
+     "column+media",
+     "grid3",
+     "split"
+    ],
+    "kb": 4301,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "railway",
+   "name": "Railway",
+   "url": "https://railway.com",
+   "industry": [
+    "devtools"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "illustrated",
+    "cinematic"
+   ],
+   "does": "An illustrated night train crosses a bridge, and the product window rises out of the scene.",
+   "learn": "Take the company name literally and paint it. Nobody else can use that picture.",
+   "watch": "Behind the painting is a centred hero. The scene is what makes it theirs.",
+   "measured": {
+    "ground": "#13111c",
+    "ink": "#ffffff",
+    "display": {
+     "family": "Inter",
+     "size": 48,
+     "weight": "450",
+     "tracking": -0.02,
+     "lineHeight": 1.17
+    },
+    "textFace": "Inter",
+    "typeSizes": 15,
+    "structure": [
+     "list",
+     "bleed",
+     "column",
+     "bleed",
+     "column+media",
+     "column+media",
+     "bleed",
+     "column+media"
+    ],
+    "kb": 3710,
+    "libraries": [
+     "three r187"
+    ]
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "ramp",
+   "name": "Ramp",
+   "url": "https://ramp.com",
+   "industry": [
+    "finance"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "swiss"
+   ],
+   "does": "Plain headline, one email field, and small live counters along the bottom edge.",
+   "learn": "Live figures are stronger proof than round claims, if they are true.",
+   "watch": "Thin grey microcopy at this size fails many readers.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#0c0a08",
+    "display": {
+     "family": "Lausanne",
+     "size": 64,
+     "weight": "400",
+     "tracking": 0,
+     "lineHeight": 1
+    },
+    "textFace": "Lausanne",
+    "typeSizes": 11,
+    "structure": [
+     "list",
+     "bleed",
+     "halves",
+     "halves",
+     "halves",
+     "halves",
+     "halves",
+     "halves"
+    ],
+    "kb": 2345,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "rauno",
+   "name": "Rauno Freiberg",
+   "url": "https://rauno.me",
+   "industry": [
+    "portfolio"
+   ],
+   "surface": "experience",
+   "styles": [
+    "swiss",
+    "kinetic-type"
+   ],
+   "does": "A horizontal strip of cards; the first has stepped, indented lines over a single yellow disc.",
+   "learn": "Indentation is a layout tool. One flat shape can be a whole visual identity.",
+   "watch": "Sideways scrolling needs keyboard and trackpad support to be fair to everyone.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#000000",
+    "textFace": "X",
+    "typeSizes": 4,
+    "kb": 642,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "resend",
+   "name": "Resend",
+   "url": "https://resend.com",
+   "industry": [
+    "devtools"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "dark-technical",
+    "webgl"
+   ],
+   "does": "A slow dark cube beside a large serif headline.",
+   "learn": "One object, one light, one sentence.",
+   "watch": "Dark ground, serif and 3D cube has since become a formula for developer tools.",
+   "measured": {
+    "ground": "#000000",
+    "ink": "#a1a4a5",
+    "display": {
+     "family": "domaine",
+     "size": 96,
+     "weight": "400",
+     "tracking": -0.01,
+     "lineHeight": 1
+    },
+    "textFace": "Inter Website",
+    "typeSizes": 9,
+    "structure": [
+     "bleed",
+     "mosaic",
+     "column",
+     "halves",
+     "halves",
+     "column+media",
+     "halves",
+     "table"
+    ],
+    "kb": 6204,
+    "libraries": [
+     "three r149"
+    ]
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "rest-of-world",
+   "name": "Rest of World",
+   "url": "https://restofworld.org",
+   "industry": [
+    "media"
+   ],
+   "surface": "read",
+   "styles": [
+    "editorial"
+   ],
+   "does": "The logo is stacked with accents from many languages, and headlines keep a dense newspaper rhythm.",
+   "learn": "Put the idea of the publication into the letters of its name.",
+   "watch": "Dense columns need strong headline contrast, as here.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#000000",
+    "display": {
+     "family": "Moderat",
+     "size": 34,
+     "weight": "700",
+     "tracking": 0,
+     "lineHeight": 1.1
+    },
+    "textFace": "Moderat",
+    "typeSizes": 13,
+    "structure": [
+     "list",
+     "split",
+     "column+media",
+     "split",
+     "split",
+     "split",
+     "split",
+     "split"
+    ],
+    "kb": 2465,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "runway",
+   "name": "Runway",
+   "url": "https://runwayml.com",
+   "industry": [
+    "ai"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "cinematic",
+    "minimalism"
+   ],
+   "does": "Large headline, a row of customers, then a single wide film still.",
+   "learn": "If your output is beautiful, show it large and say little.",
+   "watch": "The structure itself is standard. The footage is the difference.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#535953",
+    "display": {
+     "family": "abcNormal",
+     "size": 72,
+     "weight": "400",
+     "tracking": -0.06,
+     "lineHeight": 1
+    },
+    "textFace": "abcNormal",
+    "typeSizes": 16,
+    "structure": [
+     "halves",
+     "column+media",
+     "list",
+     "grid3",
+     "split",
+     "grid3",
+     "split",
+     "grid6"
+    ],
+    "kb": 11176,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "stripe",
+   "name": "Stripe",
+   "url": "https://stripe.com",
+   "industry": [
+    "finance",
+    "devtools"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "swiss",
+    "webgl"
+   ],
+   "does": "A sheet of coloured light crosses the page while a two-tone paragraph acts as the headline, above it a live figure.",
+   "learn": "One moving signature, reserved for the opening. A real number, live, in the smallest type on the page.",
+   "watch": "This gradient belongs to Stripe. Every copy of it says so.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#50617a",
+    "display": {
+     "family": "sohne-var",
+     "size": 56,
+     "weight": "300",
+     "tracking": -0.025,
+     "lineHeight": 1.03
+    },
+    "textFace": "sohne-var",
+    "typeSizes": 17,
+    "structure": [
+     "halves",
+     "bleed",
+     "split",
+     "halves",
+     "mosaic",
+     "list",
+     "column+media",
+     "split"
+    ],
+    "kb": 2893,
+    "libraries": [
+     "three r178"
+    ]
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "teenage-engineering",
+   "name": "teenage engineering",
+   "url": "https://teenage.engineering",
+   "industry": [
+    "ecommerce"
+   ],
+   "surface": "experience",
+   "styles": [
+    "constructivism",
+    "spatial"
+   ],
+   "does": "Moulded plaster-like reliefs fill a grid of numbered doors; navigation is drawn as line icons.",
+   "learn": "Turn a seasonal idea into the interface itself. One material, one light, endless forms.",
+   "watch": "Lowercase thin type is part of the brand; at small sizes it costs legibility.",
+   "measured": {
+    "ground": "#d3d4d7",
+    "ink": "#f1f2f2",
+    "display": {
+     "family": "te-20",
+     "size": 26,
+     "weight": "300",
+     "tracking": 0,
+     "lineHeight": 1.11
+    },
+    "textFace": "te-20",
+    "typeSizes": 5,
+    "structure": [
+     "column",
+     "column",
+     "grid4",
+     "column",
+     "list"
+    ],
+    "kb": 2978,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "wise",
+   "name": "Wise",
+   "url": "https://wise.com",
+   "industry": [
+    "finance"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "kinetic-type",
+    "flat-colour"
+   ],
+   "does": "Heavy capitals in dark green on bright green, filling the width.",
+   "learn": "A finance brand can be loud. One unusual colour pair owned completely beats a safe palette.",
+   "watch": "The colour works because contrast is kept high. Check it before you borrow the idea.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#163300",
+    "display": {
+     "family": "Wise Sans",
+     "size": 104,
+     "weight": "800",
+     "tracking": 0,
+     "lineHeight": 0.87
+    },
+    "textFace": "Inter",
+    "typeSizes": 10,
+    "kb": 4523,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "gov-uk",
+   "name": "GOV.UK",
+   "url": "https://www.gov.uk",
+   "industry": [
+    "government"
+   ],
+   "surface": "operate",
+   "styles": [
+    "service"
+   ],
+   "does": "One sentence and a search box. No picture.",
+   "learn": "Design for the task. Its plainness is the result of testing, not a lack of design.",
+   "watch": "Copying the look without the research gives you a plain site, not a usable one.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#0b0c0c",
+    "display": {
+     "family": "GDS Transport",
+     "size": 64,
+     "weight": "700",
+     "tracking": 0,
+     "lineHeight": 1.07
+    },
+    "textFace": "GDS Transport",
+    "typeSizes": 7,
+    "structure": [
+     "column",
+     "column",
+     "grid3",
+     "split",
+     "split",
+     "split",
+     "split"
+    ],
+    "kb": 201,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "headspace",
+   "name": "Headspace",
+   "url": "https://www.headspace.com",
+   "industry": [
+    "healthcare"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "organic",
+    "flat-colour"
+   ],
+   "does": "Round, smiling shapes and warm flat colour make a clinical topic approachable.",
+   "learn": "Build characters from two or three simple shapes and use them everywhere.",
+   "watch": "Rounded friendly blobs are now standard in wellness. The faces are what make these specific.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#2d2c2b",
+    "display": {
+     "family": "Headspace Apercu",
+     "size": 72,
+     "weight": "700",
+     "tracking": -0.03,
+     "lineHeight": 1
+    },
+    "textFace": "Headspace Apercu",
+    "typeSizes": 14,
+    "structure": [
+     "split",
+     "split",
+     "grid3",
+     "grid4",
+     "grid3",
+     "mosaic",
+     "grid6",
+     "grid6"
+    ],
+    "kb": 4629,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "kinfolk",
+   "name": "Kinfolk",
+   "url": "https://www.kinfolk.com",
+   "industry": [
+    "media",
+    "ecommerce"
+   ],
+   "surface": "read",
+   "styles": [
+    "editorial",
+    "japanese-minimalism"
+   ],
+   "does": "The magazine cover sits alone in the middle of a white page with two words under it.",
+   "learn": "One object with real space around it feels valuable.",
+   "watch": "Centring works because there is exactly one thing to look at.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#000000",
+    "display": {
+     "family": "Kinfolk-Serif-Deck",
+     "size": 60,
+     "weight": "400",
+     "tracking": -0.005,
+     "lineHeight": 1
+    },
+    "textFace": "Kinfolk-Sans",
+    "typeSizes": 7,
+    "structure": [
+     "halves",
+     "list",
+     "list"
+    ],
+    "kb": 4009,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "nhs",
+   "name": "NHS",
+   "url": "https://www.nhs.uk",
+   "industry": [
+    "healthcare",
+    "government"
+   ],
+   "surface": "operate",
+   "styles": [
+    "service"
+   ],
+   "does": "A search-first page with plain task links and a blue panel laid over a photograph.",
+   "learn": "In health, clarity is kindness. Big targets, plain words, no decoration near the task.",
+   "watch": "Do not reuse the NHS identity itself. It is protected.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#212b32",
+    "display": {
+     "family": "Frutiger W01",
+     "size": 43,
+     "weight": "600",
+     "tracking": 0,
+     "lineHeight": 1.13
+    },
+    "textFace": "Frutiger W01",
+    "typeSizes": 7,
+    "structure": [
+     "column",
+     "split",
+     "list",
+     "grid4"
+    ],
+    "kb": 637,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "oma",
+   "name": "OMA",
+   "url": "https://www.oma.com",
+   "industry": [
+    "architecture"
+   ],
+   "surface": "experience",
+   "styles": [
+    "digital-brutalism"
+   ],
+   "does": "Huge default-looking Arial over a blurred colour field, with news pinned on like notices.",
+   "learn": "Ordinary ingredients become a point of view when scale and placement are extreme.",
+   "watch": "An audience of peers will enjoy the friction. Customers may not.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#ffffff",
+    "display": {
+     "family": "Arial W01",
+     "size": 50,
+     "weight": "700",
+     "tracking": -0.04,
+     "lineHeight": 1
+    },
+    "textFace": "Arial W01",
+    "typeSizes": 5,
+    "structure": [
+     "bleed",
+     "bleed",
+     "bleed",
+     "column+media",
+     "bleed",
+     "bleed",
+     "bleed"
+    ],
+    "kb": 2794,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "the-verge",
+   "name": "The Verge",
+   "url": "https://www.theverge.com",
+   "industry": [
+    "media"
+   ],
+   "surface": "read",
+   "styles": [
+    "maximalism",
+    "kinetic-type"
+   ],
+   "does": "The logo runs sideways down the page beside a feed; type, colour and scale are all loud.",
+   "learn": "A strong system of a few odd parts can hold hundreds of stories a week.",
+   "watch": "Acid mint on black is widely copied. The structure is the part worth studying.",
+   "measured": {
+    "ground": "#131313",
+    "ink": "#ffffff",
+    "display": {
+     "family": "manuka",
+     "size": 90,
+     "weight": "900",
+     "tracking": 0,
+     "lineHeight": 0.8
+    },
+    "textFace": "polySans",
+    "typeSizes": 15,
+    "structure": [
+     "column",
+     "list",
+     "list",
+     "halves",
+     "split",
+     "list"
+    ],
+    "kb": 5463,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "zed",
+   "name": "Zed",
+   "url": "https://zed.dev",
+   "industry": [
+    "devtools"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "dark-technical",
+    "editorial"
+   ],
+   "does": "Drafting-style guide lines and an italic serif headline frame two product windows.",
+   "learn": "Construction lines feel earned when they line up with real content.",
+   "watch": "Grid lines as decoration are now a common developer-tool habit.",
+   "measured": {
+    "ground": "#101115",
+    "ink": "#dee0e2",
+    "display": {
+     "family": "plexSerif",
+     "size": 45,
+     "weight": "320",
+     "tracking": -0.02,
+     "lineHeight": 1.2
+    },
+    "textFace": "IBM Plex Sans",
+    "typeSizes": 11,
+    "structure": [
+     "halves",
+     "column",
+     "split",
+     "split",
+     "column+media",
+     "grid4",
+     "grid3",
+     "column+media"
+    ],
+    "kb": 2610,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "active-theory",
+   "name": "Active Theory",
+   "url": "https://activetheory.net",
+   "industry": [
+    "agency"
+   ],
+   "surface": "experience",
+   "styles": [
+    "webgl",
+    "cinematic"
+   ],
+   "does": "A single glowing glass figure in the dark, with two words of navigation.",
+   "learn": "Restraint around the spectacle: almost no interface at all.",
+   "watch": "Nothing is readable without the canvas. Always supply a text route to the same content.",
+   "measured": {
+    "kb": 935,
+    "libraries": [],
+    "note": "Canvas-led page: only weight and libraries were measured."
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "duolingo",
+   "name": "Duolingo",
+   "url": "https://www.duolingo.com",
+   "industry": [
+    "education"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "illustrated",
+    "flat-colour"
+   ],
+   "does": "The cast of characters gathers beside a one-line promise and two chunky buttons.",
+   "learn": "Characters can carry a brand further than any layout. Buttons look pressable because of a solid lower edge.",
+   "watch": "Needs an illustration system, not a few stock drawings.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#777777",
+    "display": {
+     "family": "feather",
+     "size": 64,
+     "weight": "700",
+     "tracking": -0.02,
+     "lineHeight": "normal"
+    },
+    "textFace": "duolingo-sans",
+    "typeSizes": 8,
+    "structure": [
+     "list",
+     "halves",
+     "column+media",
+     "column+media",
+     "bleed",
+     "grid5"
+    ],
+    "kb": 3565,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "st-john",
+   "name": "St. JOHN",
+   "url": "https://stjohnrestaurant.com",
+   "industry": [
+    "food",
+    "hospitality"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "minimalism",
+    "editorial"
+   ],
+   "does": "An empty dining room, laid for lunch, then one plain sentence in bold black serif.",
+   "learn": "Restraint can be the personality. Show the room as the guest will find it, not a plate under a spotlight.",
+   "watch": "It works because the restaurant is famous. An unknown place needs opening times and prices sooner.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#000000",
+    "display": {
+     "family": "Adigi Times",
+     "size": 28,
+     "weight": "600",
+     "tracking": 0,
+     "lineHeight": 1.36
+    },
+    "textFace": "Adigi Times",
+    "typeSizes": 5,
+    "structure": [
+     "column",
+     "column",
+     "halves",
+     "halves",
+     "halves",
+     "grid5",
+     "column+media",
+     "split"
+    ],
+    "kb": 5289,
+    "libraries": [
+     "lenis"
+    ]
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "towpath",
+   "name": "Towpath",
+   "url": "https://www.towpathlondon.com",
+   "industry": [
+    "food",
+    "hospitality",
+    "ecommerce"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "illustrated",
+    "analog"
+   ],
+   "does": "A cafe with no food photographs: brush drawings of trays and a hand-drawn checked border do the work.",
+   "learn": "One hand, one brush and two colours make a complete picture language. Drawings can replace photographs you do not have.",
+   "watch": "The four products share one drawing, so names must tell them apart.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#000000",
+    "display": {
+     "family": "adobe-caslon-pro",
+     "size": 40,
+     "weight": "400",
+     "tracking": 0.21,
+     "lineHeight": 1.4
+    },
+    "textFace": "adobe-caslon-pro",
+    "typeSizes": 6,
+    "structure": [
+     "column+media",
+     "grid4",
+     "split"
+    ],
+    "kb": 2676,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "fishwife",
+   "name": "Fishwife",
+   "url": "https://eatfishwife.com",
+   "industry": [
+    "food",
+    "ecommerce"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "illustrated",
+    "maximalism"
+   ],
+   "does": "The illustrated tins fill the picture on flat red, and the page borrows its cream and yellow from them.",
+   "learn": "If the packaging already has a voice, let it lead and keep the page quiet around it.",
+   "watch": "Fourteen text sizes and a heavy shop template underneath.",
+   "measured": {
+    "ground": "#fffcf3",
+    "ink": "#010101",
+    "display": {
+     "family": "Recoleta",
+     "size": 60,
+     "weight": "400",
+     "tracking": 0,
+     "lineHeight": 1
+    },
+    "textFace": "Recoleta",
+    "typeSizes": 14,
+    "structure": [
+     "list",
+     "bleed",
+     "grid5",
+     "grid4",
+     "column+media",
+     "table",
+     "list",
+     "grid6"
+    ],
+    "kb": 5829,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "graza",
+   "name": "Graza",
+   "url": "https://www.graza.co",
+   "industry": [
+    "food",
+    "ecommerce"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "cinematic",
+    "kinetic-type"
+   ],
+   "does": "A close film of a hand twisting the bottle, a very condensed serif, and typewriter text for navigation.",
+   "learn": "Show the product being used in one gesture that only it has. Pair a tall serif with a plain typewriter face for humour.",
+   "watch": "It downloaded 68 MB when measured, nearly all of it film. Take the gesture, not the weight.",
+   "measured": {
+    "ground": "#f6e6d9",
+    "ink": "#3c422e",
+    "display": {
+     "family": "ITC Garamond Condensed",
+     "size": 120,
+     "weight": "400",
+     "tracking": -0.03,
+     "lineHeight": 1
+    },
+    "textFace": "GT Alpina Typewriter",
+    "typeSizes": 10,
+    "structure": [
+     "bleed",
+     "column",
+     "grid5",
+     "column+media",
+     "grid3",
+     "column",
+     "halves",
+     "bleed"
+    ],
+    "kb": 68489,
+    "libraries": []
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "thoemus-configurator",
+   "name": "Thömus bicycle configurator",
+   "url": "https://configurator.thoemus.ch/configurator?bike=UHJvZHVjdDozNDQx",
+   "industry": [
+    "ecommerce"
+   ],
+   "surface": "operate",
+   "styles": [
+    "webgl",
+    "3d-editorial"
+   ],
+   "does": "A road bike in 3D beside a panel of colours, sizes and parts, with a photograph shown until the model is ready. In German.",
+   "learn": "Show a flat picture first and swap in the 3D when it is ready. Say with two small drawings that the bike turns and zooms.",
+   "watch": "About 39 MB with its models. A cookie panel covers a third of the screen on arrival.",
+   "measured": {
+    "ground": "#4a484d",
+    "ink": "#ffffff",
+    "display": {
+     "family": "Gentona",
+     "size": 24,
+     "weight": "400",
+     "tracking": 0.03,
+     "lineHeight": 1.25
+    },
+    "kb": 39832,
+    "libraries": [
+     "three.js r144"
+    ]
+   },
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "intense-configurator",
+   "name": "Intense 3D bike builder",
+   "url": "https://intensecycles.com/pages/custom-mountain-bike-3d-configuration-tool/?frame=primer",
+   "industry": [
+    "ecommerce"
+   ],
+   "surface": "operate",
+   "styles": [
+    "webgl"
+   ],
+   "does": "A mountain bike in 3D with weight and price fixed at the top while parts are chosen.",
+   "learn": "Keep the two numbers that decide the purchase in view the whole time.",
+   "watch": "About 29 MB, a bare spinner until the bike is ready, and then a newsletter window covers it.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#000000",
+    "display": {
+     "family": "Poppins",
+     "size": 36,
+     "weight": "700",
+     "tracking": 0.025,
+     "lineHeight": 1.2
+    },
+    "kb": 29770,
+    "libraries": [
+     "three.js r184"
+    ]
+   },
+   "checked": "2026-12-25"
+  }
+ ]
+}

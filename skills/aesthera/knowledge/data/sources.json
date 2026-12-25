@@ -1,0 +1,284 @@
+{
+ "about": "Where to look for fresh material. Always open the page itself before citing it.",
+ "items": [
+  {
+   "id": "awwwards",
+   "name": "Awwwards",
+   "url": "https://www.awwwards.com",
+   "kind": "gallery",
+   "use": "Juried sites, tagged by technology",
+   "caution": "Leans towards spectacle; check speed and usability yourself",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "cssda",
+   "name": "CSS Design Awards",
+   "url": "https://www.cssdesignawards.com",
+   "kind": "gallery",
+   "use": "Juried sites with scores",
+   "caution": "Same lean as Awwwards",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "recent",
+   "name": "Recent (formerly Godly)",
+   "url": "https://recent.design",
+   "kind": "gallery",
+   "use": "Contemporary product and studio sites",
+   "caution": "Heavy on dark developer-tool pages",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "siteinspire",
+   "name": "SiteInspire",
+   "url": "https://www.siteinspire.com",
+   "kind": "gallery",
+   "use": "Restrained, typographic work, filtered by style and subject",
+   "caution": "Quiet work; good for editorial and architecture",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "landbook",
+   "name": "Land-book",
+   "url": "https://land-book.com",
+   "kind": "gallery",
+   "use": "Landing pages and product sites",
+   "caution": "Shows what is normal, which is useful for knowing what to avoid",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "onepagelove",
+   "name": "One Page Love",
+   "url": "https://onepagelove.com",
+   "kind": "gallery",
+   "use": "Single-page sites by type",
+   "caution": "Many templates; look for the custom ones",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "httpster",
+   "name": "Httpster",
+   "url": "https://httpster.net",
+   "kind": "gallery",
+   "use": "Odd, characterful sites",
+   "caution": "Small and personal selection",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "refero",
+   "name": "Refero",
+   "url": "https://refero.design",
+   "kind": "screens",
+   "use": "Real product screens and flows",
+   "caution": "Paid for full access",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "mobbin",
+   "name": "Mobbin",
+   "url": "https://mobbin.com",
+   "kind": "screens",
+   "use": "App and web flows",
+   "caution": "Paid for full access",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "fontsinuse",
+   "name": "Fonts In Use",
+   "url": "https://fontsinuse.com",
+   "kind": "type",
+   "use": "Typefaces in real work, across a century",
+   "caution": "The best cure for picking the same five fonts",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "typewolf",
+   "name": "Typewolf",
+   "url": "https://www.typewolf.com",
+   "kind": "type",
+   "use": "Type on current websites",
+   "caution": "Popular, so its favourites spread fast",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "googlefonts",
+   "name": "Google Fonts",
+   "url": "https://fonts.google.com",
+   "kind": "type",
+   "use": "Open fonts with language and axis filters",
+   "caution": "Sort by newest or trending, not by most popular",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "fontshare",
+   "name": "Fontshare",
+   "url": "https://www.fontshare.com",
+   "kind": "type",
+   "use": "Free families from Indian Type Foundry",
+   "caution": "Free to use, not open source",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "velvetyne",
+   "name": "Velvetyne",
+   "url": "https://velvetyne.fr",
+   "kind": "type",
+   "use": "Libre experimental display faces",
+   "caution": "Check each face for missing characters",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "codrops",
+   "name": "Codrops",
+   "url": "https://tympanus.net/codrops/",
+   "kind": "technique",
+   "use": "Tutorials with working demos for motion, shaders and layout",
+   "caution": "Demos are studies; harden them before shipping",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "threeexamples",
+   "name": "Three.js examples",
+   "url": "https://threejs.org/examples/",
+   "kind": "3d",
+   "use": "Working examples of nearly every feature",
+   "caution": "Copy the version you install, not the latest",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "r3fexamples",
+   "name": "React Three Fiber examples",
+   "url": "https://r3f.docs.pmnd.rs/getting-started/examples",
+   "kind": "3d",
+   "use": "Scenes with source",
+   "caution": "Check package versions",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "bookofshaders",
+   "name": "The Book of Shaders",
+   "url": "https://thebookofshaders.com",
+   "kind": "3d",
+   "use": "Learning shaders from nothing",
+   "caution": "Unfinished, still the best start",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "polyhaven",
+   "name": "Poly Haven",
+   "url": "https://polyhaven.com",
+   "kind": "assets",
+   "use": "CC0 environment maps, textures and models",
+   "caution": "Resize before use",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "gltfsamples",
+   "name": "Khronos glTF sample assets",
+   "url": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+   "kind": "assets",
+   "use": "Test models",
+   "caution": "Each model has its own licence",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "wai",
+   "name": "WAI-ARIA Authoring Practices",
+   "url": "https://www.w3.org/WAI/ARIA/apg/patterns/",
+   "kind": "accessibility",
+   "use": "How each control should behave with a keyboard",
+   "caution": "The reference for custom controls",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "webstatus",
+   "name": "Web Platform Status",
+   "url": "https://webstatus.dev",
+   "kind": "platform",
+   "use": "Which browsers support what",
+   "caution": "Primary source for support claims",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "mdn",
+   "name": "MDN Web Docs",
+   "url": "https://developer.mozilla.org",
+   "kind": "platform",
+   "use": "Reference for HTML, CSS and JavaScript",
+   "caution": "Primary source for syntax",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "openverse",
+   "name": "Openverse",
+   "url": "https://openverse.org",
+   "kind": "assets",
+   "use": "Openly licensed photographs, searchable by licence",
+   "caution": "Credit as each licence asks",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "themet",
+   "name": "The Met Open Access",
+   "url": "https://www.metmuseum.org/art/collection",
+   "kind": "assets",
+   "use": "Public-domain artworks at high resolution",
+   "caution": "Filter to Open Access items",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "rijks",
+   "name": "Rijksmuseum",
+   "url": "https://www.rijksmuseum.nl/en/collection",
+   "kind": "assets",
+   "use": "Public-domain works, very high resolution",
+   "caution": "Check the rights line on each work",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "cloudflare-pages",
+   "name": "Cloudflare Pages",
+   "url": "https://pages.cloudflare.com",
+   "kind": "hosting",
+   "use": "Static sites. The free plan lists 500 builds a month and up to 20,000 files",
+   "caution": "The person makes the account. Read the current terms before a business site goes live",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "netlify",
+   "name": "Netlify",
+   "url": "https://www.netlify.com/pricing/",
+   "kind": "hosting",
+   "use": "Static sites with built-in forms and your own domain. Has a free plan",
+   "caution": "The free plan works on monthly credits and shows a \"Powered by Netlify\" badge on new public projects",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "github-pages",
+   "name": "GitHub Pages",
+   "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+   "kind": "hosting",
+   "use": "Free pages for a portfolio, a project or documentation",
+   "caution": "GitHub says that it is not meant for running an online business or shop",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "vercel",
+   "name": "Vercel",
+   "url": "https://vercel.com/docs/plans/hobby",
+   "kind": "hosting",
+   "use": "Best fit for Next.js projects. Has a free Hobby plan",
+   "caution": "Read the Hobby plan's rules on commercial use before recommending it for a business; they were not confirmed here. A site that passes the free limits is paused",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "formspree",
+   "name": "Formspree",
+   "url": "https://formspree.io/plans",
+   "kind": "hosting",
+   "use": "Receives form messages for a site without a server, and sends them on by email",
+   "caution": "The free plan is described as for testing, with 50 messages a month. Do not send health or identity details through it",
+   "checked": "2026-12-25"
+  }
+ ]
+}

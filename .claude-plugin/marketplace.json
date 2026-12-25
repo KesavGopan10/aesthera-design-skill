@@ -1,0 +1,12 @@
+{
+  "name": "aesthera",
+  "description": "AESTHERA: Beyond templates. Beyond ordinary.",
+  "owner": { "name": "AESTHERA" },
+  "plugins": [
+    {
+      "name": "aesthera",
+      "source": "./",
+      "description": "Creative director, design researcher and frontend critic for websites."
+    }
+  ]
+}

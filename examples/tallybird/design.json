@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "project": {
+    "name": "Tallybird",
+    "what": "A small tool that matches Stripe payouts to the invoices inside them",
+    "audience": "UK bookkeepers who look after 10 to 40 clients each. Assumed: on a laptop, in working hours, careful, and tired of doing this by hand",
+    "job": "Start a free account with up to three clients",
+    "surface": "persuade"
+  },
+  "direction": {
+    "name": "The split tally",
+    "idea": "A payout and its invoices are two halves of one notched stick. When they fit, the books are right.",
+    "source": "Exchequer tally sticks: hazel, notched for each sum, then split down the length so each party held half. The longer half (stock) kept the handle. Colours from the nuthatch, the bird that works hazel: slate back, dark eye stripe, buff breast, chestnut flank, white cheek",
+    "signature": "The payout and its nine invoices drawn as two halves of a stick, to scale, with notches that line up",
+    "style": {
+      "lead": "experimental minimalism",
+      "guest": "archival: one worked example shown exactly"
+    },
+    "axes": {
+      "opening": "object",
+      "structure": "bands",
+      "type": "humanist",
+      "ground": "mid-tone",
+      "accent": "orange",
+      "shape": "cut",
+      "density": "balanced",
+      "motion": "choreographed",
+      "imagery": "data"
+    }
+  },
+  "color": {
+    "light": {
+      "ground": "#93a5ad",
+      "surface": "#eef1f0",
+      "ink": "#0f181d",
+      "muted": "#27343a",
+      "line": "#7d9099",
+      "edge": "#34444c",
+      "accent": "#7a3414",
+      "on-accent": "#fdf6ee",
+      "focus": "#0f181d",
+      "positive": "#0f3a22",
+      "warning": "#4a2d00",
+      "danger": "#651008",
+      "buff": "#e3b87f",
+      "stripe": "#17242b",
+      "on-stripe": "#eef1f0"
+    },
+    "names": {
+      "ground": "nuthatch back, slate",
+      "surface": "white cheek",
+      "ink": "eye stripe",
+      "stripe": "eye stripe, for whole bands",
+      "accent": "chestnut flank, only on things you can press",
+      "buff": "breast, always the money that reached the bank"
+    }
+  },
+  "type": {
+    "display": {
+      "family": "Commissioner",
+      "fallback": "Optima, Candara, 'Segoe UI', sans-serif",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1,
+      "licence": "SIL OFL 1.1"
+    },
+    "text": {
+      "family": "Commissioner",
+      "fallback": "Optima, Candara, 'Segoe UI', sans-serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.5,
+      "licence": "SIL OFL 1.1"
+    },
+    "scale": {
+      "small": {
+        "base": 17,
+        "ratio": 1.22
+      },
+      "large": {
+        "base": 19,
+        "ratio": 1.333
+      },
+      "steps": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "space": {
+    "base": 8,
+    "steps": [
+      0.5,
+      1,
+      1.5,
+      2,
+      3,
+      4,
+      6,
+      9,
+      14
+    ]
+  },
+  "shape": {
+    "radius": {
+      "control": 2,
+      "panel": 0
+    },
+    "border": 1,
+    "rule": "Nothing is rounded. Things are cut: straight edges, and a V notch where one sum ends and the next begins. Controls ease by 2px so they do not look like pieces of the stick"
+  },
+  "motion": {
+    "fast": 120,
+    "base": 200,
+    "slow": 900,
+    "ease": "cubic-bezier(0.25, 0.8, 0.25, 1)",
+    "rule": "Once, on arrival, the invoice half slides along until its notches meet the payout half, and stops. Wood on wood: no bounce"
+  },
+  "layout": {
+    "measure": "60ch",
+    "page": 1320,
+    "gutter": 24,
+    "columns": 12
+  },
+  "references": [
+    {
+      "id": "mercury",
+      "took": "One oversized calm sentence can carry trust without a wall of proof"
+    },
+    {
+      "id": "wise",
+      "took": "An unusual colour pair, owned completely, suits money better than a safe palette"
+    }
+  ],
+  "rejected": [
+    {
+      "name": "The working paper",
+      "why": "The dependable choice, one reconciliation as a page. Clear, but close to the newspaper look and to every accounting template. Its best part, the line-by-line table, is kept as a section"
+    },
+    {
+      "name": "Month-end planner",
+      "why": "Shows many clients at once, but it would mean inventing screens and features the owner has not described"
+    }
+  ],
+  "decisions": [
+    {
+      "date": "2026-12-25",
+      "decision": "No testimonials, logos, user counts or security badges",
+      "why": "None exist yet. The proof is arithmetic the reader can check"
+    },
+    {
+      "date": "2026-12-25",
+      "decision": "Dark pieces are what Stripe kept or paid back; buff is what reached the bank; white is invoices",
+      "why": "Three meanings, so the figure can be read without a legend. Always labelled in words too"
+    },
+    {
+      "date": "2026-12-25",
+      "decision": "Upright stick below 1240 px, flat above",
+      "why": "Lying flat, the smallest invoice needs about 58 px for its amount. Below 1240 px it would not fit, and an upright stick reads as a list on a phone"
+    },
+    {
+      "date": "2026-12-25",
+      "decision": "Commissioner with its FLAR and VOLM axes at 100 for headings and 0 for text",
+      "why": "The flared strokes look cut with a blade, like the notches. One family does both jobs. Set in style.css because the contract has no field for font axes"
+    },
+    {
+      "date": "2026-12-25",
+      "decision": "Font loads from Google Fonts for now",
+      "why": "Nothing was downloaded during the build. Self-host before launch"
+    }
+  ],
+  "open": [
+    "Sign-up address for the form",
+    "What access Tallybird needs from Stripe",
+    "Which invoice sources it reads",
+    "Where client data is stored and for how long",
+    "How to cancel and export",
+    "Company name, number and contact email",
+    "Confirm the 29 pounds is flat for any number of clients above three",
+    "Confirm how Tallybird treats refunds, and payments with no invoice",
+    "Self-host the font"
+  ]
+}

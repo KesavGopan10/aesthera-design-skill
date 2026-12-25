@@ -1,0 +1,1362 @@
+{
+ "about": "Design styles as working instructions. \"cliche\" is the lazy version to avoid. \"mixes\" lists styles that combine well: let one lead and borrow only one trait from the other. \"faces\" are starting points from fonts.json, not defaults.",
+ "items": [
+  {
+   "id": "swiss",
+   "name": "Swiss International",
+   "group": "modern",
+   "essence": "The grid does the talking.",
+   "mood": "clear, orderly, neutral, confident, exact",
+   "look": "Strict columns, flush-left text, large empty fields, photographs instead of ornament.",
+   "type": "One neutral grotesque in two or three sizes with big jumps between them. No centring.",
+   "faces": [
+    "Switzer",
+    "Archivo",
+    "Schibsted Grotesk",
+    "Libre Franklin"
+   ],
+   "color": "Paper white or one flat colour, black text, one signal colour used for meaning.",
+   "layout": "A visible 12-column logic. Headline on column 1, detail starting at column 5 or 7, everything sharing baselines.",
+   "components": "Text links, ruled tables, square buttons. Few boxes.",
+   "motion": "Almost none: quick cuts, no bounce.",
+   "suits": [
+    "architecture",
+    "culture",
+    "finance",
+    "institutions",
+    "studios"
+   ],
+   "avoid": "The content is thin. Swiss layouts expose weak words.",
+   "build": "CSS grid with named lines, subgrid for shared baselines, text-box trim for optical alignment.",
+   "cliche": "Hairlines everywhere and tiny grey captions that carry no information.",
+   "refs": [
+    "area17",
+    "pentagram",
+    "big",
+    "rauno",
+    "ramp"
+   ],
+   "mixes": [
+    "constructivism",
+    "kinetic-type",
+    "3d-editorial"
+   ]
+  },
+  {
+   "id": "neo-brutalism",
+   "name": "Neo-Brutalism",
+   "group": "modern",
+   "essence": "Blunt, cheerful and obvious.",
+   "mood": "blunt, cheerful, loud, playful, direct",
+   "look": "Thick outlines, flat bright fills, hard offset shadows, big buttons.",
+   "type": "Heavy sans or slab. Tight, large, slightly awkward.",
+   "faces": [
+    "Archivo",
+    "Bricolage Grotesque",
+    "Chubbo",
+    "Tanker"
+   ],
+   "color": "Two or three flat hues and black. No tints.",
+   "layout": "Chunky blocks that touch or overlap.",
+   "components": "Buttons that visibly press down; inputs with 2 to 3 px outlines.",
+   "motion": "Short, stepped, physical.",
+   "suits": [
+    "creator tools",
+    "food",
+    "events",
+    "education",
+    "youth brands"
+   ],
+   "avoid": "Trust and calm come first, as in health or banking.",
+   "build": "One border width token, one shadow offset token, zero blur.",
+   "cliche": "Yellow, pink and a 4 px black shadow on every card. It is a kit now.",
+   "refs": [],
+   "mixes": [
+    "flat-colour",
+    "memphis",
+    "collage"
+   ]
+  },
+  {
+   "id": "minimalism",
+   "name": "Experimental Minimalism",
+   "group": "modern",
+   "essence": "One idea, nothing in its way.",
+   "mood": "calm, quiet, focused, confident, sparse",
+   "look": "Very few elements, one of them surprising in size, place or behaviour.",
+   "type": "A single face with real character, because there is nowhere to hide.",
+   "faces": [
+    "Hanken Grotesk",
+    "Afacad Flux",
+    "Synonym",
+    "Spectral"
+   ],
+   "color": "Near-monochrome with one exact, unusual tint.",
+   "layout": "Large areas left open on purpose, with the content tied to an edge.",
+   "components": "Links and one control. Everything else is removed.",
+   "motion": "One precise movement.",
+   "suits": [
+    "portfolios",
+    "studios",
+    "single products",
+    "writing"
+   ],
+   "avoid": "There is a lot to compare or do.",
+   "build": "Set spacing first. Remove a thing, look, and put it back only if it is missed.",
+   "cliche": "A centred sentence in the middle of nothing.",
+   "refs": [
+    "are-na",
+    "runway",
+    "elevenlabs",
+    "brittanychiang",
+    "hem"
+   ],
+   "mixes": [
+    "swiss",
+    "japanese-minimalism",
+    "3d-editorial"
+   ]
+  },
+  {
+   "id": "editorial",
+   "name": "Editorial",
+   "group": "modern",
+   "essence": "Paced like a good magazine.",
+   "mood": "cultured, considered, literary, calm",
+   "look": "Contrast between large and small, pictures that change scale, pull quotes, columns.",
+   "type": "A display face and a reading face with clearly different jobs. Real italics, real numerals.",
+   "faces": [
+    "Newsreader",
+    "Libre Caslon Condensed",
+    "Gambetta",
+    "Schibsted Grotesk"
+   ],
+   "color": "Taken from the photography. One ink, one ground, one spot colour.",
+   "layout": "Uneven columns, text wrapping around pictures, one page that breaks the grid.",
+   "components": "Bylines, captions, indexes, footnotes.",
+   "motion": "Quiet: images settle, nothing flies.",
+   "suits": [
+    "media",
+    "fashion",
+    "food",
+    "culture",
+    "architecture",
+    "premium retail"
+   ],
+   "avoid": "Pictures are poor, or there is nothing to read.",
+   "build": "Named grid areas per story rather than one repeated section. Drop caps with initial-letter as an extra.",
+   "cliche": "Cream background, thin serif, terracotta accent, hairline rules.",
+   "refs": [
+    "rest-of-world",
+    "pentagram",
+    "bellroy",
+    "hem",
+    "kinfolk",
+    "anthropic"
+   ],
+   "mixes": [
+    "3d-editorial",
+    "digital-brutalism",
+    "collage"
+   ]
+  },
+  {
+   "id": "bento",
+   "name": "Bento",
+   "group": "modern",
+   "essence": "A summary you can take in at one glance.",
+   "mood": "tidy, modular, practical",
+   "look": "Tiles of different sizes in one tidy frame, each showing one thing working.",
+   "type": "Short labels, one size per tile role.",
+   "faces": [
+    "Onest",
+    "Mona Sans",
+    "Wix Madefor Text"
+   ],
+   "color": "One ground, tiles one step away, colour inside the demonstrations.",
+   "layout": "Tile size equals importance. No two neighbours alike.",
+   "components": "Tiles that contain live miniatures.",
+   "motion": "Each tile moves only when it is used.",
+   "suits": [
+    "product overviews",
+    "dashboards",
+    "feature round-ups"
+   ],
+   "avoid": "The points form an argument in order. Tiles have no order.",
+   "build": "CSS grid with spans, container queries inside each tile.",
+   "cliche": "Six rounded cards, each with an icon, a title and a sentence.",
+   "refs": [],
+   "mixes": [
+    "swiss",
+    "flat-colour"
+   ]
+  },
+  {
+   "id": "glassmorphism",
+   "name": "Glass",
+   "group": "modern",
+   "essence": "Layers you can see through.",
+   "mood": "light, layered, cool",
+   "look": "Frosted panels over something worth blurring.",
+   "type": "Medium weights, because thin type disappears on glass.",
+   "faces": [
+    "Red Hat Text",
+    "Onest"
+   ],
+   "color": "Comes from what lies behind.",
+   "layout": "Few layers, clear order of depth.",
+   "components": "Toolbars, media controls and sheets over pictures or maps.",
+   "motion": "Panels slide; the blur never animates.",
+   "suits": [
+    "media players",
+    "maps",
+    "camera and photo tools"
+   ],
+   "avoid": "Nothing is behind the glass, or text sits on it for long reading.",
+   "build": "backdrop-filter with a solid fallback colour and a tested contrast at the worst point behind it.",
+   "cliche": "Glass cards over a purple mesh gradient.",
+   "refs": [],
+   "mixes": [
+    "cinematic",
+    "spatial"
+   ]
+  },
+  {
+   "id": "neumorphism",
+   "name": "Soft Relief",
+   "group": "modern",
+   "essence": "Controls that look moulded from one material.",
+   "mood": "tactile, soft, physical",
+   "look": "One surface with raised and pressed areas, lit from one side.",
+   "type": "Simple rounded sans, dark enough to read.",
+   "faces": [
+    "Pilcrow Rounded",
+    "Red Hat Text"
+   ],
+   "color": "One mid-tone material. Colour shows state.",
+   "layout": "A control panel, not a page.",
+   "components": "Knobs, switches and pads.",
+   "motion": "Press and release.",
+   "suits": [
+    "music tools",
+    "home control",
+    "calculators"
+   ],
+   "avoid": "Edges must be obvious to people with low vision.",
+   "build": "Add a real outline of at least 3:1 to every control. Relief alone is not enough.",
+   "cliche": "Grey on grey with invisible buttons.",
+   "refs": [
+    "teenage-engineering"
+   ],
+   "mixes": [
+    "spatial",
+    "industrial"
+   ]
+  },
+  {
+   "id": "maximalism",
+   "name": "Maximalism",
+   "group": "modern",
+   "essence": "More, but organised.",
+   "mood": "abundant, loud, festive, rich, colourful",
+   "look": "Pattern, colour, type and pictures at full volume, held by one strict rule.",
+   "type": "Two or three loud faces, each with one job.",
+   "faces": [
+    "Anybody",
+    "Bagel Fat One",
+    "Melodrama",
+    "Dela Gothic One"
+   ],
+   "color": "Five or more hues with fixed roles.",
+   "layout": "Dense and layered, but on a firm grid.",
+   "components": "Stickers, tickers, badges with something to say.",
+   "motion": "Lively in one zone at a time.",
+   "suits": [
+    "music",
+    "festivals",
+    "fashion",
+    "food",
+    "youth media"
+   ],
+   "avoid": "People arrive to finish a task.",
+   "build": "Write the one rule first, such as \"every section owns one hue\". Then break nothing else.",
+   "cliche": "Random stickers and marquees with no system.",
+   "refs": [
+    "the-verge",
+    "posthog",
+    "pudding",
+    "basecamp"
+   ],
+   "mixes": [
+    "collage",
+    "memphis",
+    "y2k"
+   ]
+  },
+  {
+   "id": "futuristic",
+   "name": "Futurist",
+   "group": "modern",
+   "essence": "A tool from a few years ahead.",
+   "mood": "precise, technical, forward, instrument",
+   "look": "Unfamiliar proportions, precise detail, unusual interface shapes.",
+   "type": "Wide or engineered faces, used sparingly.",
+   "faces": [
+    "Science Gothic",
+    "Funnel Display",
+    "Geologica",
+    "Technor"
+   ],
+   "color": "Cool neutrals with one functional light.",
+   "layout": "Panels sized by function, not by a card grid.",
+   "components": "Gauges, scales, schematic drawings.",
+   "motion": "Mechanical: start, travel, stop.",
+   "suits": [
+    "robotics",
+    "aerospace",
+    "mobility",
+    "instruments"
+   ],
+   "avoid": "The product is ordinary and the costume would oversell it.",
+   "build": "clip-path or corner-shape for a single repeated cut. SVG for scales.",
+   "cliche": "Dark blue, neon lines, hexagons.",
+   "refs": [
+    "oxide"
+   ],
+   "mixes": [
+    "industrial",
+    "spatial"
+   ]
+  },
+  {
+   "id": "cyberpunk",
+   "name": "Cyberpunk",
+   "group": "modern",
+   "essence": "Signal through noise.",
+   "mood": "tense, dark, urban, noisy",
+   "look": "Layered information, glitches, harsh light, mixed scripts.",
+   "type": "Condensed or pixel display with a plain reading face.",
+   "faces": [
+    "Handjet",
+    "Big Shoulders",
+    "Martian Mono"
+   ],
+   "color": "Dirty darks with two clashing lights. Not magenta and cyan by reflex.",
+   "layout": "Overlapping panels with one clean reading column.",
+   "components": "Status strips, warnings, coordinates that are real.",
+   "motion": "Interference in short bursts, never constant.",
+   "suits": [
+    "games",
+    "music",
+    "security events",
+    "fiction"
+   ],
+   "avoid": "Trust, health, money, or long reading.",
+   "build": "Limit glitch to transform and opacity. Offer a still version.",
+   "cliche": "Scanlines, neon pink and fake terminal text.",
+   "refs": [],
+   "mixes": [
+    "pixel",
+    "collage"
+   ]
+  },
+  {
+   "id": "retro-futurism",
+   "name": "Retro-Futurism",
+   "group": "modern",
+   "essence": "Tomorrow as imagined back then.",
+   "mood": "optimistic, nostalgic, adventurous",
+   "look": "Rounded capsules, striped colour bands, optimistic diagrams.",
+   "type": "Wide geometric display with period spacing.",
+   "faces": [
+    "Jost",
+    "Anybody",
+    "Righteous"
+   ],
+   "color": "Faded process colours: ochre, teal, brick, cream only as aged paper.",
+   "layout": "Poster-like, with sweeping shapes that lead to the action.",
+   "components": "Dials, tabs shaped like folders, badges.",
+   "motion": "Slow pans and rotations.",
+   "suits": [
+    "travel",
+    "audio",
+    "space",
+    "drinks"
+   ],
+   "avoid": "The audience will read it as a joke.",
+   "build": "SVG arcs and repeated bands from a single radius scale.",
+   "cliche": "Synthwave sunset with a grid floor.",
+   "refs": [],
+   "mixes": [
+    "illustrated",
+    "spatial"
+   ]
+  },
+  {
+   "id": "y2k",
+   "name": "Y2K",
+   "group": "modern",
+   "essence": "Shiny, playful and a bit too much.",
+   "mood": "shiny, playful, flirty, pink",
+   "look": "Chrome, bubbles, inflated type, tiny pixel icons.",
+   "type": "Rounded or stretched display with small bitmap-like labels.",
+   "faces": [
+    "Chubbo",
+    "Unbounded",
+    "Pixelify Sans"
+   ],
+   "color": "Icy blues, silver, one candy colour.",
+   "layout": "Windows, pop-ups and stickers on a loose grid.",
+   "components": "Glossy buttons that earn their gloss.",
+   "motion": "Bouncy and quick.",
+   "suits": [
+    "fashion",
+    "music",
+    "beauty",
+    "games"
+   ],
+   "avoid": "The audience is broad or older, or the message is serious.",
+   "build": "Layered inset shadows on one hero control only.",
+   "cliche": "Chrome blobs scattered on lilac.",
+   "refs": [],
+   "mixes": [
+    "maximalism",
+    "spatial"
+   ]
+  },
+  {
+   "id": "digital-brutalism",
+   "name": "Digital Brutalism",
+   "group": "modern",
+   "essence": "The browser, undisguised.",
+   "mood": "raw, honest, plain, stubborn",
+   "look": "System or default-looking type, raw links, exposed structure, extreme scale.",
+   "type": "Arial-like or monospace, at sizes nobody expects.",
+   "faces": [
+    "Special Gothic",
+    "IBM Plex Mono",
+    "Courier Prime"
+   ],
+   "color": "White, black, link blue, one alarm colour.",
+   "layout": "Lists and tables, or things placed with no apology.",
+   "components": "Underlined links, native controls, real tables.",
+   "motion": "None, or abrupt.",
+   "suits": [
+    "architecture",
+    "art",
+    "research",
+    "engineering",
+    "archives"
+   ],
+   "avoid": "Newcomers need guidance and reassurance.",
+   "build": "Semantic HTML with very little CSS. It must still be easy to use.",
+   "cliche": "Monospace and random borders used as decoration.",
+   "refs": [
+    "planetscale",
+    "oma",
+    "are-na"
+   ],
+   "mixes": [
+    "editorial",
+    "kinetic-type",
+    "archival"
+   ]
+  },
+  {
+   "id": "avant-garde",
+   "name": "Avant-Garde",
+   "group": "artistic",
+   "essence": "Break one rule, loudly, for a reason.",
+   "mood": "provocative, daring, strange",
+   "look": "Rotated, cropped or enormous elements, unexpected reading order.",
+   "type": "Extreme contrast in size, width or direction.",
+   "faces": [
+    "Anybody",
+    "Imbue",
+    "Syne"
+   ],
+   "color": "Stark, or deliberately clashing.",
+   "layout": "Built around one tension: diagonal, crop or collision.",
+   "components": "Ordinary controls, so the page stays usable.",
+   "motion": "Sudden changes of state.",
+   "suits": [
+    "art",
+    "performance",
+    "fashion",
+    "exhibitions"
+   ],
+   "avoid": "Visitors must find facts fast.",
+   "build": "Break the visual order, never the HTML order.",
+   "cliche": "Everything tilted three degrees.",
+   "refs": [
+    "oma"
+   ],
+   "mixes": [
+    "kinetic-type",
+    "collage",
+    "surrealism"
+   ]
+  },
+  {
+   "id": "bauhaus",
+   "name": "Bauhaus",
+   "group": "artistic",
+   "essence": "Shape follows purpose.",
+   "mood": "rational, bold, geometric, playful",
+   "look": "Circles, squares and triangles as working parts; primary colours; diagonals.",
+   "type": "Geometric sans, often lowercase.",
+   "faces": [
+    "Jost",
+    "Josefin Sans",
+    "Red Hat Display"
+   ],
+   "color": "Primary hues, adjusted so they are not toy-like, with black and off-white.",
+   "layout": "Shapes set the grid; text sits against them.",
+   "components": "Shape means something: circle is play, square is stop.",
+   "motion": "Rotation and translation of whole shapes.",
+   "suits": [
+    "education",
+    "design",
+    "architecture",
+    "music"
+   ],
+   "avoid": "Shapes would only decorate.",
+   "build": "Define shape roles in the design contract and reuse them for icons and states.",
+   "cliche": "Random circles and quarter arcs in the corners.",
+   "refs": [],
+   "mixes": [
+    "constructivism",
+    "flat-colour",
+    "swiss"
+   ]
+  },
+  {
+   "id": "constructivism",
+   "name": "Constructivism",
+   "group": "artistic",
+   "essence": "Type and shape build a message.",
+   "mood": "urgent, political, bold, loud",
+   "look": "Diagonals, heavy bars, cut-out photographs, few colours.",
+   "type": "Condensed or block capitals.",
+   "faces": [
+    "Sofia Sans Extra Condensed",
+    "League Gothic",
+    "Tanker"
+   ],
+   "color": "Red, black, paper. Better: swap red for a colour from the subject.",
+   "layout": "A strong diagonal or stack that points at the action.",
+   "components": "Bars, arrows and numerals used as structure.",
+   "motion": "Parts slide into place and lock.",
+   "suits": [
+    "campaigns",
+    "labour",
+    "sport",
+    "industry",
+    "culture"
+   ],
+   "avoid": "The political echo would mislead.",
+   "build": "One rotation angle token. Keep long text level.",
+   "cliche": "A red wedge on black for a payroll app.",
+   "refs": [
+    "mistral",
+    "teenage-engineering",
+    "big"
+   ],
+   "mixes": [
+    "swiss",
+    "kinetic-type"
+   ]
+  },
+  {
+   "id": "memphis",
+   "name": "Memphis",
+   "group": "artistic",
+   "essence": "Pattern with a grin.",
+   "mood": "fun, silly, bright, childlike, pink",
+   "look": "Squiggles, terrazzo, clashing pastels, odd furniture-like shapes.",
+   "type": "Friendly geometric with one strange display face.",
+   "faces": [
+    "Gabarito",
+    "Chubbo",
+    "Unbounded"
+   ],
+   "color": "Pastels plus black pattern.",
+   "layout": "Blocks and pattern fields around clean text areas.",
+   "components": "Patterned edges, plain insides.",
+   "motion": "Wobble on touch.",
+   "suits": [
+    "children",
+    "sweets",
+    "events",
+    "learning"
+   ],
+   "avoid": "A serious or premium tone is needed.",
+   "build": "SVG patterns as mask or background, one per section.",
+   "cliche": "Confetti behind a normal template.",
+   "refs": [],
+   "mixes": [
+    "neo-brutalism",
+    "maximalism"
+   ]
+  },
+  {
+   "id": "japanese-minimalism",
+   "name": "Japanese Minimalism",
+   "group": "artistic",
+   "essence": "Space that has been considered.",
+   "mood": "calm, quiet, careful, natural, gentle",
+   "look": "Asymmetric balance, quiet materials, vertical accents, small precise text.",
+   "type": "Mincho or calm gothic; generous leading.",
+   "faces": [
+    "Shippori Mincho",
+    "Zen Kaku Gothic New",
+    "Zen Old Mincho"
+   ],
+   "color": "Ink, stone, moss, indigo, unbleached paper.",
+   "layout": "Off-centre, with one still object and wide margins.",
+   "components": "Fine text links. Few frames.",
+   "motion": "Slow fades between states.",
+   "suits": [
+    "tea",
+    "craft",
+    "hospitality",
+    "skincare",
+    "ceramics"
+   ],
+   "avoid": "Borrowed as decoration with no link to the subject.",
+   "build": "writing-mode: vertical-rl for real Japanese text, not for effect.",
+   "cliche": "Cream page, tiny grey serif, one red circle.",
+   "refs": [
+    "kinfolk"
+   ],
+   "mixes": [
+    "minimalism",
+    "editorial"
+   ]
+  },
+  {
+   "id": "organic",
+   "name": "Organic",
+   "group": "artistic",
+   "essence": "Grown, not drawn with a ruler.",
+   "mood": "warm, natural, gentle, friendly, handmade",
+   "look": "Irregular outlines, natural texture, soft but not round-by-default forms.",
+   "type": "Humanist or softly irregular faces.",
+   "faces": [
+    "Erode",
+    "Petrona",
+    "Commissioner",
+    "Sentient"
+   ],
+   "color": "From one real specimen: bark, lichen, clay, kelp.",
+   "layout": "Flowing order with uneven columns.",
+   "components": "Shapes cut from one family of curves.",
+   "motion": "Slow growth and settling.",
+   "suits": [
+    "food",
+    "wellbeing",
+    "farming",
+    "conservation"
+   ],
+   "avoid": "It would soften something that must be precise.",
+   "build": "SVG clip paths traced from a real object.",
+   "cliche": "Sage green blobs and a leaf icon.",
+   "refs": [
+    "headspace",
+    "brilliant"
+   ],
+   "mixes": [
+    "illustrated",
+    "collage",
+    "editorial"
+   ]
+  },
+  {
+   "id": "surrealism",
+   "name": "Surrealism",
+   "group": "artistic",
+   "essence": "Two true things that should not meet.",
+   "mood": "dreamlike, strange, poetic",
+   "look": "One impossible picture shown calmly.",
+   "type": "Classical and quiet, so the picture can be strange.",
+   "faces": [
+    "Gambetta",
+    "Bodoni Moda",
+    "Boska"
+   ],
+   "color": "Natural light, one unnatural colour.",
+   "layout": "A stage: one scene, much air.",
+   "components": "Plain controls.",
+   "motion": "One slow impossibility.",
+   "suits": [
+    "fragrance",
+    "music",
+    "art",
+    "fiction",
+    "travel"
+   ],
+   "avoid": "Clarity about a product is the point.",
+   "build": "A still image or short loop with a proper text description.",
+   "cliche": "Floating statues and clouds in pastel.",
+   "refs": [],
+   "mixes": [
+    "cinematic",
+    "editorial"
+   ]
+  },
+  {
+   "id": "collage",
+   "name": "Collage",
+   "group": "artistic",
+   "essence": "Found pieces, new meaning.",
+   "mood": "curious, layered, handmade, lively",
+   "look": "Cut edges, mixed scales, print textures, tape and shadow used honestly.",
+   "type": "One strong face against scraps of printed type.",
+   "faces": [
+    "Special Gothic",
+    "Trench Slab",
+    "Reenie Beanie"
+   ],
+   "color": "From the scraps, tied together by one ink.",
+   "layout": "Overlaps with one clear reading path.",
+   "components": "Cut-outs as links, with real text labels.",
+   "motion": "Pieces lift or shift when used.",
+   "suits": [
+    "music",
+    "publishing",
+    "heritage",
+    "campaigns",
+    "food"
+   ],
+   "avoid": "You do not have the rights to the source pictures.",
+   "build": "Transparent AVIF cut-outs. Public-domain archives are good sources.",
+   "cliche": "Torn paper edges on stock photos.",
+   "refs": [
+    "pudding"
+   ],
+   "mixes": [
+    "analog",
+    "maximalism",
+    "editorial"
+   ]
+  },
+  {
+   "id": "analog",
+   "name": "Analogue Print",
+   "group": "artistic",
+   "essence": "It feels like someone made it.",
+   "mood": "warm, handmade, friendly, nostalgic, tactile",
+   "look": "Halftone, misregistration, stamps, handwriting, paper with a reason.",
+   "type": "Working faces: typewriter, wood type, stencil.",
+   "faces": [
+    "Besley",
+    "Courier Prime",
+    "Bespoke Stencil",
+    "Trench Slab"
+   ],
+   "color": "Two or three inks that overprint.",
+   "layout": "Formats from print: ticket, label, ledger, map.",
+   "components": "Stamps for status, tickets for bookings.",
+   "motion": "Stamp, tear, turn.",
+   "suits": [
+    "food",
+    "craft",
+    "travel",
+    "record shops",
+    "notebooks"
+   ],
+   "avoid": "Texture would sit under long text.",
+   "build": "mix-blend-mode: multiply for overprint; SVG filters on small areas only.",
+   "cliche": "Grain overlay on everything.",
+   "refs": [
+    "basecamp",
+    "pudding",
+    "posthog"
+   ],
+   "mixes": [
+    "collage",
+    "archival",
+    "illustrated"
+   ]
+  },
+  {
+   "id": "kinetic-type",
+   "name": "Kinetic Typography",
+   "group": "artistic",
+   "essence": "The words perform.",
+   "mood": "energetic, loud, expressive",
+   "look": "Type is the picture: stretching, stepping, filling the screen.",
+   "type": "Variable faces with width, weight or optical-size axes.",
+   "faces": [
+    "Anybody",
+    "Roboto Flex",
+    "Mona Sans",
+    "Archivo"
+   ],
+   "color": "Two colours at most.",
+   "layout": "One line can fill the screen; the rest is calm.",
+   "components": "Plain, so the type leads.",
+   "motion": "One axis moves, tied to a meaning in the word.",
+   "suits": [
+    "agencies",
+    "launches",
+    "music",
+    "sport",
+    "campaigns"
+   ],
+   "avoid": "The words are long or translated often.",
+   "build": "Animate transform, or font-variation-settings on a few letters only. Real text in the HTML.",
+   "cliche": "Every headline split into letters that fade up.",
+   "refs": [
+    "wise",
+    "bellroy",
+    "rauno",
+    "obys",
+    "the-verge"
+   ],
+   "mixes": [
+    "swiss",
+    "flat-colour",
+    "digital-brutalism"
+   ]
+  },
+  {
+   "id": "spatial",
+   "name": "Spatial Interface",
+   "group": "immersive",
+   "essence": "Depth tells you what is near.",
+   "mood": "deep, physical, exploratory",
+   "look": "Real layers, light from one direction, objects with sides.",
+   "type": "Clear sans at medium weight.",
+   "faces": [
+    "Red Hat Display",
+    "Hanken Grotesk"
+   ],
+   "color": "Neutral surroundings, coloured objects.",
+   "layout": "Foreground, middle and background each have a job.",
+   "components": "Panels that come forward when active.",
+   "motion": "Camera moves are small and tied to input.",
+   "suits": [
+    "product viewers",
+    "maps",
+    "planning tools"
+   ],
+   "avoid": "Flat would be faster to use.",
+   "build": "CSS perspective for two or three layers; Three.js only for true objects.",
+   "cliche": "Cards that tilt toward the pointer.",
+   "refs": [
+    "lusion",
+    "oxide",
+    "teenage-engineering",
+    "bruno-simon"
+   ],
+   "mixes": [
+    "3d-editorial",
+    "futuristic"
+   ]
+  },
+  {
+   "id": "3d-editorial",
+   "name": "3D Editorial",
+   "group": "immersive",
+   "essence": "A magazine whose pictures have a back side.",
+   "mood": "premium, sculptural, considered",
+   "look": "Strong typographic layout with one or two real objects placed like photographs.",
+   "type": "Editorial pairing, large and confident.",
+   "faces": [
+    "Libre Caslon Condensed",
+    "Gambetta",
+    "Switzer"
+   ],
+   "color": "Ground taken from the object, or its opposite.",
+   "layout": "The object breaks the column and text answers it.",
+   "components": "Captions, plate numbers and turnable figures.",
+   "motion": "The object turns a few degrees as you read.",
+   "suits": [
+    "architecture",
+    "furniture",
+    "watches",
+    "museums",
+    "hardware"
+   ],
+   "avoid": "The object adds no information.",
+   "build": "model-viewer or one React Three Fiber canvas per object, with a poster image.",
+   "cliche": "A glossy abstract shape beside a serif headline.",
+   "refs": [
+    "oryzo",
+    "oxide"
+   ],
+   "mixes": [
+    "editorial",
+    "swiss"
+   ]
+  },
+  {
+   "id": "interactive-story",
+   "name": "Interactive Story",
+   "group": "immersive",
+   "essence": "Understanding by doing.",
+   "mood": "curious, patient, explanatory",
+   "look": "A reading column with figures you can change.",
+   "type": "A reading face that lasts, and small clear labels.",
+   "faces": [
+    "Literata",
+    "Source Serif 4",
+    "Atkinson Hyperlegible Next"
+   ],
+   "color": "Calm page; colour belongs to the figures and keeps its meaning throughout.",
+   "layout": "Text and figure side by side, or figure then text on phones.",
+   "components": "Sliders, toggles, step buttons.",
+   "motion": "Figures respond at once. Nothing plays by itself.",
+   "suits": [
+    "education",
+    "journalism",
+    "science",
+    "policy"
+   ],
+   "avoid": "One picture would explain it.",
+   "build": "Every figure needs a text result and keyboard control.",
+   "cliche": "Scroll-jacked slides with one sentence each.",
+   "refs": [
+    "ciechanow",
+    "brilliant",
+    "pudding"
+   ],
+   "mixes": [
+    "editorial",
+    "motion-driven"
+   ]
+  },
+  {
+   "id": "immersive-scroll",
+   "name": "Immersive Scrolling",
+   "group": "immersive",
+   "essence": "The scroll bar is a timeline.",
+   "mood": "dramatic, absorbing, slow",
+   "look": "Scenes that assemble, change or travel as you move.",
+   "type": "Short lines, large, on steady ground.",
+   "faces": [
+    "Archivo",
+    "Epilogue"
+   ],
+   "color": "Shifts with the story, in few steps.",
+   "layout": "Three to five scenes. Release the visitor between them.",
+   "components": "A visible way to skip.",
+   "motion": "Directly tied to scroll, never delayed or captured.",
+   "suits": [
+    "launches",
+    "annual reports",
+    "heritage",
+    "travel"
+   ],
+   "avoid": "People come back often, or want one fact.",
+   "build": "position: sticky with animation-timeline: view(). Finished state is the default.",
+   "cliche": "Every section fades up.",
+   "refs": [
+    "oryzo"
+   ],
+   "mixes": [
+    "cinematic",
+    "interactive-story"
+   ]
+  },
+  {
+   "id": "webgl",
+   "name": "WebGL Experience",
+   "group": "immersive",
+   "essence": "A place, not a page.",
+   "mood": "playful, absorbing, exploratory",
+   "look": "A drawn world or material that responds.",
+   "type": "Quiet interface type over a rich scene.",
+   "faces": [
+    "Hanken Grotesk",
+    "Synonym"
+   ],
+   "color": "Comes from light and material.",
+   "layout": "The scene first, with a plain text route beside it.",
+   "components": "Minimal controls and a skip button.",
+   "motion": "Continuous but gentle; paused when hidden.",
+   "suits": [
+    "studios",
+    "culture",
+    "games",
+    "launches"
+   ],
+   "avoid": "Phones, slow networks or search traffic matter most.",
+   "build": "See workflows/3d.md for the decision, budgets and fallback.",
+   "cliche": "Particles that follow the pointer.",
+   "refs": [
+    "bruno-simon",
+    "lusion",
+    "active-theory",
+    "oryzo"
+   ],
+   "mixes": [
+    "cinematic",
+    "spatial"
+   ]
+  },
+  {
+   "id": "motion-driven",
+   "name": "Motion-Driven Interface",
+   "group": "immersive",
+   "essence": "Change explains itself.",
+   "mood": "responsive, lively, helpful",
+   "look": "A still, clear layout in which every state change shows where things went.",
+   "type": "Plain and legible.",
+   "faces": [
+    "Onest",
+    "Red Hat Text"
+   ],
+   "color": "State colours do the work.",
+   "layout": "Stable, so that movement stands out.",
+   "components": "Lists that reorder, panels that grow from their button.",
+   "motion": "120 to 300 ms, interruptible, from the point of touch.",
+   "suits": [
+    "apps",
+    "onboarding",
+    "dashboards",
+    "shops"
+   ],
+   "avoid": "Used constantly: speed matters more than delight.",
+   "build": "View transitions, or Motion for layout changes.",
+   "cliche": "Hover lifts on every card.",
+   "refs": [
+    "linear",
+    "duolingo"
+   ],
+   "mixes": [
+    "service",
+    "bento"
+   ]
+  },
+  {
+   "id": "dark-technical",
+   "name": "Dark Technical",
+   "group": "modern",
+   "essence": "A working environment at night.",
+   "mood": "focused, serious, technical, precise",
+   "look": "Deep ground, precise type, the real interface as the picture.",
+   "type": "An engineered sans; monospace only for code and values.",
+   "faces": [
+    "IBM Plex Sans",
+    "Mona Sans",
+    "Martian Mono"
+   ],
+   "color": "A dark with a real hue, not default blue-black. Light text at two strengths.",
+   "layout": "Left-aligned and dense, sized by the interface shown.",
+   "components": "Real windows, logs, commands that can be copied.",
+   "motion": "What the product really does.",
+   "suits": [
+    "developer tools",
+    "observability",
+    "audio",
+    "film"
+   ],
+   "avoid": "You are choosing it because the product is technical.",
+   "build": "Check muted text at 4.5:1 on the darkest and lightest surfaces.",
+   "cliche": "Near-black, tight grotesque, thin borders, glow behind a screenshot.",
+   "refs": [
+    "linear",
+    "oxide",
+    "zed",
+    "resend"
+   ],
+   "mixes": [
+    "industrial",
+    "digital-brutalism"
+   ]
+  },
+  {
+   "id": "cinematic",
+   "name": "Cinematic",
+   "group": "immersive",
+   "essence": "One frame worth pausing on.",
+   "mood": "dramatic, moody, emotional",
+   "look": "Wide pictures, real light, very little text.",
+   "type": "Restrained titles, as in film.",
+   "faces": [
+    "Spectral",
+    "Afacad Flux",
+    "Libre Franklin"
+   ],
+   "color": "Graded to the footage.",
+   "layout": "Full-width frames, varied in shot size.",
+   "components": "Chapters, captions, play controls.",
+   "motion": "Cuts and slow pushes.",
+   "suits": [
+    "film",
+    "travel",
+    "cars",
+    "music",
+    "AI video"
+   ],
+   "avoid": "Your footage is stock.",
+   "build": "Short muted loops with poster frames and a pause button. Captions for speech.",
+   "cliche": "Drone footage behind a centred headline.",
+   "refs": [
+    "runway",
+    "oryzo",
+    "mercury",
+    "railway",
+    "active-theory"
+   ],
+   "mixes": [
+    "editorial",
+    "surrealism"
+   ]
+  },
+  {
+   "id": "pixel",
+   "name": "Pixel and Dot-Matrix",
+   "group": "artistic",
+   "essence": "A small kit, strictly kept.",
+   "mood": "nostalgic, playful, strict",
+   "look": "One pixel grid for pictures, icons and display type.",
+   "type": "Dot or pixel display with a normal reading face.",
+   "faces": [
+    "Doto",
+    "Handjet",
+    "Pixelify Sans"
+   ],
+   "color": "A limited palette of four to eight colours.",
+   "layout": "Blocks that share the same unit.",
+   "components": "Icons and dividers from the same tiles.",
+   "motion": "Stepped frames, not smooth tweens.",
+   "suits": [
+    "games",
+    "hardware",
+    "developer tools",
+    "tickets"
+   ],
+   "avoid": "The rest of the site ignores the grid.",
+   "build": "steps() easing and image-rendering: pixelated at whole-number scales.",
+   "cliche": "A pixel font on a normal landing page.",
+   "refs": [
+    "mistral"
+   ],
+   "mixes": [
+    "constructivism",
+    "industrial"
+   ]
+  },
+  {
+   "id": "flat-colour",
+   "name": "Flat Colour",
+   "group": "modern",
+   "essence": "Recognised from across the street.",
+   "mood": "bold, friendly, cheerful, confident, pink",
+   "look": "Two strong flat colours, huge type, no effects.",
+   "type": "One very heavy face.",
+   "faces": [
+    "Archivo",
+    "Tanker",
+    "Bagel Fat One",
+    "Epilogue"
+   ],
+   "color": "An unusual pair with at least 7:1 contrast.",
+   "layout": "Full-width fields that change colour by section role.",
+   "components": "Big solid buttons.",
+   "motion": "Fields slide or wipe.",
+   "suits": [
+    "consumer finance",
+    "food",
+    "delivery",
+    "campaigns"
+   ],
+   "avoid": "Long reading or dense data.",
+   "build": "Pair grounds and inks in the tokens so no one can combine them wrongly.",
+   "cliche": "Bright green because another brand did.",
+   "refs": [
+    "wise",
+    "duolingo",
+    "headspace"
+   ],
+   "mixes": [
+    "kinetic-type",
+    "illustrated"
+   ]
+  },
+  {
+   "id": "illustrated",
+   "name": "Illustrated World",
+   "group": "artistic",
+   "essence": "A place only you could own.",
+   "mood": "warm, friendly, playful, reassuring",
+   "look": "One drawing style across scenes, characters and small spots.",
+   "type": "A face with the same line quality as the drawing.",
+   "faces": [
+    "Besley",
+    "Shantell Sans",
+    "Bricolage Grotesque",
+    "Alegreya"
+   ],
+   "color": "From the drawing palette.",
+   "layout": "Scenes hold the interface; text sits in calm areas.",
+   "components": "Characters show states, such as empty or error.",
+   "motion": "Small loops: a light, a wing, smoke.",
+   "suits": [
+    "education",
+    "health",
+    "developer tools",
+    "travel",
+    "children"
+   ],
+   "avoid": "You cannot keep the drawing consistent.",
+   "build": "Layered SVG or AVIF with separate phone crops.",
+   "cliche": "Flat purple people with tiny heads.",
+   "refs": [
+    "railway",
+    "duolingo",
+    "posthog"
+   ],
+   "mixes": [
+    "organic",
+    "analog",
+    "retro-futurism"
+   ]
+  },
+  {
+   "id": "service",
+   "name": "Service Design",
+   "group": "modern",
+   "essence": "Out of the way.",
+   "mood": "calm, clear, trustworthy, practical, reassuring, caring",
+   "look": "Plain pages, obvious order, big targets.",
+   "type": "One highly legible sans at 18 px or more.",
+   "faces": [
+    "Atkinson Hyperlegible Next",
+    "Public Sans",
+    "IBM Plex Sans"
+   ],
+   "color": "High contrast; colour marks state only.",
+   "layout": "One question or task per screen.",
+   "components": "Native controls with visible labels, helpful errors.",
+   "motion": "None needed.",
+   "suits": [
+    "health",
+    "government",
+    "banking",
+    "insurance",
+    "booking"
+   ],
+   "avoid": "The goal is desire, not completion.",
+   "build": "Start from native HTML controls and add styling last.",
+   "cliche": "A plain template that nobody tested.",
+   "refs": [
+    "gov-uk",
+    "nhs"
+   ],
+   "mixes": [
+    "swiss",
+    "motion-driven"
+   ]
+  },
+  {
+   "id": "art-deco",
+   "name": "Art Deco",
+   "group": "artistic",
+   "essence": "Geometry dressed for the evening.",
+   "mood": "glamorous, elegant, luxurious, formal",
+   "look": "Stepped forms, fans, symmetry, metal lines on deep colour.",
+   "type": "Tall geometric capitals with refined text.",
+   "faces": [
+    "Limelight",
+    "Josefin Sans",
+    "Gilda Display"
+   ],
+   "color": "Deep green, oxblood or ink with a flat metallic tone.",
+   "layout": "Formal symmetry. A rare case where centring is right.",
+   "components": "Framed panels with stepped corners.",
+   "motion": "Curtain-like openings.",
+   "suits": [
+    "hotels",
+    "theatre",
+    "jewellery",
+    "cocktails"
+   ],
+   "avoid": "The era has no link to the subject.",
+   "build": "SVG borders with border-image; one motif at three sizes.",
+   "cliche": "Gold gradient text on black.",
+   "refs": [],
+   "mixes": [
+    "cinematic",
+    "illustrated"
+   ]
+  },
+  {
+   "id": "archival",
+   "name": "Archive and Ledger",
+   "group": "artistic",
+   "essence": "Evidence, carefully labelled.",
+   "mood": "scholarly, careful, quiet, trustworthy",
+   "look": "Catalogue numbers, specimen photographs, tables, margins full of notes.",
+   "type": "A bookish serif with a plain sans for labels.",
+   "faces": [
+    "Brygada 1918",
+    "STIX Two Text",
+    "Libre Franklin"
+   ],
+   "color": "Document colours from the real collection: blueprint, carbon, manila.",
+   "layout": "Entry-based: picture, number, facts, note.",
+   "components": "Filters, indexes, ruled records.",
+   "motion": "Drawers open, records expand.",
+   "suits": [
+    "museums",
+    "libraries",
+    "wine",
+    "science",
+    "vintage retail"
+   ],
+   "avoid": "There are no real records to show.",
+   "build": "Definition lists and tables with subgrid. Numbers must be real.",
+   "cliche": "Fake reference codes as decoration.",
+   "refs": [
+    "big"
+   ],
+   "mixes": [
+    "editorial",
+    "analog",
+    "digital-brutalism"
+   ]
+  },
+  {
+   "id": "industrial",
+   "name": "Industrial Label",
+   "group": "modern",
+   "essence": "Made to be read in a workshop.",
+   "mood": "practical, sturdy, workshop, honest, measured",
+   "look": "Warning bands, stencils, part numbers, panels and fixings.",
+   "type": "Condensed gothics, stencils, wide monospace.",
+   "faces": [
+    "Big Shoulders",
+    "Bespoke Stencil",
+    "Martian Mono",
+    "Trench Slab"
+   ],
+   "color": "Enamel colours with one safety hue that means caution.",
+   "layout": "Panels sized by content, thick dividing lines.",
+   "components": "Plates, gauges, switches with clear on and off.",
+   "motion": "Switches click; nothing floats.",
+   "suits": [
+    "tools",
+    "logistics",
+    "energy",
+    "repair",
+    "hardware"
+   ],
+   "avoid": "It is a costume for a software product.",
+   "build": "Use the safety colour only for true warnings and the main action.",
+   "cliche": "Hazard stripes as decoration.",
+   "refs": [
+    "oxide",
+    "teenage-engineering"
+   ],
+   "mixes": [
+    "futuristic",
+    "constructivism",
+    "dark-technical"
+   ]
+  }
+ ]
+}

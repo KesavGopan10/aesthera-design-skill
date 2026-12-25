@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "project": {
+    "name": "Kiln Street Pottery",
+    "what": "A community pottery studio with classes, open bench time and a glaze room",
+    "audience": "Local adults trying clay for the first time, mostly booking on a phone in the evening",
+    "job": "Book a first class",
+    "surface": "persuade"
+  },
+  "direction": {
+    "name": "Glaze library",
+    "idea": "The wall of glaze test tiles is the way in.",
+    "source": "The studio's fired test tiles: unglazed stoneware, iron oxide pencil numbers, cobalt brush marks",
+    "signature": "Every tile is a real glaze and can be pressed to see it on a pot",
+    "style": { "lead": "archival", "guest": "analog: pencil numbers on tiles" },
+    "axes": {
+      "opening": "index", "structure": "grid", "type": "slab", "ground": "mid-tone", "accent": "blue",
+      "shape": "irregular", "density": "dense", "motion": "responsive", "imagery": "product"
+    }
+  },
+  "color": {
+    "light": {
+      "ground": "#c9c6b8", "surface": "#dedbd0", "ink": "#2b1f1a", "muted": "#4f443d", "line": "#aaa595",
+      "edge": "#6b6257", "accent": "#1f3f8f", "on-accent": "#f4f1e6", "focus": "#1f3f8f",
+      "positive": "#2c5230", "warning": "#6b4304", "danger": "#8a1f16"
+    },
+    "names": { "ground": "bare stoneware", "ink": "iron oxide", "accent": "cobalt, only on things you can press" }
+  },
+  "type": {
+    "display": { "family": "Hepta Slab", "fallback": "Rockwell, Georgia, serif", "weight": 500, "tracking": -0.02, "leading": 1.02, "licence": "SIL OFL 1.1" },
+    "text": { "family": "Work Sans", "fallback": "system-ui, sans-serif", "weight": 400, "tracking": 0, "leading": 1.55, "licence": "SIL OFL 1.1" },
+    "scale": { "small": { "base": 17, "ratio": 1.2 }, "large": { "base": 18, "ratio": 1.333 }, "steps": [-1, 0, 1, 2, 3, 4, 5] }
+  },
+  "space": { "base": 8, "steps": [0.5, 1, 1.5, 2, 3, 4, 6, 9, 14] },
+  "shape": { "radius": { "control": 3, "panel": 0 }, "border": 1, "rule": "Controls are slightly eased; tiles keep their fired edge; panels are square" },
+  "motion": { "fast": 120, "base": 220, "slow": 520, "ease": "cubic-bezier(0.2, 0.7, 0.2, 1)", "rule": "Tiles lift like something with weight, then rest" },
+  "layout": { "measure": "32em", "page": 1320, "gutter": 24, "columns": 12 },
+  "references": [ { "id": "big", "took": "a small sign system that labels every item" } ],
+  "rejected": [ { "name": "Night firing", "why": "Dark and dramatic, but beginners read it as expert territory" } ],
+  "decisions": [ { "date": "2026-12-25", "decision": "No stock photographs of hands on clay", "why": "Every pottery site has them" } ],
+  "open": [ "Confirm class prices", "Photograph the tile wall in daylight" ]
+}

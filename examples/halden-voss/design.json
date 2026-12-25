@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "project": {
+    "name": "Halden Voss",
+    "what": "An architecture studio for timber buildings in steep, snowy places: a ski patrol hut, a chapel and a boathouse",
+    "audience": "People with a difficult winter site: patrol leaders, parishes, lakeside owners. First on a phone, then on a laptop with others",
+    "job": "Walk round one building, understand its shape, then write to the studio about a slope",
+    "surface": "experience"
+  },
+  "direction": {
+    "name": "Drawn for February",
+    "idea": "You raise and lower the snow, and the building starts to make sense.",
+    "source": "The snow stake read every morning, snow in shade, and larch that silvers where weather reaches it and stays honey where it does not",
+    "signature": "A banded snow stake on the edge of the screen sets the depth of snow around the building",
+    "style": {
+      "lead": "immersive-scroll",
+      "guest": "swiss: flush-left text, square panels, two sizes with a big jump"
+    },
+    "axes": {
+      "opening": "scene",
+      "structure": "canvas",
+      "type": "humanist",
+      "ground": "mid-tone",
+      "accent": "red",
+      "shape": "square",
+      "density": "sparse",
+      "motion": "scroll-told",
+      "imagery": "3d"
+    }
+  },
+  "color": {
+    "light": {
+      "ground": "#b9cce0",
+      "surface": "#eef3f8",
+      "ink": "#141a22",
+      "muted": "#38475a",
+      "line": "#93abc4",
+      "edge": "#4a5d73",
+      "accent": "#b3261a",
+      "on-accent": "#ffffff",
+      "focus": "#141a22",
+      "positive": "#1c4a2c",
+      "warning": "#5c3a00",
+      "danger": "#8d1a10",
+      "larch": "#dca05a",
+      "larch-shade": "#b87a3a",
+      "silver": "#8d8f91",
+      "sky": "#9fbfdd",
+      "haze": "#dbe6ef"
+    },
+    "names": {
+      "ground": "snow in shade",
+      "surface": "snow in sun",
+      "ink": "tarred pine",
+      "accent": "stake red, only on the stake and the main action",
+      "larch": "larch the weather has not reached",
+      "silver": "larch after some winters",
+      "sky": "the scene's sky",
+      "haze": "the scene's far air"
+    }
+  },
+  "type": {
+    "display": {
+      "family": "Commissioner",
+      "fallback": "Optima, Candara, 'Segoe UI', sans-serif",
+      "weight": 760,
+      "tracking": -0.025,
+      "leading": 0.94,
+      "licence": "SIL OFL 1.1"
+    },
+    "text": {
+      "family": "Commissioner",
+      "fallback": "'Segoe UI', system-ui, sans-serif",
+      "weight": 420,
+      "tracking": 0,
+      "leading": 1.52,
+      "licence": "SIL OFL 1.1"
+    },
+    "scale": {
+      "small": {
+        "base": 17,
+        "ratio": 1.25
+      },
+      "large": {
+        "base": 18,
+        "ratio": 1.38
+      },
+      "steps": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "space": {
+    "base": 8,
+    "steps": [
+      0.5,
+      1,
+      1.5,
+      2,
+      3,
+      4,
+      6,
+      9,
+      14
+    ]
+  },
+  "shape": {
+    "radius": {
+      "control": 0,
+      "panel": 0
+    },
+    "border": 2,
+    "rule": "Everything is sawn square. The only round thing is the pole"
+  },
+  "motion": {
+    "fast": 120,
+    "base": 240,
+    "slow": 700,
+    "ease": "cubic-bezier(0.3, 0, 0.1, 1)",
+    "rule": "The camera walks: slow to start, slow to stop. Snow settles, it never bounces"
+  },
+  "layout": {
+    "measure": "58ch",
+    "page": 1360,
+    "gutter": 24,
+    "columns": 12
+  },
+  "references": [
+    {
+      "id": "lusion",
+      "took": "keep the 3D in one clear frame and let the words around it stay calm and flat"
+    }
+  ],
+  "rejected": [
+    {
+      "name": "Top to water",
+      "why": "One long section through a mountain. Good, but it needs real drawings and nobody can walk round anything"
+    },
+    {
+      "name": "The cutting list",
+      "why": "Every timber listed and lit. It needs a real cutting list; invented numbers would be worse than none"
+    }
+  ],
+  "decisions": [
+    {
+      "date": "2026-12-25",
+      "decision": "The hut is the building to walk round",
+      "why": "Steepest site, legs and a raised door, so the snow control explains the most"
+    },
+    {
+      "date": "2026-12-25",
+      "decision": "One type family, with the flare axis for headlines",
+      "why": "Flared ends read like chisel cuts, and it is one font file"
+    },
+    {
+      "date": "2026-12-25",
+      "decision": "No falling snow or idle camera drift",
+      "why": "They would redraw for ever and drain phones without telling anyone anything"
+    },
+    {
+      "date": "2026-12-25",
+      "decision": "Scrolling walks the camera, but the page scrolls normally and the text stays in ordinary HTML",
+      "why": "Phones keep their own scrolling, and the page is complete without 3D"
+    },
+    {
+      "date": "2026-12-25",
+      "decision": "The snow stake is a real slider with a drawn pole on top",
+      "why": "It works by finger, mouse, keyboard and screen reader"
+    },
+    {
+      "date": "2026-12-25",
+      "decision": "Colours inside the 3D scene are material colours, kept in js/kit.js, and are not page tokens",
+      "why": "Light changes them, so they are matched by eye to the contract"
+    },
+    {
+      "date": "2026-12-25",
+      "decision": "The 3D library and the font load from public servers",
+      "why": "First version with no build step. Move both to the studio's own server before launch"
+    }
+  ],
+  "open": [
+    "Replace the stand-in hut with the real model",
+    "Real drawings or photographs of the chapel and the boathouse",
+    "Email, phone and address",
+    "Place, client and stage of each building",
+    "An engineer to check the snow-load sentence and the hut's snow depth",
+    "Try it on real iPhones and Android phones"
+  ]
+}

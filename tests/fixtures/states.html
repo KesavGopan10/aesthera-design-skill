@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>States</title>
+<!-- Sound at 390 and 1440. At 768 a column collapses. The error message is unreadable, and only exists after a press. -->
+<style>body{margin:0;font:18px/1.5 system-ui,sans-serif;color:#1c2024;background:#fff}main{padding:24px;max-width:1100px}.two{display:block}
+@media(min-width:700px) and (max-width:900px){.two{display:grid;grid-template-columns:680px 26px;overflow-wrap:anywhere}}@media(min-width:901px){.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}}
+label,input,button{display:block;font:inherit;margin:8px 0}input,button{min-height:44px;border:1px solid #666;padding:0 14px}button{background:#123c69;color:#fff}:focus-visible{outline:3px solid #b3261e;outline-offset:2px}#msg{color:#ddd}#msg.ok{color:#1c5c2e}.call{display:inline-block;position:relative;padding:10px 16px}.lid{position:relative;z-index:1;height:40px;margin-top:-12px;background:#e4e8ec}</style></head><body><main><h1>Book a visit</h1>
+<div class="two"><p>Tell us when you would like to come, and we will ring you back the same day to agree a time.</p><p>We are closed on Mondays, on public holidays and for the whole of the second week of August. If you need somebody sooner than that, please ring and leave a message, because we listen to those twice a day, every day of the year. It helps if you say what the visit is about.</p></div>
+<a class="call" href="tel:+441632960123">Ring 01632 960 123</a><div class="lid"></div>
+<form novalidate><label for="n">Your name</label><input id="n" name="who"><button>Send</button><p id="msg" role="status"></p></form></main>
+<script>document.forms[0].addEventListener('submit',e=>{e.preventDefault();const v=document.querySelector('#n').value;const m=document.querySelector('#msg');m.className=v?'ok':'';m.textContent=v?'Thank you, '+v+'. We will ring you.':'Please write your name first.'})</script></body></html>

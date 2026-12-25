@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Harbour tide board</title>
+<!-- A plain page with decisions behind it. The checks must leave it almost alone. -->
+<style>
+*{box-sizing:border-box;margin:0}body{font:400 1.0625rem/1.5 "Trebuchet MS",Verdana,sans-serif;background:#d7e2df;color:#12302e}
+main,header,footer{padding:1.5rem clamp(1rem,5vw,4rem)}header{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:baseline;border-bottom:3px solid #12302e}
+header strong{font-size:1.25rem}header a{color:inherit;padding:.75rem 0}
+h1{font-size:clamp(3.2rem,13vw,9.5rem);line-height:.92;letter-spacing:-.03em;font-weight:700;max-width:9ch}
+.now{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:2rem;align-items:end;padding-block:1rem 3rem}
+.now p{max-width:34ch}table{width:100%;border-collapse:collapse;margin-block:2rem}caption{text-align:left;font-weight:700;padding-bottom:.5rem}
+th,td{text-align:left;padding:.9rem .5rem;border-top:1px solid #5d7a76}td:nth-child(3){font-variant-numeric:tabular-nums}
+.warn{background:#f2c230;color:#12302e;padding:1.25rem clamp(1rem,5vw,4rem);margin-inline:calc(-1*clamp(1rem,5vw,4rem))}
+:focus-visible{outline:3px solid #12302e;outline-offset:3px}h2{font-size:1.6rem;margin-top:2rem;max-width:22ch}
+.note{max-width:58ch;margin-top:1rem}button{font:inherit;font-weight:700;background:#12302e;color:#f3f8f6;border:0;padding:.9rem 1.4rem;margin-top:1rem}
+@media(max-width:640px){.now{grid-template-columns:1fr}}
+</style></head><body>
+<header><strong>Harbour tide board</strong><a href="#week">This week</a><a href="#slip">Slipway</a></header>
+<main><div class="now"><h1>High at 14:20</h1><p>4.1 metres at the outer wall. The causeway is under water from 13:05 until 15:40.</p></div>
+<p class="warn">Swell warning: the lower steps are closed until the evening low.</p>
+<table id="week"><caption>Next tides</caption><thead><tr><th>Day</th><th>Tide</th><th>Time</th><th>Height</th></tr></thead><tbody>
+<tr><td>Friday</td><td>Low</td><td>20:34</td><td>0.9 m</td></tr><tr><td>Saturday</td><td>High</td><td>02:47</td><td>3.8 m</td></tr><tr><td>Saturday</td><td>Low</td><td>08:59</td><td>1.1 m</td></tr></tbody></table>
+<h2 id="slip">Launching from the slipway</h2><p class="note">The slipway is usable for two hours either side of high water. Trailers wait on the quay road, not on the slip. Tell the harbour office before you launch after dark.</p>
+<button type="button">Call the harbour office</button></main><footer><p>Predictions come from the harbour's own gauge.</p></footer></body></html>

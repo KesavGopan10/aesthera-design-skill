@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orrery Beans: heirloom bean seeds, and who kept them going</title>
+<meta name="description" content="Six heirloom bean seeds, each with the story of the person who kept it going. £4.50 a packet, £3 postage for the whole order.">
+<meta property="og:title" content="Orrery Beans">
+<meta property="og:description" content="Six heirloom beans, and the people who kept them going. £4.50 a packet.">
+<meta property="og:image" content="img/share.jpg">
+<meta name="theme-color" content="#a9c65a">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@500..900&family=Vollkorn:ital,wght@0,400..700;1,400..700&display=swap">
+<link rel="preload" as="image" href="img/stallard.webp" fetchpriority="high">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/shop.js" defer></script>
+<script src="js/cover.js" defer></script>
+</head>
+<body class="home">
+<a class="skip" href="#stories">Skip to the stories</a>
+<a class="basket-link" href="#order-form" data-basket-open><span>Basket</span> <b data-basket-count>0</b></a>
+
+<header class="cover" data-cover>
+  <nav class="bar" aria-label="Main">
+    <a href="#stories">Stories</a>
+    <a href="#order-form">Order form</a>
+    <a href="#postage">Postage</a>
+  </nav>
+
+  <h1 class="masthead">Orrery <span>Beans</span></h1>
+  <p class="strap">Six heirloom beans, and the people who kept them&nbsp;going.</p>
+
+  <div class="orrery">
+    <div class="path" aria-hidden="true"></div>
+    <ul data-planets>
+      <li class="planet is-star" data-bean="stallard" style="--a:var(--a0);--r:0;--s:1"><a href="#stallard"><img src="img/stallard.webp" width="1200" height="900" alt="" fetchpriority="high"><span>Good Mother Stallard</span></a></li>
+      <li class="planet" data-bean="crimson" style="--a:var(--a1)"><a href="#crimson"><img src="img/crimson-s.webp" data-full="img/crimson.webp" width="1200" height="900" alt=""><span>Crimson-Flowered</span></a></li>
+      <li class="planet" data-bean="martock" style="--a:var(--a2)"><a href="#martock"><img src="img/martock-s.webp" data-full="img/martock.webp" width="1200" height="900" alt=""><span>Martock</span></a></li>
+      <li class="planet" data-bean="trail" style="--a:var(--a3)"><a href="#trail"><img src="img/trail-s.webp" data-full="img/trail.webp" width="1200" height="900" alt=""><span>Cherokee Trail of&nbsp;Tears</span></a></li>
+      <li class="planet" data-bean="brighstone" style="--a:var(--a4)"><a href="#brighstone"><img src="img/brighstone-s.webp" data-full="img/brighstone.webp" width="1200" height="900" alt=""><span>Brighstone</span></a></li>
+      <li class="planet" data-bean="fortune" style="--a:var(--a5)"><a href="#fortune"><img src="img/fortune-s.webp" data-full="img/fortune.webp" width="1200" height="900" alt=""><span>Mrs Fortune’s</span></a></li>
+    </ul>
+  </div>
+
+  <div class="stars" data-stars aria-live="polite">
+    <div class="star" data-star="stallard">
+      <p class="star-name">Good Mother Stallard</p>
+      <p class="star-line">He wrote home for the beans of his childhood. He ended up with 1,186 kinds. This one was hers.</p>
+      <p class="acts"><button class="btn" type="button" data-add="stallard">Add a packet, £4.50</button> <a href="#stallard">Read the story</a></p>
+    </div>
+    <div class="star" data-star="crimson" hidden>
+      <p class="star-name">Crimson-Flowered</p>
+      <p class="star-line">In 1978 there were three or four of these left, and Rhoda Cutbush of Kent had them.</p>
+      <p class="acts"><button class="btn" type="button" data-add="crimson">Add a packet, £4.50</button> <a href="#crimson">Read the story</a></p>
+    </div>
+    <div class="star" data-star="martock" hidden>
+      <p class="star-name">Martock</p>
+      <p class="star-line">On the books in Somerset since 1293. More lately, available from the vicar.</p>
+      <p class="acts"><button class="btn" type="button" data-add="martock">Add a packet, £4.50</button> <a href="#martock">Read the story</a></p>
+    </div>
+    <div class="star" data-star="trail" hidden>
+      <p class="star-name">Cherokee Trail of Tears</p>
+      <p class="star-line">Kept by one Cherokee family for generations, then shared by Dr John Wyche of Hugo, Oklahoma.</p>
+      <p class="acts"><button class="btn" type="button" data-add="trail">Add a packet, £4.50</button> <a href="#trail">Read the story</a></p>
+    </div>
+    <div class="star" data-star="brighstone" hidden>
+      <p class="star-name">Brighstone</p>
+      <p class="star-line">They say it came off a wreck. The Isle of Wight planted it anyway.</p>
+      <p class="acts"><button class="btn" type="button" data-add="brighstone">Add a packet, £4.50</button> <a href="#brighstone">Read the story</a></p>
+    </div>
+    <div class="star" data-star="fortune" hidden>
+      <p class="star-name">Mrs Fortune’s</p>
+      <p class="star-line">From the head gardener at Windsor, by way of two allotments in Bristol.</p>
+      <p class="acts"><button class="btn" type="button" data-add="fortune">Add a packet, £4.50</button> <a href="#fortune">Read the story</a></p>
+    </div>
+  </div>
+</header>
+
+<main id="stories">
+
+<section class="note" aria-labelledby="note-h">
+  <h2 id="note-h">An orrery is a brass machine for showing how things come round&nbsp;again.</h2>
+  <div class="note-text">
+    <p>A bean does it without the brass. It is sown in spring, picked in summer, dried, put away and sown again. These six have come round every time because somebody saw to it. Here is who.</p>
+    <p><strong>To buy:</strong> every packet is £4.50, and postage is £3 for the whole order, however many packets you choose. Each packet holds <mark>[confirm: number of seeds]</mark>.</p>
+  </div>
+</section>
+
+<article class="story s-stallard" id="stallard" aria-labelledby="h-stallard">
+  <div class="plate"><img src="img/stallard.webp" width="1200" height="900" alt="A Good Mother Stallard bean, very close: cream skin with maroon swirls." loading="lazy"></div>
+  <div class="words">
+    <h2 id="h-stallard">He only wanted his supper</h2>
+    <p class="stand">Good Mother Stallard, from Wise County, Virginia</p>
+    <p>John Withee was a medical photographer who missed the baked beans he had grown up on in Maine. If he wanted them again he would have to find the seed and grow it himself, so he wrote to friends and family and asked what they still had.</p>
+    <p>He could not stop. By 1981 he had 1,186 kinds of bean, and one of them had come from Carrie Belle Stallard of Wise County, Virginia. He named it after&nbsp;her.</p>
+    <p><a class="more" href="good-mother-stallard.html">Read the full story, and how to grow it</a></p>
+    <div class="packet">
+      <dl><div><dt>Kind</dt><dd>Climbing French, for drying</dd></div><div><dt>Sow</dt><dd>Indoors April to May</dd></div><div><dt>Height</dt><dd>About 1.8&nbsp;m, needs poles</dd></div></dl>
+      <div class="buy"><button class="btn" type="button" data-add="stallard" aria-label="Add a packet of Good Mother Stallard, £4.50">Add a packet, £4.50</button><p data-in-basket="stallard"></p></div>
+    </div>
+  </div>
+</article>
+
+<article class="story s-crimson" id="crimson" aria-labelledby="h-crimson">
+  <h2 id="h-crimson">Three or four <span>beans</span></h2>
+  <div class="handful" role="img" aria-label="Three green broad beans, and a fourth so faint you cannot be sure of it.">
+    <img src="img/crimson-1.webp" width="520" height="460" alt="" loading="lazy">
+    <img src="img/crimson-2.webp" width="520" height="460" alt="" loading="lazy">
+    <img src="img/crimson-3.webp" width="520" height="460" alt="" loading="lazy">
+    <img src="img/crimson-4.webp" width="520" height="460" alt="" loading="lazy">
+  </div>
+  <div class="words">
+    <p class="stand">Crimson-Flowered broad bean, from&nbsp;Kent</p>
+    <div class="cols">
+      <p>In 1978 Rhoda Cutbush gave the last of her broad beans to the Heritage Seed Library. There were three of them, or four; the account we have read is not sure. She had grown them all her life in Kent, and her father, a market gardener, had grown them before her.</p>
+      <p>Most broad beans have black and white flowers. Hers are crimson, and nobody else seemed to have any. If those were the last in the world, then every Crimson-Flowered bean sold today goes back to that handful. The library sowed them, and they came up.</p>
+    </div>
+    <div class="packet">
+      <dl><div><dt>Kind</dt><dd>Broad bean, eat fresh</dd></div><div><dt>Sow</dt><dd>February to April</dd></div><div><dt>Height</dt><dd>About 90&nbsp;cm</dd></div></dl>
+      <div class="buy"><button class="btn" type="button" data-add="crimson" aria-label="Add a packet of Crimson-Flowered, £4.50">Add a packet, £4.50</button><p data-in-basket="crimson"></p></div>
+    </div>
+  </div>
+</article>
+
+<article class="story s-martock" id="martock" aria-labelledby="h-martock">
+  <img class="heap" src="img/martock-heap.webp" width="1500" height="900" alt="A spill of small brown Martock beans." loading="lazy">
+  <div class="words">
+    <h2 id="h-martock">The vicar’s exchange rate</h2>
+    <p class="stand">Martock broad bean, from Somerset</p>
+    <p>In the 1970s, if you wanted Martock beans, you went to see the vicar. The Rev. Peter Coney gave them out in return for a donation to the church restoration fund. Somebody who had paid up passed theirs on to the Heritage Seed Library, which took it on in&nbsp;1976.</p>
+    <p>By then the village had been at it for some time. Beans at Martock turn up in the manor’s accounts for 1293. They are small and meaty, much nearer to a medieval supper than to the big pale broad beans on a supermarket shelf.</p>
+    <div class="packet">
+      <dl><div><dt>Kind</dt><dd>Small broad bean, fresh or dried</dd></div><div><dt>Sow</dt><dd>February in pots, March to April outside</dd></div><div><dt>Height</dt><dd>90&nbsp;cm or more</dd></div></dl>
+      <div class="buy"><button class="btn" type="button" data-add="martock" aria-label="Add a packet of Martock, £4.50">Add a packet, £4.50</button><p data-in-basket="martock"></p></div>
+    </div>
+  </div>
+</article>
+
+<article class="story s-trail" id="trail" aria-labelledby="h-trail">
+  <img class="one" src="img/trail.webp" width="1200" height="900" alt="One small, glossy black bean." loading="lazy">
+  <div class="words">
+    <h2 id="h-trail">Carried</h2>
+    <p class="stand">Cherokee Trail of Tears, from Oklahoma</p>
+    <p>In 1838 the United States forced the Cherokee people out of their homes in the south-east and marched them west. Thousands died on the way. That road is called the Trail of Tears. Some of the people on it were carrying seed.</p>
+    <p>One family kept this black bean going on the far side for generations. In the 1970s Dr John Wyche, a Cherokee dentist and seed saver in Hugo, Oklahoma, gave some to the Seed Savers Exchange so that other people could grow it. The Cherokee Nation now has a seed bank of its own, and has put this bean in the vault at&nbsp;Svalbard.</p>
+    <p>If you save some and give them away, say whose they are.</p>
+    <div class="packet">
+      <dl><div><dt>Kind</dt><dd>Climbing French, green or dried</dd></div><div><dt>Sow</dt><dd>Late May to early June outside</dd></div><div><dt>Height</dt><dd>About 2&nbsp;m, needs poles</dd></div></dl>
+      <div class="buy"><button class="btn" type="button" data-add="trail" aria-label="Add a packet of Cherokee Trail of Tears, £4.50">Add a packet, £4.50</button><p data-in-basket="trail"></p></div>
+    </div>
+  </div>
+</article>
+
+<div class="pair">
+<article class="story s-brighstone" id="brighstone" aria-labelledby="h-brighstone">
+  <img class="ashore" src="img/brighstone.webp" width="1200" height="900" alt="A tan Brighstone bean speckled with slate blue." loading="lazy">
+  <div class="words">
+    <h2 id="h-brighstone">Off a wreck, they&nbsp;say</h2>
+    <p class="stand">Brighstone dwarf bean, from the Isle of Wight</p>
+    <p>The coast by Brighstone is a bad one for ships. The story is that this bean came ashore from a wreck some time before 1900 and people planted it. We cannot prove the wreck. The allotments are better attested: local gardeners grew it for generations, it nearly went, and a volunteer Seed Guardian called Fred Arnold helped the Heritage Seed Library bring it back.</p>
+    <div class="packet">
+      <dl><div><dt>Kind</dt><dd>Dwarf French, green or dried</dd></div><div><dt>Sow</dt><dd>Late May to early June outside</dd></div><div><dt>Height</dt><dd>Low and bushy, no poles</dd></div></dl>
+      <div class="buy"><button class="btn" type="button" data-add="brighstone" aria-label="Add a packet of Brighstone, £4.50">Add a packet, £4.50</button><p data-in-basket="brighstone"></p></div>
+    </div>
+  </div>
+</article>
+
+<article class="story s-fortune" id="fortune" aria-labelledby="h-fortune">
+  <div class="words">
+    <h2 id="h-fortune">Three times over the&nbsp;fence</h2>
+    <p class="stand">Mrs Fortune’s climbing bean, from Windsor and Bristol</p>
+    <ol class="chain">
+      <li><img src="img/fortune-1.webp" width="420" height="380" alt="" loading="lazy"><span>A retired head gardener at Windsor gave some to</span></li>
+      <li><img src="img/fortune-2.webp" width="420" height="380" alt="" loading="lazy"><span>Mrs Fortune, who gave some to</span></li>
+      <li><img src="img/fortune-3.webp" width="420" height="380" alt="" loading="lazy"><span>two allotment neighbours in Bristol, who gave some to</span></li>
+      <li><img src="img/fortune-4.webp" width="420" height="380" alt="" loading="lazy"><span>the Heritage Seed Library.</span></li>
+    </ol>
+    <p>That is the whole of the record we have seen. It has no first name for Mrs Fortune and no name at all for the gardener. The pods come mottled in green and blue, and darken as they ripen. If you knew her, please write: <mark>[confirm: email address]</mark>.</p>
+    <div class="packet">
+      <dl><div><dt>Kind</dt><dd>Climbing French, eat the pods</dd></div><div><dt>Sow</dt><dd>Late May to early June outside</dd></div><div><dt>Height</dt><dd>About 2&nbsp;m, needs poles</dd></div></dl>
+      <div class="buy"><button class="btn" type="button" data-add="fortune" aria-label="Add a packet of Mrs Fortune’s, £4.50">Add a packet, £4.50</button><p data-in-basket="fortune"></p></div>
+    </div>
+  </div>
+</article>
+</div>
+
+<section class="order" id="order-form" aria-labelledby="h-order">
+  <div class="order-head">
+    <h2 id="h-order">Order form</h2>
+    <p>Fill in how many of each. This is your basket, laid out flat: anything you added on the way down is already on it.</p>
+  </div>
+  <noscript><p class="notice">The basket needs JavaScript. You can also order by email: <mark>[confirm: email address]</mark>.</p></noscript>
+  <form data-order-form>
+    <table role="table">
+      <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Bean</th><th role="columnheader" scope="col">Kind</th><th role="columnheader" scope="col">Sow</th><th role="columnheader" scope="col">Support</th><th role="columnheader" scope="col" class="num">Packets</th><th role="columnheader" scope="col" class="num">Cost</th></tr></thead>
+      <tbody role="rowgroup">
+        <tr role="row" data-row="stallard"><th role="rowheader" scope="row"><img src="img/stallard-s.webp" width="300" height="225" alt="" loading="lazy"><a href="#stallard">Good Mother Stallard</a></th><td role="cell">Climbing French</td><td role="cell">Apr–May, indoors</td><td role="cell">Poles</td><td role="cell" class="num" data-step="stallard"></td><td role="cell" class="num" data-line="stallard">£0.00</td></tr>
+        <tr role="row" data-row="crimson"><th role="rowheader" scope="row"><img src="img/crimson-s.webp" width="300" height="225" alt="" loading="lazy"><a href="#crimson">Crimson-Flowered</a></th><td role="cell">Broad</td><td role="cell">Feb–Apr</td><td role="cell">None</td><td role="cell" class="num" data-step="crimson"></td><td role="cell" class="num" data-line="crimson">£0.00</td></tr>
+        <tr role="row" data-row="martock"><th role="rowheader" scope="row"><img src="img/martock-s.webp" width="300" height="225" alt="" loading="lazy"><a href="#martock">Martock</a></th><td role="cell">Broad, small</td><td role="cell">Feb–Apr</td><td role="cell">String, if tall</td><td role="cell" class="num" data-step="martock"></td><td role="cell" class="num" data-line="martock">£0.00</td></tr>
+        <tr role="row" data-row="trail"><th role="rowheader" scope="row"><img src="img/trail-s.webp" width="300" height="225" alt="" loading="lazy"><a href="#trail">Cherokee Trail of&nbsp;Tears</a></th><td role="cell">Climbing French</td><td role="cell">May–Jun</td><td role="cell">Poles</td><td role="cell" class="num" data-step="trail"></td><td role="cell" class="num" data-line="trail">£0.00</td></tr>
+        <tr role="row" data-row="brighstone"><th role="rowheader" scope="row"><img src="img/brighstone-s.webp" width="300" height="225" alt="" loading="lazy"><a href="#brighstone">Brighstone</a></th><td role="cell">Dwarf French</td><td role="cell">May–Jun</td><td role="cell">None</td><td role="cell" class="num" data-step="brighstone"></td><td role="cell" class="num" data-line="brighstone">£0.00</td></tr>
+        <tr role="row" data-row="fortune"><th role="rowheader" scope="row"><img src="img/fortune-s.webp" width="300" height="225" alt="" loading="lazy"><a href="#fortune">Mrs&nbsp;Fortune’s</a></th><td role="cell">Climbing French</td><td role="cell">May–Jun</td><td role="cell">Poles</td><td role="cell" class="num" data-step="fortune"></td><td role="cell" class="num" data-line="fortune">£0.00</td></tr>
+      </tbody>
+    </table>
+    <div class="sum">
+      <dl><div><dt>Packets</dt><dd data-subtotal>£0.00</dd></div><div><dt>Postage, whole order</dt><dd data-postage>£0.00</dd></div><div class="total"><dt>Total</dt><dd data-total>£0.00</dd></div></dl>
+      <button class="btn btn-wide" type="button" data-checkout disabled>Go to payment</button>
+      <p class="pay-note" data-pay-note role="status"></p>
+    </div>
+  </form>
+  <p class="later">Eight more varieties are waiting their turn. <mark>[confirm: which, and when]</mark></p>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-main">
+    <section id="postage" aria-labelledby="f1"><h2 id="f1">Postage</h2><p>£3 for the whole order, whether it is one packet or twelve. Sent within <mark>[confirm: days]</mark>, to <mark>[confirm: UK only?]</mark>.</p></section>
+    <section aria-labelledby="f2"><h2 id="f2">If they do not come up</h2><p><mark>[confirm: what you do about poor germination, and returns]</mark></p></section>
+    <section aria-labelledby="f3"><h2 id="f3">Write to us</h2><p><mark>[confirm: email and business address]</mark>. We would especially like to hear from anyone who knew Mrs Fortune.</p></section>
+    <section aria-labelledby="f4"><h2 id="f4">The pictures</h2><p>The beans here are drawn by computer from written descriptions of each seed coat. They are not photographs, and every real bean is marked a little differently.</p></section>
+  </div>
+  <section class="sources" aria-labelledby="f5"><h2 id="f5">Where the stories come from</h2>
+    <ul>
+      <li>Good Mother Stallard: <a href="https://seedsavers.org/john-withee-exhibit/">Seed Savers Exchange on John Withee</a></li>
+      <li>Crimson-Flowered: <a href="https://greenshadediary.blogspot.com/2019/02/are-crimson-flowered-broad-beans.html">Greenshade Diary on Rhoda Cutbush</a></li>
+      <li>Martock: <a href="https://gardenorganic.org.uk/support-us/variety-champion/vc-heritage-varieties/broad-bean-martock">Garden Organic, Heritage Seed Library</a></li>
+      <li>Cherokee Trail of Tears: <a href="https://atlasobscura.com/articles/cherokee-trail-of-tears-beans">Atlas Obscura</a> and <a href="https://www.saveseeds.org/biography/wyche_john/index.html">a biography of Dr Wyche</a></li>
+      <li>Brighstone: <a href="https://gardenorganic.org.uk/seeds/dwarf-french-bean-brighstone">Garden Organic, Heritage Seed Library</a></li>
+      <li>Mrs Fortune’s: <a href="https://gardenorganic.org.uk/news/what-makes-our-climbing-beans-so-colourful">Garden Organic on climbing beans</a></li>
+    </ul>
+  </section>
+</footer>
+</body>
+</html>

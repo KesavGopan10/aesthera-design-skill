@@ -1,0 +1,1068 @@
+{
+ "about": "Licences were read from the licence file in each repository or the npm record on the \"checked\" date. licenceKind: open = permissive; check = read the terms; restricted = limits commercial use or resale; service = depends on a hosted product.",
+ "items": [
+  {
+   "id": "three",
+   "name": "Three.js",
+   "category": "3d",
+   "frameworks": [
+    "any"
+   ],
+   "does": "The standard library for real-time 3D on the web.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/mrdoob/three.js",
+   "docs": "https://threejs.org/docs/",
+   "npm": "three",
+   "install": "npm install three",
+   "version": "0.188.0",
+   "released": "2026-12-21",
+   "cost": "Around 180 KB compressed for a typical import. Tree-shaking helps less than you would hope.",
+   "caution": "Pin the exact version. Helper libraries lag behind each release.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "r3f",
+   "name": "React Three Fiber",
+   "category": "3d",
+   "frameworks": [
+    "react"
+   ],
+   "does": "Write Three.js scenes as React components.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/pmndrs/react-three-fiber",
+   "docs": "https://r3f.docs.pmnd.rs",
+   "npm": "@react-three/fiber",
+   "install": "npm install @react-three/fiber",
+   "version": "9.8.2",
+   "released": "2026-10-14",
+   "peer": "react@>=19 <19.4,three@>=0.156",
+   "cost": "Adds little on top of Three.js. The cost is in what you render.",
+   "caution": "Version 9 needs React 19. Never set React state inside the frame loop.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "drei",
+   "name": "Drei",
+   "category": "3d",
+   "frameworks": [
+    "react"
+   ],
+   "does": "Ready-made helpers for React Three Fiber: controls, loaders, environments, text, staging.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/pmndrs/drei",
+   "docs": "https://drei.docs.pmnd.rs",
+   "npm": "@react-three/drei",
+   "install": "npm install @react-three/drei",
+   "version": "10.7.9",
+   "released": "2026-09-25",
+   "peer": "react@^19,three@>=0.159,@react-three/fiber@^9.0.0",
+   "cost": "Import only what you use; some helpers fetch HDR files from a CDN.",
+   "caution": "Host environment maps yourself for production.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "postprocessing",
+   "name": "postprocessing",
+   "category": "3d",
+   "frameworks": [
+    "any"
+   ],
+   "does": "Screen effects such as bloom, depth of field and noise.",
+   "licence": "Zlib",
+   "licenceKind": "open",
+   "repo": "https://github.com/pmndrs/postprocessing",
+   "docs": "https://github.com/pmndrs/postprocessing#readme",
+   "npm": "postprocessing",
+   "install": "npm install postprocessing",
+   "version": "6.39.6",
+   "released": "2026-11-01",
+   "peer": "three@>= 0.168.0 < 0.188.0",
+   "cost": "Full-screen passes are the first thing to drop on phones.",
+   "caution": "Its supported Three.js range trails the newest release. Check the peer range before installing.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "r3-postprocessing",
+   "name": "React Postprocessing",
+   "category": "3d",
+   "frameworks": [
+    "react"
+   ],
+   "does": "The same effects as React components.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/pmndrs/react-postprocessing",
+   "docs": "https://react-postprocessing.docs.pmnd.rs",
+   "npm": "@react-three/postprocessing",
+   "install": "npm install @react-three/postprocessing",
+   "version": "3.2.2",
+   "released": "2026-10-21",
+   "peer": "react@^19.0.0,three@>= 0.156.0,@react-three/fiber@>=9.7.0",
+   "cost": "As above.",
+   "caution": "Inherits the Three.js version limit of postprocessing.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "rapier",
+   "name": "React Three Rapier",
+   "category": "3d",
+   "frameworks": [
+    "react"
+   ],
+   "does": "Physics for React Three Fiber: falling, colliding, joints.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/pmndrs/react-three-rapier",
+   "docs": "https://github.com/pmndrs/react-three-rapier#readme",
+   "npm": "@react-three/rapier",
+   "install": "npm install @react-three/rapier",
+   "version": "2.2.0",
+   "released": "2025-11-03",
+   "peer": "react@^19,three@>=0.159.0,@react-three/fiber@^9.0.4",
+   "cost": "Loads a WebAssembly file of several hundred KB.",
+   "caution": "Only if objects truly need to collide. A tween fakes most effects.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "uikit",
+   "name": "uikit",
+   "category": "3d",
+   "frameworks": [
+    "react"
+   ],
+   "does": "User interface drawn inside a 3D scene.",
+   "licence": "MIT terms",
+   "licenceKind": "open",
+   "repo": "https://github.com/pmndrs/uikit",
+   "docs": "https://pmndrs.github.io/uikit/docs/",
+   "npm": "@react-three/uikit",
+   "install": "npm install @react-three/uikit",
+   "version": "1.0.78",
+   "released": "2026-10-27",
+   "peer": "react@>=18,@react-three/fiber@>=8",
+   "cost": "Text is drawn on the GPU.",
+   "caution": "Prefer real HTML over the canvas for anything people must read or operate.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "three-mesh-bvh",
+   "name": "three-mesh-bvh",
+   "category": "3d",
+   "frameworks": [
+    "any"
+   ],
+   "does": "Makes pointer picking and collisions on detailed models fast.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/gkjohnson/three-mesh-bvh",
+   "docs": "https://github.com/gkjohnson/three-mesh-bvh#readme",
+   "npm": "three-mesh-bvh",
+   "install": "npm install three-mesh-bvh",
+   "version": "0.10.1",
+   "released": "2026-12-09",
+   "peer": "three@>= 0.159.0",
+   "cost": "Small, and it saves far more than it costs.",
+   "caution": "Not needed for simple shapes.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "troika-text",
+   "name": "troika-three-text",
+   "category": "3d",
+   "frameworks": [
+    "any"
+   ],
+   "does": "Sharp text inside a 3D scene, generated from ordinary font files.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/protectwise/troika",
+   "docs": "https://protectwise.github.io/troika/troika-three-text/",
+   "npm": "troika-three-text",
+   "install": "npm install troika-three-text",
+   "version": "0.54.0",
+   "released": "2026-11-25",
+   "peer": "three@>=0.125.0",
+   "cost": "Fonts are parsed in the browser, off the main thread.",
+   "caution": "Repeat the words in HTML; canvas text is invisible to screen readers.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "ogl",
+   "name": "OGL",
+   "category": "3d",
+   "frameworks": [
+    "any"
+   ],
+   "does": "A tiny WebGL layer for a single shader or simple scene.",
+   "licence": "Unlicense",
+   "licenceKind": "open",
+   "repo": "https://github.com/oframe/ogl",
+   "docs": "https://github.com/oframe/ogl#readme",
+   "npm": "ogl",
+   "install": "npm install ogl",
+   "version": "1.0.11",
+   "released": "2025-01-27",
+   "cost": "A fraction of the size of Three.js.",
+   "caution": "Last release January 2025. Fine for a finished effect, thin on help.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "babylon",
+   "name": "Babylon.js",
+   "category": "3d",
+   "frameworks": [
+    "any"
+   ],
+   "does": "A complete 3D engine with an editor, inspector and strong WebGPU support.",
+   "licence": "Apache-2.0",
+   "licenceKind": "open",
+   "repo": "https://github.com/BabylonJS/Babylon.js",
+   "docs": "https://doc.babylonjs.com",
+   "npm": "@babylonjs/core",
+   "install": "npm install @babylonjs/core",
+   "version": "9.40.0",
+   "released": "2026-12-14",
+   "cost": "Larger than Three.js. Import by module.",
+   "caution": "Choose it for configurators and games, not one hero object.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "playcanvas",
+   "name": "PlayCanvas",
+   "category": "3d",
+   "frameworks": [
+    "any"
+   ],
+   "does": "A game engine for the browser, with a visual editor and Gaussian splat support.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/playcanvas/engine",
+   "docs": "https://developer.playcanvas.com",
+   "npm": "playcanvas",
+   "install": "npm install playcanvas",
+   "version": "2.25.0",
+   "released": "2026-12-17",
+   "cost": "Engine weight suits an application, not a decoration.",
+   "caution": "The hosted editor is a separate commercial service.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "tres",
+   "name": "TresJS",
+   "category": "3d",
+   "frameworks": [
+    "vue"
+   ],
+   "does": "Three.js scenes as Vue components.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/Tresjs/tres",
+   "docs": "https://docs.tresjs.org",
+   "npm": "@tresjs/core",
+   "install": "npm install @tresjs/core",
+   "version": "5.13.0",
+   "released": "2026-12-18",
+   "peer": "vue@>=3.4,three@>=0.133",
+   "cost": "Same as Three.js.",
+   "caution": "Smaller ecosystem than React Three Fiber.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "threlte",
+   "name": "Threlte",
+   "category": "3d",
+   "frameworks": [
+    "svelte"
+   ],
+   "does": "Three.js scenes as Svelte components.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/threlte/threlte",
+   "docs": "https://threlte.xyz",
+   "npm": "@threlte/core",
+   "install": "npm install @threlte/core",
+   "version": "8.7.0",
+   "released": "2026-11-02",
+   "peer": "three@>=0.172,svelte@>=5",
+   "cost": "Same as Three.js.",
+   "caution": "Version 8 needs Svelte 5.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "model-viewer",
+   "name": "model-viewer",
+   "category": "3d",
+   "frameworks": [
+    "any"
+   ],
+   "does": "One HTML tag that shows a 3D model, with orbit controls, a poster image and AR on phones.",
+   "licence": "Apache-2.0",
+   "licenceKind": "open",
+   "repo": "https://github.com/google/model-viewer",
+   "docs": "https://modelviewer.dev",
+   "npm": "@google/model-viewer",
+   "install": "npm install @google/model-viewer",
+   "version": "4.4.0",
+   "released": "2026-10-09",
+   "peer": "three@^0.183.0",
+   "cost": "Roughly the size of Three.js, loaded when you choose.",
+   "caution": "The best first choice for \"let me turn the product around\".",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "spline",
+   "name": "Spline",
+   "category": "3d",
+   "frameworks": [
+    "react",
+    "any"
+   ],
+   "does": "Design a scene in a visual editor and embed it.",
+   "licence": "MIT wrapper, runtime licence not stated",
+   "licenceKind": "service",
+   "repo": "https://github.com/splinetool/react-spline",
+   "docs": "https://docs.spline.design",
+   "npm": "@splinetool/react-spline",
+   "install": "npm install @splinetool/react-spline",
+   "version": "4.2.0",
+   "released": "2026-11-05",
+   "peer": "react@*",
+   "cost": "Runtime plus scene is often several MB. Measure before shipping.",
+   "caution": "Hosted tool with paid plans. The runtime package states no licence on npm.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "theatre",
+   "name": "Theatre.js",
+   "category": "3d",
+   "frameworks": [
+    "any"
+   ],
+   "does": "A timeline editor for choreographing camera and object movement.",
+   "licence": "Apache-2.0",
+   "licenceKind": "open",
+   "repo": "https://github.com/theatre-js/theatre",
+   "docs": "https://www.theatrejs.com/docs/latest",
+   "npm": "@theatre/core",
+   "install": "npm install @theatre/core",
+   "version": "0.7.2",
+   "released": "2024-05-19",
+   "cost": "The editor is a development tool; ship only the core.",
+   "caution": "Last stable release May 2024. Confirm it is still maintained before betting on it.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "paper-shaders",
+   "name": "Paper Shaders",
+   "category": "3d",
+   "frameworks": [
+    "react",
+    "any"
+   ],
+   "does": "Drop-in animated shader backgrounds: grain, dithering, mesh, liquid.",
+   "licence": "Apache-2.0",
+   "licenceKind": "open",
+   "repo": "https://github.com/paper-design/shaders",
+   "docs": "https://shaders.paper.design",
+   "npm": "@paper-design/shaders-react",
+   "install": "npm install @paper-design/shaders-react",
+   "version": "0.0.84",
+   "released": "2026-12-02",
+   "peer": "react@^18",
+   "cost": "Small, no Three.js needed.",
+   "caution": "Still version 0.0.x, so pin it. The defaults are recognisable; change the colours and scale.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "lygia",
+   "name": "LYGIA",
+   "category": "3d",
+   "frameworks": [
+    "any"
+   ],
+   "does": "A large library of shader functions.",
+   "licence": "Prosperity Public License 3.0",
+   "licenceKind": "restricted",
+   "repo": "https://github.com/patriciogonzalezvivo/lygia",
+   "docs": "https://lygia.xyz",
+   "npm": "lygia",
+   "install": "npm install lygia",
+   "version": "1.4.1",
+   "released": "2026-02-07",
+   "cost": "Include only the functions you use.",
+   "caution": "NOT free for commercial use beyond a trial period. A commercial project needs a patron licence.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "gltf-transform",
+   "name": "glTF Transform",
+   "category": "3d",
+   "frameworks": [
+    "any"
+   ],
+   "does": "Shrinks 3D models: compresses geometry, resizes and re-encodes textures.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/donmccurdy/glTF-Transform",
+   "docs": "https://gltf-transform.dev",
+   "npm": "@gltf-transform/cli",
+   "install": "npx @gltf-transform/cli optimize in.glb out.glb",
+   "version": "4.5.1",
+   "released": "2026-09-28",
+   "cost": "A build step. Often cuts a model by 80 to 95 percent.",
+   "caution": "Compare before and after by eye.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "unicorn",
+   "name": "Unicorn Studio (React wrapper)",
+   "category": "3d",
+   "frameworks": [
+    "react"
+   ],
+   "does": "Layered WebGL effects made in a visual editor.",
+   "licence": "MIT wrapper, proprietary service",
+   "licenceKind": "service",
+   "repo": "https://github.com/diegopeixoto/unicornstudio-react",
+   "docs": "https://www.unicorn.studio",
+   "npm": "unicornstudio-react",
+   "install": "npm install unicornstudio-react",
+   "version": "2.4.0",
+   "released": "2026-10-11",
+   "peer": "react@>=18.0.0",
+   "cost": "Light for what it does.",
+   "caution": "Depends on a hosted commercial tool.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "motion",
+   "name": "Motion (formerly Framer Motion)",
+   "category": "motion",
+   "frameworks": [
+    "react",
+    "vue",
+    "any"
+   ],
+   "does": "Animation for interface states, layout changes, gestures and exits.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/motiondivision/motion",
+   "docs": "https://motion.dev/docs",
+   "npm": "motion",
+   "install": "npm install motion",
+   "version": "15.0.3",
+   "released": "2026-12-15",
+   "peer": "react@^18.0.0",
+   "cost": "Use the lazy feature bundles; the full one is far heavier.",
+   "caution": "Its name changed: install motion, not framer-motion.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "gsap",
+   "name": "GSAP",
+   "category": "motion",
+   "frameworks": [
+    "any"
+   ],
+   "does": "Precise timelines, scroll-linked sequences, text splitting, path and shape morphing.",
+   "licence": "GSAP Standard License",
+   "licenceKind": "check",
+   "repo": "https://github.com/greensock/GSAP",
+   "docs": "https://gsap.com/docs/v3/",
+   "npm": "gsap",
+   "install": "npm install gsap",
+   "version": "3.15.1",
+   "released": "2026-11-04",
+   "cost": "Core is modest; plugins add up.",
+   "caution": "Free to use, including commercially, under its own licence, which is not an open-source one. Read it at gsap.com/standard-license.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "lenis",
+   "name": "Lenis",
+   "category": "scroll",
+   "frameworks": [
+    "any"
+   ],
+   "does": "Smoothed scrolling that keeps the native scroll position.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/darkroomengineering/lenis",
+   "docs": "https://github.com/darkroomengineering/lenis#readme",
+   "npm": "lenis",
+   "install": "npm install lenis",
+   "version": "1.3.32",
+   "released": "2026-12-18",
+   "peer": "vue@>=3.0.0,react@>=17.0.0",
+   "cost": "Very small.",
+   "caution": "Changes how scrolling feels for everyone. Turn it off for reduced motion, and ask if you need it at all.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "animejs",
+   "name": "Anime.js",
+   "category": "motion",
+   "frameworks": [
+    "any"
+   ],
+   "does": "A light, modular animation engine for CSS, SVG and objects.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/juliangarnier/anime",
+   "docs": "https://animejs.com/documentation",
+   "npm": "animejs",
+   "install": "npm install animejs",
+   "version": "5.1.0",
+   "released": "2026-12-16",
+   "peer": "three@>=0.150.0,@types/three@>=0.150.0",
+   "cost": "Modular and small.",
+   "caution": "Fewer React conveniences than Motion.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "auto-animate",
+   "name": "AutoAnimate",
+   "category": "motion",
+   "frameworks": [
+    "react",
+    "vue",
+    "svelte",
+    "any"
+   ],
+   "does": "One line that animates items being added, removed or reordered.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/formkit/auto-animate",
+   "docs": "https://auto-animate.formkit.com",
+   "npm": "@formkit/auto-animate",
+   "install": "npm install @formkit/auto-animate",
+   "version": "0.11.0",
+   "released": "2026-11-23",
+   "cost": "Tiny.",
+   "caution": "Little control. Good for apps, not for showpieces.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "rive",
+   "name": "Rive",
+   "category": "motion",
+   "frameworks": [
+    "react",
+    "any"
+   ],
+   "does": "Interactive vector characters and icons that respond to state.",
+   "licence": "MIT runtime",
+   "licenceKind": "open",
+   "repo": "https://github.com/rive-app/rive-react",
+   "docs": "https://rive.app/docs",
+   "npm": "@rive-app/react-canvas",
+   "install": "npm install @rive-app/react-canvas",
+   "version": "4.45.0",
+   "released": "2026-12-18",
+   "peer": "react@^16.8.0",
+   "cost": "Loads a WebAssembly runtime.",
+   "caution": "Artwork is made in a separate editor with its own plans.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dotlottie",
+   "name": "dotLottie",
+   "category": "motion",
+   "frameworks": [
+    "any"
+   ],
+   "does": "Plays animations exported from After Effects.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/LottieFiles/dotlottie-web",
+   "docs": "https://developers.lottiefiles.com",
+   "npm": "@lottiefiles/dotlottie-web",
+   "install": "npm install @lottiefiles/dotlottie-web",
+   "version": "0.85.0",
+   "released": "2026-12-22",
+   "cost": "WebAssembly player plus each file.",
+   "caution": "Check the licence of every animation file; the player licence does not cover them.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "swup",
+   "name": "swup",
+   "category": "transition",
+   "frameworks": [
+    "any"
+   ],
+   "does": "Page transitions for ordinary multi-page sites.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/swup/swup",
+   "docs": "https://swup.js.org",
+   "npm": "swup",
+   "install": "npm install swup",
+   "version": "4.10.0",
+   "released": "2026-09-03",
+   "cost": "Small.",
+   "caution": "Try the browser's own view transitions first.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "shadcn",
+   "name": "shadcn/ui",
+   "category": "foundation",
+   "frameworks": [
+    "react"
+   ],
+   "does": "Accessible React components copied into your project, so you own the code.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/shadcn-ui/ui",
+   "docs": "https://ui.shadcn.com/docs",
+   "npm": "shadcn",
+   "install": "npx shadcn@latest init",
+   "version": "4.24.1",
+   "released": "2026-12-04",
+   "cost": "Only what you add.",
+   "caution": "The default look is the most common look on the web. Change radius, type, colour and density before anything else.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "base-ui",
+   "name": "Base UI",
+   "category": "foundation",
+   "frameworks": [
+    "react"
+   ],
+   "does": "Unstyled accessible components. You supply all of the look.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/mui/base-ui",
+   "docs": "https://base-ui.com",
+   "npm": "@base-ui/react",
+   "install": "npm install @base-ui/react",
+   "version": "1.10.0",
+   "released": "2026-12-18",
+   "peer": "react@^17",
+   "cost": "Import per component.",
+   "caution": "The old package name, @base-ui-components/react, is deprecated.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "radix",
+   "name": "Radix Primitives",
+   "category": "foundation",
+   "frameworks": [
+    "react"
+   ],
+   "does": "Unstyled accessible dialogs, menus, tabs and more.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/radix-ui/primitives",
+   "docs": "https://www.radix-ui.com/primitives",
+   "npm": "radix-ui",
+   "install": "npm install radix-ui",
+   "version": "1.9.1",
+   "released": "2026-12-17",
+   "peer": "react@^16.8",
+   "cost": "Import per component.",
+   "caution": "Behaviour only. Expect to design everything visible.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "react-aria",
+   "name": "React Aria Components",
+   "category": "foundation",
+   "frameworks": [
+    "react"
+   ],
+   "does": "The most thorough accessible behaviour, with many languages and input types.",
+   "licence": "Apache-2.0",
+   "licenceKind": "open",
+   "repo": "https://github.com/adobe/react-spectrum",
+   "docs": "https://react-aria.adobe.com",
+   "npm": "react-aria-components",
+   "install": "npm install react-aria-components",
+   "version": "1.23.0",
+   "released": "2026-12-02",
+   "peer": "react@^16.8.0",
+   "cost": "Moderate; import per component.",
+   "caution": "More to learn. Worth it for date pickers, tables and combo boxes.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "ark",
+   "name": "Ark UI",
+   "category": "foundation",
+   "frameworks": [
+    "react",
+    "vue",
+    "svelte",
+    "solid"
+   ],
+   "does": "One unstyled component set across four frameworks.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/chakra-ui/ark",
+   "docs": "https://ark-ui.com",
+   "npm": "@ark-ui/react",
+   "install": "npm install @ark-ui/react",
+   "version": "5.40.3",
+   "released": "2026-12-10",
+   "peer": "react@>=18.0.0",
+   "cost": "Import per component.",
+   "caution": "Each framework has its own package name.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "bits-ui",
+   "name": "Bits UI",
+   "category": "foundation",
+   "frameworks": [
+    "svelte"
+   ],
+   "does": "Unstyled accessible components for Svelte.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/huntabyte/bits-ui",
+   "docs": "https://bits-ui.com",
+   "npm": "bits-ui",
+   "install": "npm install bits-ui",
+   "version": "2.24.3",
+   "released": "2026-12-19",
+   "peer": "svelte@^5.33.0",
+   "cost": "Import per component.",
+   "caution": "Needs Svelte 5.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "reka-ui",
+   "name": "Reka UI",
+   "category": "foundation",
+   "frameworks": [
+    "vue"
+   ],
+   "does": "Unstyled accessible components for Vue.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/unovue/reka-ui",
+   "docs": "https://reka-ui.com",
+   "npm": "reka-ui",
+   "install": "npm install reka-ui",
+   "version": "2.12.0",
+   "released": "2026-11-27",
+   "peer": "vue@>= 3.5.22",
+   "cost": "Import per component.",
+   "caution": "Formerly Radix Vue; old tutorials use the old name.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "magicui",
+   "name": "Magic UI",
+   "category": "effects",
+   "frameworks": [
+    "react"
+   ],
+   "does": "Animated marketing components installed through the shadcn command.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/magicuidesign/magicui",
+   "docs": "https://magicui.design/docs",
+   "cost": "Varies by component; several run constantly.",
+   "caution": "Heavily used, so its beams, marquees and shimmers are familiar. Take one idea and restyle it.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "react-bits",
+   "name": "React Bits",
+   "category": "effects",
+   "frameworks": [
+    "react"
+   ],
+   "does": "A big collection of animated text, backgrounds and interactions.",
+   "licence": "MIT with Commons Clause",
+   "licenceKind": "restricted",
+   "repo": "https://github.com/DavidHDev/react-bits",
+   "docs": "https://reactbits.dev",
+   "cost": "Some backgrounds are full WebGL scenes.",
+   "caution": "You may use it in products, but you may not sell the components themselves.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "cult-ui",
+   "name": "Cult UI",
+   "category": "effects",
+   "frameworks": [
+    "react"
+   ],
+   "does": "Expressive components built for shadcn projects.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/nolly-studio/cult-ui",
+   "docs": "https://www.cult-ui.com",
+   "cost": "Varies.",
+   "caution": "Review keyboard behaviour before use.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "originui",
+   "name": "Origin UI",
+   "category": "foundation",
+   "frameworks": [
+    "react"
+   ],
+   "does": "Many careful variations of inputs, selects and everyday controls.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/origin-space/originui",
+   "docs": "https://coss.com/origin",
+   "cost": "Copy only what you need.",
+   "caution": "Now part of coss.com; links in older articles have moved.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "tremor",
+   "name": "Tremor",
+   "category": "data",
+   "frameworks": [
+    "react"
+   ],
+   "does": "Dashboard charts and blocks.",
+   "licence": "Apache-2.0",
+   "licenceKind": "open",
+   "repo": "https://github.com/tremorlabs/tremor",
+   "docs": "https://www.tremor.so",
+   "npm": "@tremor/react",
+   "install": "npm install @tremor/react",
+   "version": "3.18.7",
+   "released": "2025-01-13",
+   "peer": "react@^18.0.0",
+   "cost": "Charts bring a chart library with them.",
+   "caution": "The npm package has not been released since January 2025 and expects React 18. The copy-in version is the current one.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "aceternity",
+   "name": "Aceternity UI",
+   "category": "effects",
+   "frameworks": [
+    "react"
+   ],
+   "does": "Dramatic animated sections: spotlights, 3D cards, beams.",
+   "licence": "Site terms, not open source",
+   "licenceKind": "restricted",
+   "docs": "https://ui.aceternity.com",
+   "cost": "Often heavy, and often always running.",
+   "caution": "Its terms forbid republishing, reselling and redistributing the material. Read ui.aceternity.com/licence first. Its signature effects are strongly associated with AI-made pages.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "motion-primitives",
+   "name": "Motion Primitives",
+   "category": "effects",
+   "frameworks": [
+    "react"
+   ],
+   "does": "Small animated building blocks for text and panels.",
+   "licence": "MIT, according to its README",
+   "licenceKind": "open",
+   "repo": "https://github.com/ibelick/motion-primitives",
+   "docs": "https://motion-primitives.com",
+   "cost": "Light; built on Motion.",
+   "caution": "No licence file was found at the repo root, only the README statement.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "sonner",
+   "name": "Sonner",
+   "category": "foundation",
+   "frameworks": [
+    "react"
+   ],
+   "does": "Toast messages that stack and swipe away.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/emilkowalski/sonner",
+   "docs": "https://sonner.emilkowal.ski",
+   "npm": "sonner",
+   "install": "npm install sonner",
+   "version": "2.0.8",
+   "released": "2026-08-09",
+   "peer": "react@^18.0.0",
+   "cost": "Tiny.",
+   "caution": "Do not use a toast for anything the person must act on.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "vaul",
+   "name": "Vaul",
+   "category": "foundation",
+   "frameworks": [
+    "react"
+   ],
+   "does": "A drawer for phones that follows the finger.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/emilkowalski/vaul",
+   "docs": "https://vaul.emilkowal.ski",
+   "npm": "vaul",
+   "install": "npm install vaul",
+   "version": "1.1.2",
+   "released": "2024-12-14",
+   "peer": "react@^16.8",
+   "cost": "Tiny.",
+   "caution": "Last release December 2024.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "cmdk",
+   "name": "cmdk",
+   "category": "foundation",
+   "frameworks": [
+    "react"
+   ],
+   "does": "A fast command menu.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/pacocoursey/cmdk",
+   "docs": "https://github.com/pacocoursey/cmdk#readme",
+   "npm": "cmdk",
+   "install": "npm install cmdk",
+   "version": "1.1.1",
+   "released": "2025-03-14",
+   "peer": "react@^18",
+   "cost": "Tiny.",
+   "caution": "An extra for experts, never the only way to reach something.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "embla",
+   "name": "Embla Carousel",
+   "category": "foundation",
+   "frameworks": [
+    "react",
+    "vue",
+    "svelte",
+    "any"
+   ],
+   "does": "A small carousel engine with good touch behaviour.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/davidjerleke/embla-carousel",
+   "docs": "https://www.embla-carousel.com",
+   "npm": "embla-carousel",
+   "install": "npm install embla-carousel",
+   "version": "8.6.0",
+   "released": "2025-04-04",
+   "cost": "Tiny.",
+   "caution": "CSS scroll snapping does the simple cases with no library.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "tailwind",
+   "name": "Tailwind CSS",
+   "category": "foundation",
+   "frameworks": [
+    "any"
+   ],
+   "does": "Utility classes generated from your design tokens.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/tailwindlabs/tailwindcss",
+   "docs": "https://tailwindcss.com/docs",
+   "npm": "tailwindcss",
+   "install": "npm install tailwindcss",
+   "version": "4.3.5",
+   "released": "2026-11-06",
+   "cost": "Ships only the classes used.",
+   "caution": "Version 4 keeps tokens in CSS with @theme. The default palette and radius are a look of their own; replace them.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "open-props",
+   "name": "Open Props",
+   "category": "foundation",
+   "frameworks": [
+    "any"
+   ],
+   "does": "Ready-made CSS variables for easing, sizes, shadows and colour.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/argyleink/open-props",
+   "docs": "https://open-props.style",
+   "npm": "open-props",
+   "install": "npm install open-props",
+   "version": "1.7.23",
+   "released": "2026-01-31",
+   "cost": "Import only the parts you need.",
+   "caution": "A good source of easing curves even if you take nothing else.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "lucide",
+   "name": "Lucide",
+   "category": "icons",
+   "frameworks": [
+    "react",
+    "any"
+   ],
+   "does": "A large, consistent outline icon set.",
+   "licence": "ISC",
+   "licenceKind": "open",
+   "repo": "https://github.com/lucide-icons/lucide",
+   "docs": "https://lucide.dev",
+   "npm": "lucide-react",
+   "install": "npm install lucide-react",
+   "version": "1.96.0",
+   "released": "2026-12-23",
+   "peer": "react@^16.5.1",
+   "cost": "Per icon.",
+   "caution": "The default choice everywhere. Consider whether words would do.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "phosphor",
+   "name": "Phosphor",
+   "category": "icons",
+   "frameworks": [
+    "react",
+    "any"
+   ],
+   "does": "Icons in six weights, including duotone and fill.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/phosphor-icons/react",
+   "docs": "https://phosphoricons.com",
+   "npm": "@phosphor-icons/react",
+   "install": "npm install @phosphor-icons/react",
+   "version": "2.1.10",
+   "released": "2025-05-22",
+   "peer": "react@>= 16.8",
+   "cost": "Per icon.",
+   "caution": "Pick one weight that matches your type and stay with it.",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "tabler",
+   "name": "Tabler Icons",
+   "category": "icons",
+   "frameworks": [
+    "react",
+    "any"
+   ],
+   "does": "Thousands of outline icons on one grid.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/tabler/tabler-icons",
+   "docs": "https://tabler.io/icons",
+   "npm": "@tabler/icons-react",
+   "install": "npm install @tabler/icons-react",
+   "version": "3.62.0",
+   "released": "2026-12-24",
+   "peer": "react@>= 16",
+   "cost": "Per icon.",
+   "caution": "Set the stroke to match your text weight.",
+   "checked": "2026-12-25"
+  }
+ ]
+}

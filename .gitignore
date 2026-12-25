@@ -1,0 +1,34 @@
+# Made by the project itself. Rebuild when needed.
+/dist/
+/test-results/
+*.skill
+
+# Planning notes and test material, kept on the author's computer
+/notes/
+
+# Working notes and page pictures that the skill writes
+.aesthera/
+aesthera-workspace/
+
+# Copies installed into this folder with "install.mjs --project"
+/.claude/
+/.agents/
+/.cursor/
+
+# Packages
+node_modules/
+
+# Private settings
+.env
+.env.*
+!.env.example
+
+# Computer and editor leftovers
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+*.tmp
+__pycache__/

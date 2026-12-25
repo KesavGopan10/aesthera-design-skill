@@ -1,0 +1,3785 @@
+{
+ "about": "Every family was confirmed in the live Google Fonts or Fontshare catalogue on the \"checked\" date. rank = Google Fonts popularity (1 is most used) out of 1961. use: worn = a default on AI-made pages, avoid as a display face; common = top 60; known; fresh = outside the top 250. figures, languages and signs were measured in Chrome on 2026-12-25 with the files Google Fonts and Fontshare serve; a file from elsewhere can differ.",
+ "items": [
+  {
+   "name": "Bricolage Grotesque",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Slightly squeezed, with cut-in corners; lively without joking",
+   "good": "independent products, culture, food",
+   "pair": "Newsreader, Hanken Grotesk",
+   "category": "Sans Serif",
+   "axes": [
+    "opsz",
+    "wdth",
+    "wght"
+   ],
+   "weights": 7,
+   "italic": false,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 63,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Bricolage+Grotesque",
+   "checked": "2026-12-25",
+   "figures": "tabular on request; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₴₺₽₩₿"
+  },
+  {
+   "name": "Familjen Grotesk",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Quirky Swedish sans with sharp little turns",
+   "good": "studios, events, small brands",
+   "pair": "Literata",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 4,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 417,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Familjen+Grotesk",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Schibsted Grotesk",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "A newsroom sans: firm, plain, trustworthy",
+   "good": "media, public information",
+   "pair": "Newsreader, Source Serif 4",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 6,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 81,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Schibsted+Grotesk",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹₺₽₩₿"
+  },
+  {
+   "name": "Hanken Grotesk",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Neutral and friendly, wide range of weights",
+   "good": "product interfaces that should not feel cold",
+   "pair": "Young Serif, Besley",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 124,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Hanken+Grotesk",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₴₽"
+  },
+  {
+   "name": "Libre Franklin",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "American gothic, straightforward and a little old-school",
+   "good": "news, civic, legal",
+   "pair": "Libre Caslon Condensed",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 92,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Libre+Franklin",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Archivo",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Built for headlines; the width axis runs from narrow to very wide",
+   "good": "sport, logistics, industry",
+   "pair": "Source Serif 4",
+   "category": "Sans Serif",
+   "axes": [
+    "wdth",
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 36,
+   "use": "common",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Archivo",
+   "checked": "2026-12-25",
+   "figures": "tabular on request; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Anybody",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "One family that stretches from ultra-narrow to ultra-wide",
+   "good": "kinetic type, music, festivals",
+   "pair": "Work Sans",
+   "category": "Display",
+   "axes": [
+    "wdth",
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 592,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Anybody",
+   "checked": "2026-12-25",
+   "figures": "tabular on request; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Big Shoulders",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Tall Chicago condensed capitals",
+   "good": "transport, construction, sport",
+   "pair": "Public Sans",
+   "category": "Display",
+   "axes": [
+    "opsz",
+    "wght"
+   ],
+   "weights": 9,
+   "italic": false,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 541,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Big+Shoulders",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Roboto Flex",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Every proportion can be adjusted by axis",
+   "good": "expressive variable type with one file",
+   "pair": "itself",
+   "category": "Sans Serif",
+   "axes": [
+    "GRAD",
+    "XOPQ",
+    "XTRA",
+    "YOPQ",
+    "YTAS",
+    "YTDE",
+    "YTFI",
+    "YTLC",
+    "YTUC",
+    "opsz",
+    "slnt",
+    "wdth",
+    "wght"
+   ],
+   "weights": 10,
+   "italic": false,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 71,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Roboto+Flex",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Roboto Serif",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Sturdy and very readable serif with width and grade axes",
+   "good": "long reading in products",
+   "pair": "Roboto Flex",
+   "category": "Serif",
+   "axes": [
+    "GRAD",
+    "opsz",
+    "wdth",
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 236,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Roboto+Serif",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Recursive",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "mono",
+    "display"
+   ],
+   "feels": "Slides from strict code to casual handwriting",
+   "good": "developer tools with warmth",
+   "pair": "itself",
+   "category": "Sans Serif",
+   "axes": [
+    "CASL",
+    "CRSV",
+    "MONO",
+    "slnt",
+    "wght"
+   ],
+   "weights": 8,
+   "italic": false,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 796,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Recursive",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₴₺₽₩₿"
+  },
+  {
+   "name": "Special Gothic",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Early twentieth-century gothic with real width control",
+   "good": "heritage industry, print culture",
+   "pair": "Gelasio",
+   "category": "Sans Serif",
+   "axes": [
+    "wdth",
+    "wght"
+   ],
+   "weights": 4,
+   "italic": false,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 671,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Special+Gothic",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹₴₺₽₩₿"
+  },
+  {
+   "name": "Special Gothic Expanded One",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Very wide, very heavy, one weight",
+   "good": "short declarations",
+   "pair": "Special Gothic",
+   "category": "Sans Serif",
+   "axes": [],
+   "weights": 1,
+   "italic": false,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 666,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Special+Gothic+Expanded+One",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹₴₺₽₩₿"
+  },
+  {
+   "name": "Science Gothic",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "A revival of an engineered gothic with width and contrast axes",
+   "good": "science, instruments, museums",
+   "pair": "STIX Two Text",
+   "category": "Sans Serif",
+   "axes": [
+    "CTRS",
+    "slnt",
+    "wdth",
+    "wght"
+   ],
+   "weights": 9,
+   "italic": false,
+   "scripts": [
+    "cyrillic",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 742,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Science+Gothic",
+   "checked": "2026-12-25",
+   "figures": "tabular on request; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩₿"
+  },
+  {
+   "name": "Mona Sans",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "GitHub's sturdy grotesque with a width axis",
+   "good": "software, communities",
+   "pair": "Newsreader",
+   "category": "Sans Serif",
+   "axes": [
+    "wdth",
+    "wght"
+   ],
+   "weights": 8,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 348,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Mona+Sans",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₩₿"
+  },
+  {
+   "name": "Hubot Sans",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "mono-ish"
+   ],
+   "feels": "Mona's angular, technical sibling",
+   "good": "robotics, infrastructure",
+   "pair": "Mona Sans",
+   "category": "Sans Serif",
+   "axes": [
+    "wdth",
+    "wght"
+   ],
+   "weights": 8,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 1269,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Hubot+Sans",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₿"
+  },
+  {
+   "name": "Radio Canada Big",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Broadcast sans, open and warm",
+   "good": "media, public services",
+   "pair": "Literata",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 4,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 421,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Radio+Canada+Big",
+   "checked": "2026-12-25",
+   "figures": "tabular on request; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Commissioner",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Can grow small flared endings through an axis",
+   "good": "organisations wanting humanist calm",
+   "pair": "Vollkorn",
+   "category": "Sans Serif",
+   "axes": [
+    "FLAR",
+    "VOLM",
+    "slnt",
+    "wght"
+   ],
+   "weights": 9,
+   "italic": false,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 286,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Commissioner",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Geologica",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Geometric, with an axis that sharpens the corners",
+   "good": "engineering, geoscience, maps",
+   "pair": "Piazzolla",
+   "category": "Sans Serif",
+   "axes": [
+    "CRSV",
+    "SHRP",
+    "slnt",
+    "wght"
+   ],
+   "weights": 9,
+   "italic": false,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 177,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Geologica",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Onest",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "Clean and friendly with excellent Cyrillic",
+   "good": "international products",
+   "pair": "Brygada 1918",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 9,
+   "italic": false,
+   "scripts": [
+    "cyrillic",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 109,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Onest",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₴₺₽"
+  },
+  {
+   "name": "Wix Madefor Text",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "Drawn for small interface text",
+   "good": "forms, settings",
+   "pair": "Wix Madefor Display",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 5,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 517,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Wix+Madefor+Text",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "cyrillic"
+   ],
+   "signs": "£€¥₹₴₺₽"
+  },
+  {
+   "name": "Reddit Sans",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Round-shouldered and sociable",
+   "good": "communities, consumer apps",
+   "pair": "Reddit Mono",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 8,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 499,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Reddit+Sans",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Atkinson Hyperlegible Next",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "Letters made as different from each other as possible, by the Braille Institute",
+   "good": "health, public services, anyone reading with low vision; every zero has a slash, so look at a large phone number first",
+   "pair": "Gelasio",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 7,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 292,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Atkinson+Hyperlegible+Next",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹"
+  },
+  {
+   "name": "Lexend",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "Wide spacing intended to help reading",
+   "good": "education, reading apps",
+   "pair": "Bitter",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 9,
+   "italic": false,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 115,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Lexend",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Public Sans",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "Neutral, made for US government sites",
+   "good": "public services, finance",
+   "pair": "Zilla Slab",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 94,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Public+Sans",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₩"
+  },
+  {
+   "name": "IBM Plex Sans",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Engineered, a little formal, huge language support",
+   "good": "enterprise, engineering",
+   "pair": "IBM Plex Serif, IBM Plex Mono",
+   "category": "Sans Serif",
+   "axes": [
+    "wdth",
+    "wght"
+   ],
+   "weights": 7,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 44,
+   "use": "common",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/IBM+Plex+Sans",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩₿"
+  },
+  {
+   "name": "IBM Plex Sans Condensed",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "Plex for tight tables",
+   "good": "data-heavy tools",
+   "pair": "IBM Plex Sans",
+   "category": "Sans Serif",
+   "axes": [],
+   "weights": 7,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 270,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/IBM+Plex+Sans+Condensed",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₴₺₽₩₿"
+  },
+  {
+   "name": "Red Hat Text",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "Compact and open at small sizes",
+   "good": "product interfaces",
+   "pair": "Red Hat Display",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 5,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 255,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Red+Hat+Text",
+   "checked": "2026-12-25",
+   "figures": "tabular on request; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Afacad Flux",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Slim humanist sans with a lean axis",
+   "good": "fashion, architecture",
+   "pair": "Spectral",
+   "category": "Sans Serif",
+   "axes": [
+    "slnt",
+    "wght"
+   ],
+   "weights": 10,
+   "italic": false,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 616,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Afacad+Flux",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₴₺₽₩₿"
+  },
+  {
+   "name": "Jost",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Nineteen-twenties geometry in the spirit of Futura",
+   "good": "architecture, culture, Bauhaus-minded work",
+   "pair": "Spectral",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "latin"
+   ],
+   "rank": 50,
+   "use": "common",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Jost",
+   "checked": "2026-12-25",
+   "figures": "tabular on request; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "cyrillic"
+   ],
+   "signs": "£€¥₽"
+  },
+  {
+   "name": "Josefin Sans",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Elegant vintage geometry with a low waist",
+   "good": "hospitality, art deco subjects",
+   "pair": "Crimson Pro",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 7,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 101,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Josefin+Sans",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Epilogue",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Wide-shouldered grotesque with odd details at heavy weights",
+   "good": "agencies, retail",
+   "pair": "Petrona",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 135,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Epilogue",
+   "checked": "2026-12-25",
+   "figures": "tabular on request; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Syne",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Wide and artful; made for an art centre",
+   "good": "art, exhibitions",
+   "pair": "Work Sans",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 5,
+   "italic": false,
+   "scripts": [
+    "greek",
+    "latin"
+   ],
+   "rank": 193,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Syne",
+   "checked": "2026-12-25",
+   "figures": "tabular on request; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "greek"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Unbounded",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Rounded, very wide, futuristic",
+   "good": "games, music, web3-free futures",
+   "pair": "Onest",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 8,
+   "italic": false,
+   "scripts": [
+    "cyrillic",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 154,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Unbounded",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Funnel Display",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Soft technical forms with sudden cuts",
+   "good": "logistics, data products",
+   "pair": "Funnel Sans",
+   "category": "Display",
+   "axes": [
+    "wght"
+   ],
+   "weights": 6,
+   "italic": false,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 434,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Funnel+Display",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Stack Sans Headline",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Tight contemporary headline sans",
+   "good": "product launches",
+   "pair": "Stack Sans Text",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 6,
+   "italic": false,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 934,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Stack+Sans+Headline",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹₴₽₩"
+  },
+  {
+   "name": "Sofia Sans Extra Condensed",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Very narrow, many weights, Cyrillic and Greek",
+   "good": "timetables, scoreboards, posters",
+   "pair": "Source Serif 4",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 11,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin"
+   ],
+   "rank": 374,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Sofia+Sans+Extra+Condensed",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "League Gothic",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Classic narrow poster gothic",
+   "good": "news, protest, sport",
+   "pair": "Libre Franklin",
+   "category": "Sans Serif",
+   "axes": [
+    "wdth"
+   ],
+   "weights": 1,
+   "italic": false,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 333,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/League+Gothic",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Newsreader",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Made for on-screen news reading, with optical sizes",
+   "good": "journalism, essays",
+   "pair": "Schibsted Grotesk",
+   "category": "Serif",
+   "axes": [
+    "opsz",
+    "wght"
+   ],
+   "weights": 7,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 98,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Newsreader",
+   "checked": "2026-12-25",
+   "figures": "tabular by default; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Literata",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "The Google Play Books face; calm for hours",
+   "good": "education, long reading",
+   "pair": "Radio Canada Big",
+   "category": "Serif",
+   "axes": [
+    "opsz",
+    "wght"
+   ],
+   "weights": 8,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 214,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Literata",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Source Serif 4",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Practical modern serif, optical sizes, many languages",
+   "good": "documentation, finance, science",
+   "pair": "Archivo",
+   "category": "Serif",
+   "axes": [
+    "opsz",
+    "wght"
+   ],
+   "weights": 8,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 99,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Source+Serif+4",
+   "checked": "2026-12-25",
+   "figures": "tabular by default; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩₿"
+  },
+  {
+   "name": "STIX Two Text",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "Scientific serif, at home beside equations",
+   "good": "research, mathematics",
+   "pair": "Science Gothic",
+   "category": "Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 4,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 307,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/STIX+Two+Text",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₺₽"
+  },
+  {
+   "name": "Vollkorn",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Robust, dark, wholesome German book serif",
+   "good": "food, craft, bookshops",
+   "pair": "Commissioner",
+   "category": "Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 6,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 238,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Vollkorn",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Alegreya",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Literary and calligraphic, made for novels",
+   "good": "literature, history",
+   "pair": "Hanken Grotesk",
+   "category": "Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 6,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 242,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Alegreya",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Brygada 1918",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Revived Polish interwar type, slightly angular",
+   "good": "history, archives",
+   "pair": "Onest",
+   "category": "Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 4,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 674,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Brygada+1918",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Piazzolla",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Tight, angular, expressive at large sizes",
+   "good": "magazines, culture",
+   "pair": "Geologica",
+   "category": "Serif",
+   "axes": [
+    "opsz",
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 851,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Piazzolla",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩₿"
+  },
+  {
+   "name": "Petrona",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Delicate, open and soft",
+   "good": "wellbeing, hospitality",
+   "pair": "Epilogue",
+   "category": "Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 489,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Petrona",
+   "checked": "2026-12-25",
+   "figures": "tabular on request; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Spectral",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Light, French, screen-first",
+   "good": "fashion, essays",
+   "pair": "Afacad Flux",
+   "category": "Serif",
+   "axes": [],
+   "weights": 7,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 195,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Spectral",
+   "checked": "2026-12-25",
+   "figures": "tabular by default; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Crimson Pro",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "Old-style book face",
+   "good": "publishing",
+   "pair": "Josefin Sans",
+   "category": "Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 8,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 246,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Crimson+Pro",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "EB Garamond",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Faithful sixteenth-century Garamond",
+   "good": "scholarship, classical subjects",
+   "pair": "Jost",
+   "category": "Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 5,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 79,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/EB+Garamond",
+   "checked": "2026-12-25",
+   "figures": "tabular by default; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Libre Caslon Condensed",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Tall, narrow Caslon, added in September 2026 and still rare",
+   "good": "editorial headlines, menus",
+   "pair": "Libre Franklin",
+   "category": "Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 4,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 1244,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Libre+Caslon+Condensed",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Gelasio",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "Georgia-shaped, plain and familiar",
+   "good": "articles, email-like pages",
+   "pair": "Special Gothic",
+   "category": "Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 4,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 300,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Gelasio",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Besley",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Warm Victorian Clarendon with ball endings",
+   "good": "bakeries, craft, almanacs",
+   "pair": "Hanken Grotesk",
+   "category": "Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 6,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 433,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Besley",
+   "checked": "2026-12-25",
+   "figures": "tabular on request; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Zilla Slab",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Friendly slab made for Mozilla",
+   "good": "open source, education",
+   "pair": "Public Sans",
+   "category": "Serif",
+   "axes": [],
+   "weights": 5,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 180,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Zilla+Slab",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Hepta Slab",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Antique slab, hairline to heavy",
+   "good": "posters, labels",
+   "pair": "Work Sans",
+   "category": "Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 10,
+   "italic": false,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 775,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Hepta+Slab",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Montagu Slab",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "High-contrast slab with optical sizes",
+   "good": "galleries, wine, books",
+   "pair": "Hanken Grotesk",
+   "category": "Serif",
+   "axes": [
+    "opsz",
+    "wght"
+   ],
+   "weights": 7,
+   "italic": false,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 806,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Montagu+Slab",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Bitter",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "Even slab built for screens",
+   "good": "reading, education",
+   "pair": "Lexend",
+   "category": "Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 120,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Bitter",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Young Serif",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "One heavy, soft old-style weight",
+   "good": "food, children, neighbourhood brands",
+   "pair": "Hanken Grotesk",
+   "category": "Serif",
+   "axes": [],
+   "weights": 1,
+   "italic": false,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 397,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Young+Serif",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Gloock",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "High-contrast, dramatic display serif",
+   "good": "fashion, magazines",
+   "pair": "Libre Franklin",
+   "category": "Serif",
+   "axes": [],
+   "weights": 1,
+   "italic": false,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 400,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Gloock",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹₴₺₽₩₿"
+  },
+  {
+   "name": "Bodoni Moda",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Sharp fashion contrast with optical sizes",
+   "good": "fashion, beauty",
+   "pair": "Jost",
+   "category": "Serif",
+   "axes": [
+    "opsz",
+    "wght"
+   ],
+   "weights": 6,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 146,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Bodoni+Moda",
+   "checked": "2026-12-25",
+   "figures": "tabular on request; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Imbue",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Extreme narrow contrast that sharpens as it grows",
+   "good": "perfume, theatre",
+   "pair": "Afacad Flux",
+   "category": "Serif",
+   "axes": [
+    "opsz",
+    "wght"
+   ],
+   "weights": 9,
+   "italic": false,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 954,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Imbue",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Texturina",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Blackletter bones in a readable serif",
+   "good": "beer, metal, folklore",
+   "pair": "Archivo",
+   "category": "Serif",
+   "axes": [
+    "opsz",
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 1304,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Texturina",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Grenze Gotisch",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Modern blackletter",
+   "good": "music, night life",
+   "pair": "Work Sans",
+   "category": "Display",
+   "axes": [
+    "wght"
+   ],
+   "weights": 9,
+   "italic": false,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 562,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Grenze+Gotisch",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Hedvig Letters Serif",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "A little wobbly, insured with charm",
+   "good": "approachable services",
+   "pair": "Hanken Grotesk",
+   "category": "Serif",
+   "axes": [
+    "opsz"
+   ],
+   "weights": 1,
+   "italic": false,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 763,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Hedvig+Letters+Serif",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Limelight",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Nineteen-twenties cinema marquee",
+   "good": "theatre, events",
+   "pair": "Josefin Sans",
+   "category": "Display",
+   "axes": [],
+   "weights": 1,
+   "italic": false,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 556,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Limelight",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Dela Gothic One",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Massive Japanese poster gothic, also Latin",
+   "good": "posters, food, music",
+   "pair": "Zen Kaku Gothic New",
+   "category": "Display",
+   "axes": [],
+   "weights": 1,
+   "italic": false,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "japanese",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 243,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Dela+Gothic+One",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Zen Kaku Gothic New",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "Quiet contemporary Japanese gothic",
+   "good": "Japanese and bilingual pages",
+   "pair": "Shippori Mincho",
+   "category": "Sans Serif",
+   "axes": [],
+   "weights": 5,
+   "italic": false,
+   "scripts": [
+    "cyrillic",
+    "japanese",
+    "latin"
+   ],
+   "rank": 138,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Zen+Kaku+Gothic+New",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "cyrillic"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Shippori Mincho",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Graceful traditional Japanese mincho",
+   "good": "tea, craft, literature",
+   "pair": "Zen Kaku Gothic New",
+   "category": "Serif",
+   "axes": [],
+   "weights": 5,
+   "italic": false,
+   "scripts": [
+    "japanese",
+    "latin"
+   ],
+   "rank": 205,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Shippori+Mincho",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Zen Old Mincho",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Old-style Japanese serif",
+   "good": "heritage subjects",
+   "pair": "Zen Kaku Gothic New",
+   "category": "Serif",
+   "axes": [],
+   "weights": 5,
+   "italic": false,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "japanese",
+    "latin"
+   ],
+   "rank": 274,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Zen+Old+Mincho",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "greek",
+    "cyrillic"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "JetBrains Mono",
+   "source": "Google Fonts",
+   "role": [
+    "mono"
+   ],
+   "feels": "Tall and clear code face",
+   "good": "real code",
+   "pair": "IBM Plex Sans",
+   "category": "Monospace",
+   "axes": [
+    "wght"
+   ],
+   "weights": 8,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 32,
+   "use": "common",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/JetBrains+Mono",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₽₿"
+  },
+  {
+   "name": "IBM Plex Mono",
+   "source": "Google Fonts",
+   "role": [
+    "mono"
+   ],
+   "feels": "Typewriter engineering",
+   "good": "code, specifications",
+   "pair": "IBM Plex Sans",
+   "category": "Monospace",
+   "axes": [],
+   "weights": 7,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 56,
+   "use": "common",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/IBM+Plex+Mono",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩₿"
+  },
+  {
+   "name": "Martian Mono",
+   "source": "Google Fonts",
+   "role": [
+    "mono",
+    "display"
+   ],
+   "feels": "Wide, blunt mono with a width axis",
+   "good": "instruments, hardware",
+   "pair": "Archivo",
+   "category": "Monospace",
+   "axes": [
+    "wdth",
+    "wght"
+   ],
+   "weights": 8,
+   "italic": false,
+   "scripts": [
+    "cyrillic",
+    "latin"
+   ],
+   "rank": 422,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Martian+Mono",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₴₽"
+  },
+  {
+   "name": "Sometype Mono",
+   "source": "Google Fonts",
+   "role": [
+    "mono"
+   ],
+   "feels": "Slightly odd and human",
+   "good": "zines, small tools",
+   "pair": "Familjen Grotesk",
+   "category": "Monospace",
+   "axes": [
+    "wght"
+   ],
+   "weights": 4,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 1011,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Sometype+Mono",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹₿"
+  },
+  {
+   "name": "Azeret Mono",
+   "source": "Google Fonts",
+   "role": [
+    "mono"
+   ],
+   "feels": "Strange wide shapes from old operating systems",
+   "good": "experimental interfaces",
+   "pair": "Epilogue",
+   "category": "Monospace",
+   "axes": [
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 453,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Azeret+Mono",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₿"
+  },
+  {
+   "name": "Spline Sans Mono",
+   "source": "Google Fonts",
+   "role": [
+    "mono"
+   ],
+   "feels": "Clean, soft mono",
+   "good": "developer products",
+   "pair": "Mona Sans",
+   "category": "Monospace",
+   "axes": [
+    "wght"
+   ],
+   "weights": 5,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 469,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Spline+Sans+Mono",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Courier Prime",
+   "source": "Google Fonts",
+   "role": [
+    "mono",
+    "text"
+   ],
+   "feels": "Courier drawn properly, for scripts",
+   "good": "film, writing",
+   "pair": "Libre Franklin",
+   "category": "Monospace",
+   "axes": [],
+   "weights": 2,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 222,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Courier+Prime",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₩"
+  },
+  {
+   "name": "Doto",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Letters made of dots, with size and roundness axes",
+   "good": "displays, hardware",
+   "pair": "Hubot Sans",
+   "category": "Sans Serif",
+   "axes": [
+    "ROND",
+    "wght"
+   ],
+   "weights": 9,
+   "italic": false,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 596,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Doto",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Handjet",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "A dot-matrix grid whose pixel shape can change",
+   "good": "tickets, transport",
+   "pair": "Archivo",
+   "category": "Display",
+   "axes": [
+    "ELGR",
+    "ELSH",
+    "wght"
+   ],
+   "weights": 9,
+   "italic": false,
+   "scripts": [
+    "arabic",
+    "armenian",
+    "cyrillic",
+    "greek",
+    "hebrew",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 966,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Handjet",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩"
+  },
+  {
+   "name": "Pixelify Sans",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Friendly pixels in four weights",
+   "good": "games",
+   "pair": "Work Sans",
+   "category": "Display",
+   "axes": [
+    "wght"
+   ],
+   "weights": 4,
+   "italic": false,
+   "scripts": [
+    "cyrillic",
+    "latin"
+   ],
+   "rank": 377,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Pixelify+Sans",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "cyrillic"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Shantell Sans",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Neat handwriting with bounce and informality axes",
+   "good": "notes, children, annotation",
+   "pair": "Hanken Grotesk",
+   "category": "Display",
+   "axes": [
+    "BNCE",
+    "INFM",
+    "SPAC",
+    "wght"
+   ],
+   "weights": 6,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 577,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Shantell+Sans",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩₿"
+  },
+  {
+   "name": "Reenie Beanie",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Ballpoint scribble",
+   "good": "short annotations only",
+   "pair": "any plain sans",
+   "category": "Handwriting",
+   "axes": [],
+   "weights": 1,
+   "italic": false,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 409,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Reenie+Beanie",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Gaegu",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Child-like pen",
+   "good": "short annotations only",
+   "pair": "any plain sans",
+   "category": "Handwriting",
+   "axes": [],
+   "weights": 3,
+   "italic": false,
+   "scripts": [
+    "korean",
+    "latin"
+   ],
+   "rank": 586,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Gaegu",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [],
+   "signs": "₩"
+  },
+  {
+   "name": "Work Sans",
+   "source": "Google Fonts",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Plain early grotesque, dependable",
+   "good": "a quiet partner to a loud display face",
+   "pair": "Hepta Slab",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 42,
+   "use": "common",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Work+Sans",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Inter",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "The default interface sans of the last decade",
+   "good": "dense tools where nobody should notice the type",
+   "pair": "a display face with a voice",
+   "category": "Sans Serif",
+   "axes": [
+    "opsz",
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "greek",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 4,
+   "use": "worn",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Inter",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "greek",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₺₽₩₿"
+  },
+  {
+   "name": "Space Grotesk",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Quirky sans that became the default \"tech\" face",
+   "good": "almost nothing new",
+   "pair": "-",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 5,
+   "italic": false,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 55,
+   "use": "worn",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Space+Grotesk",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩₿"
+  },
+  {
+   "name": "Instrument Serif",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Condensed serif that became the default \"tasteful\" face",
+   "good": "almost nothing new",
+   "pair": "-",
+   "category": "Serif",
+   "axes": [],
+   "weights": 1,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 80,
+   "use": "worn",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Instrument+Serif",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Fraunces",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Soft wonky serif, now the default \"warm\" face",
+   "good": "food and craft, if its axes are really used",
+   "pair": "Hanken Grotesk",
+   "category": "Serif",
+   "axes": [
+    "SOFT",
+    "WONK",
+    "opsz",
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 62,
+   "use": "worn",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Fraunces",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese"
+   ],
+   "signs": "£€¥₹₺₽₩"
+  },
+  {
+   "name": "Playfair Display",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "High-contrast serif seen on every template",
+   "good": "almost nothing new",
+   "pair": "-",
+   "category": "Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 6,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 22,
+   "use": "worn",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Playfair+Display",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹"
+  },
+  {
+   "name": "DM Sans",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "Geometric sans in every starter kit",
+   "good": "quiet interface text",
+   "pair": "a display face with a voice",
+   "category": "Sans Serif",
+   "axes": [
+    "opsz",
+    "wght"
+   ],
+   "weights": 10,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 21,
+   "use": "worn",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/DM+Sans",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹₺₽"
+  },
+  {
+   "name": "Poppins",
+   "source": "Google Fonts",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Circular sans seen everywhere",
+   "good": "Hindi and Latin together",
+   "pair": "-",
+   "category": "Sans Serif",
+   "axes": [],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "devanagari",
+    "latin"
+   ],
+   "rank": 8,
+   "use": "worn",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Poppins",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹₺₽"
+  },
+  {
+   "name": "Geist",
+   "source": "Google Fonts",
+   "role": [
+    "text"
+   ],
+   "feels": "Vercel's sans, now a framework default",
+   "good": "developer interfaces",
+   "pair": "a display face with a voice",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 9,
+   "italic": true,
+   "scripts": [
+    "cyrillic",
+    "latin",
+    "vietnamese"
+   ],
+   "rank": 73,
+   "use": "worn",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Geist",
+   "checked": "2026-12-25",
+   "figures": "tabular on request; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish",
+    "vietnamese",
+    "cyrillic",
+    "ukrainian"
+   ],
+   "signs": "£€¥₹₴₽"
+  },
+  {
+   "name": "Righteous",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Rounded nineteen-seventies sign lettering",
+   "good": "drinks, audio, travel",
+   "pair": "Jost",
+   "category": "Display",
+   "axes": [],
+   "weights": 1,
+   "italic": false,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 248,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Righteous",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Bagel Fat One",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Puffy and very heavy, with Korean",
+   "good": "snacks, children, pop music",
+   "pair": "Hanken Grotesk",
+   "category": "Display",
+   "axes": [],
+   "weights": 1,
+   "italic": false,
+   "scripts": [
+    "korean",
+    "latin"
+   ],
+   "rank": 657,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Bagel+Fat+One",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [],
+   "signs": "£€¥₩"
+  },
+  {
+   "name": "Gabarito",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Geometric with playful cuts, made for a learning site",
+   "good": "education, games",
+   "pair": "Onest",
+   "category": "Display",
+   "axes": [
+    "wght"
+   ],
+   "weights": 6,
+   "italic": false,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 284,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Gabarito",
+   "checked": "2026-12-25",
+   "figures": "tabular on request; bold digits are wider or narrower",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Red Hat Display",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Open geometric headline sans",
+   "good": "product pages",
+   "pair": "Red Hat Text",
+   "category": "Sans Serif",
+   "axes": [
+    "wght"
+   ],
+   "weights": 7,
+   "italic": true,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 123,
+   "use": "known",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Red+Hat+Display",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Gilda Display",
+   "source": "Google Fonts",
+   "role": [
+    "display"
+   ],
+   "feels": "Refined hotel-brochure serif",
+   "good": "hospitality, jewellery",
+   "pair": "Josefin Sans",
+   "category": "Serif",
+   "axes": [],
+   "weights": 1,
+   "italic": false,
+   "scripts": [
+    "latin"
+   ],
+   "rank": 318,
+   "use": "fresh",
+   "licence": "SIL Open Font License 1.1",
+   "url": "https://fonts.google.com/specimen/Gilda+Display",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Gambetta",
+   "source": "Fontshare",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Elegant contemporary serif with pointed details",
+   "good": "culture, hospitality",
+   "pair": "Switzer",
+   "category": "Serif",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/gambetta",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₺₽"
+  },
+  {
+   "name": "Sentient",
+   "source": "Fontshare",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Gentle, slightly calligraphic serif",
+   "good": "essays, wellbeing",
+   "pair": "General Sans",
+   "category": "Serif",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/sentient",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹₺₽"
+  },
+  {
+   "name": "Boska",
+   "source": "Fontshare",
+   "role": [
+    "display"
+   ],
+   "feels": "Sharp contrast and strong wedges",
+   "good": "magazines, fashion",
+   "pair": "Synonym",
+   "category": "Serif, Display",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/boska",
+   "checked": "2026-12-25",
+   "figures": "tabular on request",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹"
+  },
+  {
+   "name": "Erode",
+   "source": "Fontshare",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Irregular serif, as if worn by water",
+   "good": "nature, craft, archives",
+   "pair": "Supreme",
+   "category": "Serif",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/erode",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹"
+  },
+  {
+   "name": "Zodiak",
+   "source": "Fontshare",
+   "role": [
+    "display",
+    "text"
+   ],
+   "feels": "Confident slab-like serif",
+   "good": "editorial brands",
+   "pair": "Ranade",
+   "category": "Serif",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/zodiak",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹"
+  },
+  {
+   "name": "Bespoke Stencil",
+   "source": "Fontshare",
+   "role": [
+    "display"
+   ],
+   "feels": "Stencil cuts through a clean sans",
+   "good": "engineering, art, military history",
+   "pair": "Bespoke Sans",
+   "category": "Sans",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/bespoke-stencil",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹"
+  },
+  {
+   "name": "Trench Slab",
+   "source": "Fontshare",
+   "role": [
+    "display"
+   ],
+   "feels": "Military-label slab",
+   "good": "outdoor goods, tools",
+   "pair": "Supreme",
+   "category": "Slab",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/trench-slab",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹"
+  },
+  {
+   "name": "Tanker",
+   "source": "Fontshare",
+   "role": [
+    "display"
+   ],
+   "feels": "Compact heavy poster sans",
+   "good": "sport, food trucks, music",
+   "pair": "Synonym",
+   "category": "Sans",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/tanker",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian"
+   ],
+   "signs": "£€¥₹"
+  },
+  {
+   "name": "Melodrama",
+   "source": "Fontshare",
+   "role": [
+    "display"
+   ],
+   "feels": "Theatrical, thin, high contrast",
+   "good": "theatre, perfume",
+   "pair": "Synonym",
+   "category": "Sans, Display",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/melodrama",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹"
+  },
+  {
+   "name": "Switzer",
+   "source": "Fontshare",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Swiss neutral with a full family",
+   "good": "a quiet partner",
+   "pair": "Gambetta",
+   "category": "Sans",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/switzer",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  },
+  {
+   "name": "Supreme",
+   "source": "Fontshare",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Geometric but relaxed",
+   "good": "interfaces",
+   "pair": "Erode",
+   "category": "Sans",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/supreme",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹"
+  },
+  {
+   "name": "Synonym",
+   "source": "Fontshare",
+   "role": [
+    "text"
+   ],
+   "feels": "Simple, low-key sans",
+   "good": "a quiet partner",
+   "pair": "Boska",
+   "category": "Sans",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/synonym",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹"
+  },
+  {
+   "name": "Author",
+   "source": "Fontshare",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Humanist sans with crisp cuts",
+   "good": "publishing, education",
+   "pair": "Sentient",
+   "category": "Sans",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/author",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹"
+  },
+  {
+   "name": "Chubbo",
+   "source": "Fontshare",
+   "role": [
+    "display"
+   ],
+   "feels": "Rounded, thick and friendly",
+   "good": "children, snacks",
+   "pair": "Switzer",
+   "category": "Display",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/chubbo",
+   "checked": "2026-12-25",
+   "figures": "tabular by default",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₺₽"
+  },
+  {
+   "name": "Technor",
+   "source": "Fontshare",
+   "role": [
+    "display"
+   ],
+   "feels": "Square technical display",
+   "good": "hardware, motorsport",
+   "pair": "Supreme",
+   "category": "Sans",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/technor",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥₹"
+  },
+  {
+   "name": "Pilcrow Rounded",
+   "source": "Fontshare",
+   "role": [
+    "text",
+    "display"
+   ],
+   "feels": "Soft rounded sans that stays legible",
+   "good": "friendly tools, audio",
+   "pair": "Supreme",
+   "category": "Sans",
+   "scripts": [
+    "latin"
+   ],
+   "use": "known",
+   "licence": "ITF Free Font License: free for commercial use, but not open source; do not redistribute the files",
+   "url": "https://www.fontshare.com/fonts/pilcrow-rounded",
+   "checked": "2026-12-25",
+   "figures": "uneven digits, no fix",
+   "languages": [
+    "polish",
+    "czech",
+    "romanian",
+    "turkish"
+   ],
+   "signs": "£€¥"
+  }
+ ]
+}

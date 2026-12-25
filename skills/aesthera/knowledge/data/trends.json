@@ -1,0 +1,159 @@
+{
+ "about": "What was actually visible on 25 December 2026 across the sites in references.json, plus browser-support facts from platform.json. The sample is 41 sites chosen by hand, so treat these as observations, not market statistics. status: emerging = seen in a few strong places, or newly possible; established = common and still useful; worn = so common that it now signals a default.",
+ "items": [
+  {
+   "id": "live-figure", "name": "The live figure", "status": "emerging", "checked": "2026-12-25",
+   "what": "A small real number that ticks above or below the headline, instead of a badge or a round claim.",
+   "looks": "Tiny type, tabular digits, one plain label. Stripe shows its share of global GDP; Ramp shows its share of US corporate payments.",
+   "why": "Buyers have learned to ignore '10,000+ teams'. A precise, moving number is harder to fake.",
+   "use": "You have a true figure that changes often and means something to the reader.",
+   "avoid": "You would have to invent it, or it changes once a year.",
+   "how": "Render the last known value in the HTML, then update it. Use font-variant-numeric: tabular-nums so nothing jumps.",
+   "tech": ["HTML", "a small JSON endpoint"], "refs": ["stripe", "ramp"],
+   "care": "Do not announce every tick to screen readers. Pause it for reduced motion."
+  },
+  {
+   "id": "two-voice-headline", "name": "The two-voice headline", "status": "established", "checked": "2026-12-25",
+   "what": "The first sentence is the claim, and it runs straight into a quieter second voice at the same size.",
+   "looks": "One paragraph of large type; the change is weight, face or tone.",
+   "why": "It answers 'what is this?' and 'why care?' without a separate subtitle.",
+   "use": "The offer needs a full sentence of context.",
+   "avoid": "The second voice is only filler, or the page is mostly read on small phones.",
+   "how": "One h1 with a span for the second voice. Keep both voices above 4.5:1 contrast.",
+   "tech": ["CSS"], "refs": ["stripe", "anthropic", "elevenlabs"],
+   "care": "Grey second voices often fail contrast. Measure them."
+  },
+  {
+   "id": "document-homepage", "name": "The homepage as a document", "status": "emerging", "checked": "2026-12-25",
+   "what": "Plain paragraphs, definitions and ruled tables in place of sections and cards.",
+   "looks": "One or two type sizes, body-size opening, links inside sentences.",
+   "why": "It reads as confident and honest next to pages that shout, and it loads at once.",
+   "use": "Technical or expert readers, and writing that can stand alone.",
+   "avoid": "People arrive not knowing what the product is, or the copy is weak.",
+   "how": "Set a real measure of 60 to 75 characters, use a table for facts, and spend the effort on the words.",
+   "tech": ["HTML", "CSS"], "refs": ["planetscale", "are-na"],
+   "care": "Headings still matter for navigation even when they look like body text."
+  },
+  {
+   "id": "painted-place", "name": "The painted place", "status": "emerging", "checked": "2026-12-25",
+   "what": "A specific illustrated scene that belongs to the product, with the interface set inside it.",
+   "looks": "Railway's night train on a viaduct; PostHog's meadow behind a desktop.",
+   "why": "Generated gloss made abstract gradients feel cheap. A particular place cannot be swapped onto another brand.",
+   "use": "The name, history or subject suggests a real place or object.",
+   "avoid": "You cannot commission or draw it consistently.",
+   "how": "Export layered artwork as AVIF, keep text in HTML above it, and crop separately for phones.",
+   "tech": ["AVIF", "SVG", "picture element"], "refs": ["railway", "posthog", "duolingo"],
+   "care": "Hold text contrast over the busiest part of the picture, not the calmest."
+  },
+  {
+   "id": "commit-to-metaphor", "name": "One metaphor, all the way", "status": "emerging", "checked": "2026-12-25",
+   "what": "The site borrows a familiar interface or object and applies it to every part, including the dull parts.",
+   "looks": "PostHog as a desktop with windows; teenage engineering as an advent calendar of moulded doors.",
+   "why": "Visitors remember the idea, and it settles hundreds of small decisions.",
+   "use": "The metaphor is already known to the audience and fits the content.",
+   "avoid": "It would hide the main task, or need a tutorial.",
+   "how": "Write down what each ordinary part becomes. If five parts have no answer, choose another metaphor.",
+   "tech": ["CSS", "dialog", "popover"], "refs": ["posthog", "teenage-engineering"],
+   "care": "Keep real links, headings and keyboard behaviour under the costume."
+  },
+  {
+   "id": "material-object", "name": "One believable object", "status": "established", "checked": "2026-12-25",
+   "what": "A single product or part rendered with convincing material and light, carrying the whole opening.",
+   "looks": "Oryzo's cork on a cutting mat; Oxide's full rack; teenage engineering's plaster reliefs.",
+   "why": "It gives weight and touch to things people cannot pick up.",
+   "use": "You sell or make something physical, or your idea has a natural object.",
+   "avoid": "The object is an abstract blob, cube or sphere with no meaning.",
+   "how": "Start with a still render. Add rotation only if turning it teaches something. See the 3D workflow for budgets.",
+   "tech": ["model-viewer", "Three.js", "React Three Fiber", "pre-rendered AVIF"], "refs": ["oryzo", "oxide", "teenage-engineering", "lusion"],
+   "care": "The two heaviest examples weighed 11 to 16 MB. Set a budget before you start."
+  },
+  {
+   "id": "native-scroll-motion", "name": "Scroll motion without JavaScript", "status": "emerging", "checked": "2026-12-25",
+   "what": "CSS animation tied directly to scrolling, now in every major browser.",
+   "looks": "Progress bars, figures that assemble as you read, headers that condense.",
+   "why": "Support reached all major browsers on 27 October 2026, and it runs off the main thread.",
+   "use": "Movement explains progress or sequence.",
+   "avoid": "The plan is to fade in every section. That is a worn pattern with a new engine.",
+   "how": "animation-timeline: view() inside @supports and a no-preference media query, with the finished state as the default.",
+   "tech": ["CSS scroll-driven animations"], "refs": [],
+   "care": "Content must be visible with animation off."
+  },
+  {
+   "id": "page-continuity", "name": "Continuity between pages", "status": "emerging", "checked": "2026-12-25",
+   "what": "The thing you clicked becomes the header of the next page, on ordinary multi-page sites.",
+   "looks": "A thumbnail grows into a hero; a title travels to its new place.",
+   "why": "View transitions between documents reached all major browsers on 8 December 2026.",
+   "use": "Lists that lead to details: shops, portfolios, magazines.",
+   "avoid": "Pages have nothing in common to carry across.",
+   "how": "@view-transition { navigation: auto } on both pages, then a matching view-transition-name on the one shared element.",
+   "tech": ["CSS view transitions"], "refs": [],
+   "care": "Keep it under about 300 ms and switch it off for reduced motion."
+  },
+  {
+   "id": "low-res", "name": "Low resolution on purpose", "status": "emerging", "checked": "2026-12-25",
+   "what": "Pixel figures, dot-matrix type and dithering used as a small, strict kit of parts.",
+   "looks": "Mistral's stacked blocks and characters.",
+   "why": "It answers smooth generated imagery with something plainly constructed.",
+   "use": "Games, hardware, developer tools, or a brand willing to draw everything on one grid.",
+   "avoid": "It would be one pixel font on an otherwise ordinary page.",
+   "how": "Fix one pixel size, draw as SVG or scaled PNG with image-rendering: pixelated, and set reading text in a normal face.",
+   "tech": ["SVG", "Doto", "Handjet", "Pixelify Sans"], "refs": ["mistral"],
+   "care": "Pixel type below about 20 px is hard to read."
+  },
+  {
+   "id": "loud-flat-colour", "name": "One loud flat pair", "status": "established", "checked": "2026-12-25",
+   "what": "Two saturated or unusual colours, no gradient, with very heavy type.",
+   "looks": "Wise's dark green on bright green.",
+   "why": "Recognisable at the size of an app icon, and cheap to load.",
+   "use": "Consumer brands in quiet categories.",
+   "avoid": "Long reading or dense data.",
+   "how": "Choose the ground first, then find an ink from the same family with at least 7:1 contrast.",
+   "tech": ["CSS"], "refs": ["wise", "bellroy"],
+   "care": "Very bright grounds tire the eye. Give long text a calmer surface."
+  },
+  {
+   "id": "two-views", "name": "The same work, two views", "status": "established", "checked": "2026-12-25",
+   "what": "An index for people who know what they want beside a visual reel for people who are browsing.",
+   "looks": "Obys lists project names at the edge of a moving column of images.",
+   "why": "Portfolios hide work behind effects; an index gives it back.",
+   "use": "More than about eight projects, articles or products.",
+   "avoid": "There are only three things to show.",
+   "how": "One list in the HTML, two layouts, and a real button that switches them. Link the hover and focus states.",
+   "tech": ["CSS", "view transitions"], "refs": ["obys", "big"],
+   "care": "Hover previews need a focus and a touch equivalent."
+  },
+  {
+   "id": "worn-dark-dev", "name": "Dark developer-tool kit", "status": "worn", "checked": "2026-12-25",
+   "what": "Near-black ground, tight grotesque headline, thin borders, product window with a glow.",
+   "looks": "Six of the developer and software sites in the sample share most of it.",
+   "why": "It worked for the first few, then became the starting template.",
+   "use": "The people really do work in the dark and the product view is the point.",
+   "avoid": "You are choosing it because the product is technical.",
+   "how": "Keep the honesty of showing the product. Change the ground, the type and the composition.",
+   "tech": [], "refs": ["linear", "resend", "zed", "railway"],
+   "care": "Muted grey on near-black is where contrast fails most often."
+  },
+  {
+   "id": "worn-cream-serif", "name": "Cream, serif and clay", "status": "worn", "checked": "2026-12-25",
+   "what": "Warm off-white, a high-contrast serif headline and one terracotta accent.",
+   "looks": "The look models produce when told to avoid purple gradients.",
+   "why": "It was the tasteful alternative, so it became the second default.",
+   "use": "The material itself is cream: paper, plaster, flour, linen.",
+   "avoid": "You chose it to look tasteful.",
+   "how": "Take the ground from the subject. Rain, slate, enamel, moss and concrete are all available.",
+   "tech": [], "refs": ["anthropic", "brilliant"],
+   "care": "Clay on cream often lands near 3:1 contrast."
+  },
+  {
+   "id": "worn-iridescent", "name": "Iridescent spheres and glows", "status": "worn", "checked": "2026-12-25",
+   "what": "A glowing ball, blob or mesh gradient standing in for 'AI'.",
+   "looks": "A swirl of pink, violet and orange, usually centred.",
+   "why": "Nobody could picture the product, so everyone drew the same abstraction.",
+   "use": "Colour itself is the subject, such as light, pigment or sound shown as a real spectrum.",
+   "avoid": "Almost always.",
+   "how": "Show the input and the output of the product instead.",
+   "tech": [], "refs": ["elevenlabs"],
+   "care": "Animated gradients cost battery for no information."
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "project": {
+    "name": "Norrgate Physio",
+    "what": "A physiotherapy clinic with two physiotherapists",
+    "audience": "People over 65 or just out of surgery, many nervous, many with tired eyes or stiff hands, on a tablet, an older laptop or a phone, sometimes with a son or daughter helping",
+    "job": "Book a first appointment, by phone or with a form",
+    "surface": "operate"
+  },
+  "direction": {
+    "name": "Handrail",
+    "idea": "One wooden handrail runs through the page: the phone number stands on it, and it leads down to the form.",
+    "source": "The handrail beside a flight of stairs. Taken from it: the profile (level, down, level again, carrying on past the last step), varnished wood against a painted wall, and the wall in two tones",
+    "signature": "The phone number stands on the rail; the rail steps down to the booking form",
+    "style": {
+      "lead": "service",
+      "guest": "one drawn object"
+    },
+    "axes": {
+      "opening": "statement",
+      "structure": "broken-grid",
+      "type": "humanist",
+      "ground": "pale-cool",
+      "accent": "brown",
+      "shape": "round",
+      "density": "sparse",
+      "motion": "still",
+      "imagery": "illustration"
+    }
+  },
+  "color": {
+    "light": {
+      "ground": "#f5f7f7",
+      "surface": "#e2e9ea",
+      "ink": "#1c2628",
+      "muted": "#445255",
+      "line": "#c3cfd1",
+      "edge": "#5f6f73",
+      "accent": "#7c3a1c",
+      "on-accent": "#ffffff",
+      "focus": "#1c2628",
+      "positive": "#1f5434",
+      "warning": "#6b4304",
+      "danger": "#8f1d18",
+      "field": "#ffffff",
+      "on-field": "#1c2628",
+      "varnish": "#b0673f"
+    },
+    "names": {
+      "ground": "wall above the rail, in north light",
+      "surface": "wall below the rail",
+      "accent": "varnished wood: the rail, links and the one button",
+      "varnish": "the light along the top of the rail, decoration only"
+    },
+    "pairs": [
+      [
+        "edge",
+        "field",
+        3
+      ],
+      [
+        "edge",
+        "surface",
+        3
+      ],
+      [
+        "accent",
+        "surface",
+        4.5
+      ],
+      [
+        "danger",
+        "surface",
+        4.5
+      ],
+      [
+        "positive",
+        "surface",
+        4.5
+      ],
+      [
+        "focus",
+        "surface",
+        3
+      ]
+    ]
+  },
+  "type": {
+    "display": {
+      "family": "Reddit Sans",
+      "fallback": "Reddit Sans fallback, Arial, sans-serif",
+      "weight": 600,
+      "tracking": -0.015,
+      "leading": 1.12,
+      "licence": "SIL OFL 1.1"
+    },
+    "text": {
+      "family": "Reddit Sans",
+      "fallback": "Reddit Sans fallback, Arial, sans-serif",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.55,
+      "licence": "SIL OFL 1.1"
+    },
+    "scale": {
+      "small": {
+        "base": 19,
+        "ratio": 1.2
+      },
+      "large": {
+        "base": 20,
+        "ratio": 1.25
+      },
+      "steps": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "min": 18
+  },
+  "space": {
+    "base": 8,
+    "steps": [
+      0.5,
+      1,
+      1.5,
+      2,
+      3,
+      4,
+      6,
+      9,
+      14
+    ]
+  },
+  "shape": {
+    "radius": {
+      "control": 6,
+      "panel": 0,
+      "button": 32
+    },
+    "border": 2,
+    "rule": "The button is a length of rail, so its ends are round. Fields are 6. Nothing else has a box"
+  },
+  "motion": {
+    "fast": 120,
+    "base": 180,
+    "slow": 180,
+    "ease": "ease-out",
+    "rule": "Nothing moves by itself. Only colour changes when something is pressed"
+  },
+  "layout": {
+    "measure": "31em",
+    "page": 1200,
+    "gutter": 24,
+    "columns": 2
+  },
+  "references": [
+    {
+      "id": "nhs",
+      "took": "Big targets, plain words, no decoration near the task"
+    },
+    {
+      "url": "https://www.designingbuildings.co.uk/wiki/Handrail",
+      "took": "Handrails carry on at least 300 mm past the last step and contrast with the wall"
+    }
+  ],
+  "rejected": [
+    {
+      "name": "The letter",
+      "why": "A plain letter from the two physios. Warm, but it is a lot of reading for tired eyes and puts words in their mouths"
+    },
+    {
+      "name": "The first call",
+      "why": "A script of what happens when you ring. Reassuring, but it needs facts nobody has given (who answers, what they ask) and does little for people who avoid the phone"
+    }
+  ],
+  "decisions": [
+    {
+      "date": "2026-12-25",
+      "decision": "Reddit Sans, not Atkinson Hyperlegible Next",
+      "why": "Atkinson draws a slash through every zero, which confuses in a large phone number"
+    },
+    {
+      "date": "2026-12-25",
+      "decision": "The form has no box for symptoms",
+      "why": "Health details need more care than a contact form gives"
+    },
+    {
+      "date": "2026-12-25",
+      "decision": "Nothing is smaller than 18 px and nothing moves",
+      "why": "Older eyes, and people who are unsteady or nervous"
+    },
+    {
+      "date": "2026-12-25",
+      "decision": "On phones, two labelled buttons (Ring us, Use the form) sit under the number",
+      "why": "A large number alone does not say clearly that it can be pressed"
+    },
+    {
+      "date": "2026-12-25",
+      "decision": "The form accepts a phone number or an email address",
+      "why": "Many people who choose the form find the phone difficult"
+    }
+  ],
+  "open": [
+    "Phone number",
+    "Names and HCPC numbers",
+    "Address, parking, step-free access",
+    "Opening hours",
+    "Price and length of a first visit",
+    "How soon they reply",
+    "Where the form sends",
+    "Privacy notice"
+  ]
+}

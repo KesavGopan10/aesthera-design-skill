@@ -1,0 +1,4 @@
+interface:
+  display_name: "AESTHERA"
+  short_description: "Design direction, research, building and review for websites"
+  default_prompt: "Use $aesthera-website-design to design and build this website."

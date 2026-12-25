@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tallybird: match Stripe payouts to invoices, for bookkeepers</title>
+<meta name="description" content="Tallybird shows bookkeepers which invoices are inside each Stripe payout, to the penny. Free for up to 3 clients, then £29 a month.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Which nine invoices are in this payout?">
+<meta property="og:description" content="Tallybird matches Stripe payouts to invoices, for bookkeepers. Free for up to 3 clients, then £29 a month.">
+<meta name="theme-color" content="#93a5ad">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght,FLAR,VOLM@400..700,0..100,0..100&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<div class="page">
+
+<header class="top">
+  <a class="mark" href="#main">
+    <svg viewBox="0 0 32 22" width="38" height="26" aria-hidden="true" focusable="false"><path d="M0 0h32v10h-7l-4-6-4 6H0z"/><path d="M9 22V12h8l4 6 4-6h7v10z"/></svg>
+    Tallybird
+  </a>
+  <nav aria-label="Page">
+    <a href="#working">The working</a>
+    <a href="#price">Price</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <a class="button button--small" href="#start">Start free</a>
+</header>
+
+<main id="main">
+
+<section class="opening" aria-labelledby="h-opening">
+  <h1 id="h-opening">Which nine invoices are in this payout?</h1>
+  <div class="offer">
+    <p>Stripe pays in one sum, with its fees already taken out. Tallybird finds the invoices inside it, for bookkeepers who look after 10 to 40 clients.</p>
+    <a class="button" href="#start">Start free with 3 clients</a>
+    <p class="then">£29 a month from the fourth.</p>
+  </div>
+
+  <!--
+    The tally. Everything in it is to scale.
+    Each invoice's --share is its amount in pounds. --from is where Stripe's fee starts.
+  -->
+  <figure class="tally tally--long">
+    <div class="stick">
+      <div class="stock">
+        <p class="paid"><strong>£1,987.30</strong> <span>paid into the bank on Thursday 19&nbsp;November</span></p>
+        <p class="answer">These nine.</p>
+        <p class="kept-label">Stripe’s fees <b>£32.10</b></p>
+        <i class="kept" style="--from:.9841;--part:.0159"></i>
+      </div>
+      <ul class="foil" aria-label="Invoices in this payout">
+        <li style="--share:240"><span><span class="vh">Invoice </span>1041</span> <b>£240.00</b></li>
+        <li style="--share:152.4"><span><span class="vh">Invoice </span>1038</span> <b>£152.40</b></li>
+        <li style="--share:410"><span><span class="vh">Invoice </span>1044</span> <b>£410.00</b></li>
+        <li style="--share:148"><span><span class="vh">Invoice </span>1029</span> <b>£148.00</b></li>
+        <li style="--share:318.6"><span><span class="vh">Invoice </span>1045</span> <b>£318.60</b></li>
+        <li style="--share:166"><span><span class="vh">Invoice </span>1047</span> <b>£166.00</b></li>
+        <li style="--share:224"><span><span class="vh">Invoice </span>1039</span> <b>£224.00</b></li>
+        <li style="--share:164"><span><span class="vh">Invoice </span>1048</span> <b>£164.00</b></li>
+        <li style="--share:196.4"><span><span class="vh">Invoice </span>1050</span> <b>£196.40</b></li>
+      </ul>
+    </div>
+    <figcaption>An example with made-up figures, drawn to scale. The shape is a tally: a stick notched for each sum, then split, so that one half could prove the other.</figcaption>
+  </figure>
+</section>
+
+<section class="volume" aria-labelledby="h-volume">
+  <svg class="cuts" viewBox="0 0 1070 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M6 0l4 100l4-100zM16 0l4 100l4-100zM26 0l4 100l4-100zM36 0l4 100l4-100zM56 0l4 100l4-100zM66 0l4 100l4-100zM76 0l4 100l4-100zM86 0l4 100l4-100zM106 0l4 100l4-100zM116 0l4 100l4-100zM126 0l4 100l4-100zM136 0l4 100l4-100zM146 0l4 100l4-100zM166 0l4 100l4-100zM176 0l4 100l4-100zM186 0l4 100l4-100zM196 0l4 100l4-100zM216 0l4 100l4-100zM226 0l4 100l4-100zM236 0l4 100l4-100zM246 0l4 100l4-100zM266 0l4 100l4-100zM276 0l4 100l4-100zM286 0l4 100l4-100zM296 0l4 100l4-100zM306 0l4 100l4-100zM326 0l4 100l4-100zM336 0l4 100l4-100zM346 0l4 100l4-100zM356 0l4 100l4-100zM386 0l4 100l4-100zM396 0l4 100l4-100zM406 0l4 100l4-100zM426 0l4 100l4-100zM436 0l4 100l4-100zM446 0l4 100l4-100zM456 0l4 100l4-100zM466 0l4 100l4-100zM486 0l4 100l4-100zM496 0l4 100l4-100zM506 0l4 100l4-100zM516 0l4 100l4-100zM536 0l4 100l4-100zM546 0l4 100l4-100zM556 0l4 100l4-100zM566 0l4 100l4-100zM586 0l4 100l4-100zM596 0l4 100l4-100zM606 0l4 100l4-100zM616 0l4 100l4-100zM626 0l4 100l4-100zM646 0l4 100l4-100zM656 0l4 100l4-100zM666 0l4 100l4-100zM676 0l4 100l4-100zM696 0l4 100l4-100zM706 0l4 100l4-100zM716 0l4 100l4-100zM726 0l4 100l4-100zM746 0l4 100l4-100zM756 0l4 100l4-100zM766 0l4 100l4-100zM776 0l4 100l4-100zM786 0l4 100l4-100zM806 0l4 100l4-100zM816 0l4 100l4-100zM826 0l4 100l4-100zM836 0l4 100l4-100zM856 0l4 100l4-100zM866 0l4 100l4-100zM876 0l4 100l4-100zM886 0l4 100l4-100zM906 0l4 100l4-100zM916 0l4 100l4-100zM926 0l4 100l4-100zM936 0l4 100l4-100zM946 0l4 100l4-100zM966 0l4 100l4-100zM976 0l4 100l4-100zM986 0l4 100l4-100zM996 0l4 100l4-100zM1016 0l4 100l4-100zM1026 0l4 100l4-100zM1036 0l4 100l4-100zM1046 0l4 100l4-100zM1056 0l4 100l4-100z"/><path class="cuts-one" d="M376 0l4 100l4-100z"/></svg>
+  <div class="volume-text">
+    <h2 id="h-volume"><span>That was one.</span> <span>Twenty clients on weekly payouts make 87 a month.</span></h2>
+    <div>
+      <p>By hand, each one means opening the payout, listing the payments in it, finding the invoice behind every payment and working out what Stripe kept. Then the next client.</p>
+      <p class="aside">20 clients × 52 weeks ÷ 12 months, rounded up. There are 87 cuts along the top of this section. The pale one is the payout you just saw.</p>
+    </div>
+  </div>
+</section>
+
+<section class="working" id="working" aria-labelledby="h-working">
+  <div class="working-intro">
+    <h2 id="h-working">To the penny, line by line</h2>
+    <p>The same payout, written out. Nine invoices, paid out of order, nine small fees, one sum in the bank.</p>
+    <p class="aside">The fees use Stripe’s published rate for standard UK cards: 1.5% plus 20p for each payment.</p>
+  </div>
+  <table>
+    <caption class="vh">Example payout of £1,987.30, worked line by line</caption>
+    <thead>
+      <tr><th scope="col">Invoice</th><th scope="col">Paid</th><th scope="col">Amount</th><th scope="col">Stripe’s fee</th><th scope="col">Reaches the bank</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">1041</th><td>10 Nov</td><td>240.00</td><td>3.80</td><td>236.20</td></tr>
+      <tr><th scope="row">1038</th><td>10 Nov</td><td>152.40</td><td>2.49</td><td>149.91</td></tr>
+      <tr><th scope="row">1044</th><td>11 Nov</td><td>410.00</td><td>6.35</td><td>403.65</td></tr>
+      <tr><th scope="row">1029</th><td>12 Nov</td><td>148.00</td><td>2.42</td><td>145.58</td></tr>
+      <tr><th scope="row">1045</th><td>13 Nov</td><td>318.60</td><td>4.98</td><td>313.62</td></tr>
+      <tr><th scope="row">1047</th><td>13 Nov</td><td>166.00</td><td>2.69</td><td>163.31</td></tr>
+      <tr><th scope="row">1039</th><td>14 Nov</td><td>224.00</td><td>3.56</td><td>220.44</td></tr>
+      <tr><th scope="row">1048</th><td>15 Nov</td><td>164.00</td><td>2.66</td><td>161.34</td></tr>
+      <tr><th scope="row">1050</th><td>16 Nov</td><td>196.40</td><td>3.15</td><td>193.25</td></tr>
+    </tbody>
+    <tfoot>
+      <tr class="total"><th scope="row" colspan="2">Total</th><td>2,019.40</td><td>32.10</td><td>1,987.30</td></tr>
+      <tr><th scope="row" colspan="4">On the bank statement, 19 November</th><td>1,987.30</td></tr>
+      <tr class="nil"><th scope="row" colspan="4">Difference</th><td>£0.00</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<section class="untidy" aria-labelledby="h-untidy">
+  <h2 id="h-untidy">When it isn’t that tidy</h2>
+
+  <article class="case case--refund">
+    <div>
+      <h3>Last month’s sale, this week’s refund</h3>
+      <p>Your client refunds £75 on a sale from last month. Stripe takes it out of this week’s payout, so the bank is short by a sum that none of these invoices explain. Tallybird counts the refund too, and the sum still comes out right.</p>
+    </div>
+    <figure class="tally">
+      <div class="stick">
+        <div class="stock">
+          <p class="paid"><strong>£605.82</strong> <span>paid into the bank</span></p>
+          <p class="kept-label">Refund <b>£75.00</b><br>Fees <b>£11.18</b></p>
+          <i class="kept" style="--from:.8755;--part:.1084"></i>
+          <i class="kept" style="--from:.9838;--part:.0162"></i>
+        </div>
+        <ul class="foil" aria-label="Invoices in this payout">
+          <li style="--share:180"><span><span class="vh">Invoice </span>1051</span> <b>£180.00</b></li>
+          <li style="--share:264"><span><span class="vh">Invoice </span>1052</span> <b>£264.00</b></li>
+          <li style="--share:98"><span><span class="vh">Invoice </span>1049</span> <b>£98.00</b></li>
+          <li style="--share:150"><span><span class="vh">Invoice </span>1055</span> <b>£150.00</b></li>
+        </ul>
+      </div>
+    </figure>
+  </article>
+
+  <article class="case case--gap">
+    <div>
+      <h3>A payment nobody invoiced</h3>
+      <p>Someone paid £120 and there is no invoice for it. Tallybird leaves the gap open for you to deal with. It does not pick the nearest match and hope.</p>
+    </div>
+    <figure class="tally">
+      <div class="stick">
+        <div class="stock">
+          <p class="paid"><strong>£802.96</strong> <span>paid into the bank</span></p>
+          <p class="kept-label">Fees <b>£13.04</b></p>
+          <i class="kept" style="--from:.9840;--part:.0160"></i>
+        </div>
+        <ul class="foil" aria-label="Invoices in this payout">
+          <li style="--share:210"><span><span class="vh">Invoice </span>1060</span> <b>£210.00</b></li>
+          <li style="--share:156"><span><span class="vh">Invoice </span>1058</span> <b>£156.00</b></li>
+          <li class="gap" style="--share:120"><span>No invoice</span> <b>£120.00</b></li>
+          <li style="--share:330"><span><span class="vh">Invoice </span>1063</span> <b>£330.00</b></li>
+        </ul>
+      </div>
+    </figure>
+  </article>
+</section>
+
+<section class="price" id="price" aria-labelledby="h-price">
+  <h2 id="h-price"><span>Free for your first 3 clients.</span> <span>£29 a month from the fourth.</span></h2>
+  <div class="sum">
+    <div class="slider" hidden>
+      <label for="clients">How many clients do you look after?</label>
+      <input id="clients" type="range" min="1" max="40" value="20" aria-describedby="cost">
+      <div class="scale" aria-hidden="true"><span style="--at:0.0000">1</span><span style="--at:0.0513">3</span><span style="--at:0.2308">10</span><span style="--at:0.4872">20</span><span style="--at:0.7436">30</span><span style="--at:1.0000">40</span></div>
+    </div>
+    <p class="cost" id="cost"><output for="clients">With 20 clients, that is £1.45 for each one.</output></p>
+  </div>
+  <p class="aside">One price however many clients you add. <span class="confirm">[confirm: is VAT added to the £29?]</span></p>
+</section>
+
+<section class="questions" id="questions" aria-labelledby="h-questions">
+  <h2 id="h-questions">Before you connect a client</h2>
+  <dl>
+    <div><dt>Does it replace my bookkeeping software?</dt><dd>No. It does one job: it tells you which invoices a Stripe payout is made of.</dd></div>
+    <div><dt>Where does it read the invoices from?</dt><dd><span class="confirm">[confirm: which invoicing or accounting tools it connects to, or a file upload]</span></dd></div>
+    <div><dt>What can it do in a client’s Stripe account?</dt><dd><span class="confirm">[confirm: the access it asks for, and whether it can only read]</span></dd></div>
+    <div><dt>Where is my clients’ data kept?</dt><dd><span class="confirm">[confirm: country, who can see it, and how long it is held]</span></dd></div>
+    <div><dt>What if I stop using it?</dt><dd><span class="confirm">[confirm: how to cancel, what you can export, when data is deleted]</span></dd></div>
+  </dl>
+</section>
+
+<section class="start" id="start" aria-labelledby="h-start">
+  <h2 id="h-start">Bring three clients and check our sums.</h2>
+  <!-- Put your sign-up address in action="" and delete data-unconnected. -->
+  <form action="" method="post" data-unconnected>
+    <label for="email">Your work email</label>
+    <div class="field">
+      <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-note">
+      <button class="button" type="submit">Open a free account</button>
+    </div>
+    <p class="aside" id="email-note">Free for up to 3 clients. £29 a month from the fourth.</p>
+    <p class="status" role="status"></p>
+  </form>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>Tallies were cut from hazel. The English Exchequer gave them as receipts until 1826.</p>
+  <p><span class="confirm">[confirm: contact email]</span> <span class="confirm">[confirm: company name, number and registered address]</span> <span class="confirm">[confirm: links to privacy notice and terms]</span></p>
+</footer>
+
+</div>
+<script src="page.js" defer></script>
+</body>
+</html>

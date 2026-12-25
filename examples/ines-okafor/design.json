@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "project": {
+    "name": "Ines Okafor",
+    "what": "One-page portfolio of an embedded firmware engineer who works on battery-powered products and wants contract work",
+    "audience": "Assumed: a hardware lead or founder whose battery product dies sooner than promised, on a laptop or on a phone from a forwarded link",
+    "job": "An email to ines@example.com, ideally with the battery numbers already in it",
+    "surface": "persuade"
+  },
+  "direction": {
+    "name": "Asleep until it matters",
+    "idea": "The page is drawn like the current of a battery device: long, thin and quiet, then briefly loud.",
+    "source": "The current trace of a sleeping device: width is time, height is current. Colours from the bench: pink antistatic foam, green solder mask, the red meter lead",
+    "signature": "How awake a thing is sets how heavy and narrow its letters are, and red appears only where current flows",
+    "style": { "lead": "kinetic-type", "guest": "data: each project section is shaped like its own duty cycle" },
+    "axes": {
+      "opening": "type-wall", "structure": "bands", "type": "wide", "ground": "mid-tone", "accent": "red",
+      "shape": "square", "density": "balanced", "motion": "responsive", "imagery": "type"
+    }
+  },
+  "color": {
+    "light": {
+      "ground": "#f0b7c3", "surface": "#f8d6dd", "ink": "#0c3227", "muted": "#35493f", "line": "#c97f90",
+      "edge": "#0c3227", "accent": "#b8240a", "on-accent": "#fff3ee", "focus": "#0c3227"
+    },
+    "names": {
+      "ground": "antistatic foam, the thing parts sleep in", "ink": "green solder mask, nearly black",
+      "accent": "the red meter lead: only where current flows, or on something you are touching",
+      "edge": "same green as the text, so a field is always plainly a field"
+    }
+  },
+  "type": {
+    "display": { "family": "Anybody", "fallback": "\"Anybody Fallback\", system-ui, sans-serif", "weight": 100, "tracking": 0, "leading": 0.95, "licence": "SIL OFL 1.1" },
+    "text": { "family": "Commissioner", "fallback": "Arial, Helvetica, system-ui, sans-serif", "weight": 400, "tracking": 0, "leading": 1.55, "licence": "SIL OFL 1.1" },
+    "scale": { "small": { "base": 17, "ratio": 1.15 }, "large": { "base": 19, "ratio": 1.2 }, "steps": [-1, 0, 1, 2, 3, 4, 5] },
+    "wake": "Anybody runs from asleep (width 150, weight 100) to awake (width 50, weight 900). Weights under 200 are never set below 32 px."
+  },
+  "space": { "base": 8, "steps": [0.5, 1, 1.5, 2, 3, 4, 6, 9, 14] },
+  "shape": { "radius": { "control": 0, "panel": 0 }, "border": 2, "rule": "Nothing is rounded. A pulse has square corners" },
+  "motion": { "fast": 90, "base": 220, "slow": 700, "ease": "cubic-bezier(0.1, 0.8, 0.2, 1)", "rule": "Wakes at once, takes its time falling asleep again. Nothing moves unless touched, apart from the headline waking once" },
+  "layout": { "measure": "33em", "page": 1440, "gutter": 24, "columns": 12 },
+  "references": [
+    { "id": "bruno-simon", "took": "The medium is the proof: show the thing this person is good at, which here is doing almost nothing" },
+    { "id": "ciechanow", "took": "One working figure beside the sentence that needs it, with plain surroundings" }
+  ],
+  "rejected": [
+    { "name": "The test report", "why": "The clear, safe choice, but a report with no measured figures is an empty form, and none were supplied" },
+    { "name": "Which cell is it?", "why": "Hides the three projects behind a trick, and depends on knowing which cell each product used" }
+  ],
+  "decisions": [
+    { "date": "2026-12-25", "decision": "No dark ground and no monospace", "why": "Ines asked for this directly" },
+    { "date": "2026-12-25", "decision": "Errors in the sum are green text in words, not red", "why": "Red means current here and nothing else" },
+    { "date": "2026-12-25", "decision": "Project texts describe the problem each product poses, not results", "why": "No results were supplied, so none are claimed" },
+    { "date": "2026-12-25", "decision": "Line lengths in em, not ch", "why": "The fallback font has a different 0, so ch moved the text when the web font arrived" },
+    { "date": "2026-12-25", "decision": "On phones time runs down the page, so the pulses lie flat", "why": "Four columns do not fit, and the scale stays true" }
+  ],
+  "open": [
+    "Client, year and Ines's part for each project",
+    "One measured number per project, if clients allow it",
+    "Location and time zone, earliest start, day rate or range"
+  ]
+}

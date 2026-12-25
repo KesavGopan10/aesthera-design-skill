@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ines Okafor, embedded firmware engineer for battery-powered products</title>
+<meta name="description" content="Ines Okafor writes firmware for things that run on batteries: soil probes, avalanche beacons, a hearing aid. Nine years in. Available for contract work.">
+<meta name="theme-color" content="#f0b7c3">
+<meta property="og:title" content="Asleep until it matters. Ines Okafor, embedded firmware">
+<meta property="og:description" content="Firmware for things that run on batteries. Available for contract work.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23f0b7c3' d='M0 0h16v16H0z'/%3E%3Cpath fill='%230c3227' d='M0 12h16v2H0z'/%3E%3Cpath fill='%23b8240a' d='M8 2h4v12H8z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&amp;family=Commissioner:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+
+<header class="top">
+  <p class="name">Ines Okafor</p>
+  <nav aria-label="Page">
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#sum">Battery life</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="open" aria-labelledby="claim">
+    <h1 class="trace" id="claim">
+      <span class="low"><span>asleep</span> <span>until it</span></span>
+      <span class="high">matters</span>
+    </h1>
+
+    <div class="intro">
+      <p class="lead">I’m Ines Okafor. I write the firmware inside things that run on batteries: soil probes, avalanche beacons, a hearing aid. After nine years I can tell you that the best of it does nothing at all, nearly all of the time.</p>
+      <p class="act">
+        <a class="button" href="mailto:ines@example.com?subject=Contract%20firmware%20work">Email me about a contract</a>
+      </p>
+    </div>
+
+    <p class="note scale">Width is time, height is current, and this one is not to scale. At a soil probe’s real proportions the red word would be about <span id="true-width">a few pixels</span> wide on your screen.</p>
+  </section>
+
+  <section class="work" id="work" aria-labelledby="work-h">
+    <h2 id="work-h">Three jobs, in order of how much sleep they get</h2>
+
+    <article class="job probe">
+      <h3>Soil probes</h3>
+      <div class="period">
+        <p class="tag">Asleep for minutes at a time.</p>
+      </div>
+      <div class="period">
+        <p class="note">Each red line is the probe awake. The gaps are drawn to scale: 4 seconds awake in every 15 minutes. These are example figures, not a client’s.</p>
+      </div>
+      <div class="period">
+        <p>A probe goes into the ground and nobody wants to dig it up again to change a battery. So it wakes, takes a reading, sends it, and goes back to sleep, for years if the sums are right.</p>
+        <p>They usually go wrong in two quiet places: a sleep current nobody measured, and a radio that keeps trying because the field is wet.</p>
+      </div>
+      <div class="period">
+        <dl class="facts">
+          <dt>Client, year and my part</dt><dd><mark>[confirm: soil probe details]</mark></dd>
+          <dt>One measured result</dt><dd><mark>[confirm: for example, average current]</mark></dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="job beacon">
+      <h3>Avalanche beacons</h3>
+      <div class="period">
+        <p class="tag">Asleep for nine tenths of every second.</p>
+        <p class="note">Drawn to scale. Each red bar is one pulse of 70 milliseconds, and each gap is the rest of that second.</p>
+      </div>
+      <div class="period">
+        <p>A beacon is worn under a jacket and has to work on the worst day anyone ever has with it. About once a second it sends a pulse on 457&nbsp;kHz, so that another beacon can find it under the snow.</p>
+      </div>
+      <div class="period">
+        <p>The European standard sets the terms. Each pulse lasts at least 70&nbsp;ms. The batteries must manage 200&nbsp;hours of sending at +10&nbsp;°C, and after that an hour of receiving at −10&nbsp;°C.</p>
+        <p>That last hour is the job: a cold, nearly empty battery, asked to work harder than it has all week.</p>
+      </div>
+      <div class="period">
+        <dl class="facts">
+          <dt>Client, year and my part</dt><dd><mark>[confirm: beacon details]</mark></dd>
+          <dt>One measured result</dt><dd><mark>[confirm: for example, hours of sending]</mark></dd>
+          <dt>The standard</dt><dd>ETSI EN&nbsp;300&nbsp;718, <a href="https://www.etsi.org/deliver/etsi_en/300700_300799/30071801/02.01.01_60/en_30071801v020101p.pdf">pulse timing in part&nbsp;1</a>, <a href="https://www.etsi.org/deliver/etsi_en/300700_300799/30071802/02.01.01_60/en_30071802v020101p.pdf">operating time in part&nbsp;2</a></dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="job aid">
+      <div class="inner">
+        <h3>A hearing aid</h3>
+        <p class="tag">Never asleep while it is worn.</p>
+        <div class="text">
+          <p>There is no sleep to save here, so this section has no gaps in it. Sound has to go in, be worked on and come out again within a few milliseconds, all day, from a cell that is often only 7.9&nbsp;mm across.</p>
+          <p>The saving has to come out of the work itself: fewer instructions, slower clocks, memory left switched off. And when the cell is nearly flat, the aid has to tell its wearer in good time. It cannot just stop in the middle of a sentence.</p>
+        </div>
+        <dl class="facts">
+          <dt>Client, year and my part</dt><dd><mark>[confirm: hearing aid details]</mark></dd>
+          <dt>One measured result</dt><dd><mark>[confirm: for example, hours per cell]</mark></dd>
+        </dl>
+      </div>
+    </article>
+  </section>
+
+  <section class="sum" id="sum" aria-labelledby="sum-h">
+    <div class="ask">
+      <h2 id="sum-h">How long will yours last?</h2>
+      <p>Put in what you know. A guess will do to start with.</p>
+
+      <form id="form" novalidate>
+        <fieldset class="presets">
+          <legend>Start from an example</legend>
+          <button type="button" data-set="8500,8,40,4,900" aria-pressed="true">Soil probe</button>
+          <button type="button" data-set="1100,1500,40,0.1,1" aria-pressed="false">Beacon</button>
+          <button type="button" data-set="180,0,1.2,1,1" aria-pressed="false">Hearing aid</button>
+        </fieldset>
+
+        <div class="field"><label for="cap">The battery holds</label><span class="box"><input id="cap" type="number" inputmode="decimal" min="0" step="any" value="8500" autocomplete="off" aria-describedby="error"><span aria-hidden="true">mAh</span></span></div>
+        <div class="field"><label for="slp">Asleep, it draws</label><span class="box"><input id="slp" type="number" inputmode="decimal" min="0" step="any" value="8" autocomplete="off" aria-describedby="error"><span aria-hidden="true">µA</span></span></div>
+        <div class="field"><label for="awk">Awake, it draws</label><span class="box"><input id="awk" type="number" inputmode="decimal" min="0" step="any" value="40" autocomplete="off" aria-describedby="error"><span aria-hidden="true">mA</span></span></div>
+        <div class="field"><label for="on">It stays awake for</label><span class="box"><input id="on" type="number" inputmode="decimal" min="0" step="any" value="4" autocomplete="off" aria-describedby="error"><span aria-hidden="true">seconds</span></span></div>
+        <div class="field"><label for="per">It wakes once every</label><span class="box"><input id="per" type="number" inputmode="decimal" min="0" step="any" value="900" autocomplete="off" aria-describedby="error"><span aria-hidden="true">seconds</span></span></div>
+        <p class="error" id="error" role="alert"></p>
+      </form>
+    </div>
+
+    <div class="answer">
+      <p class="on-paper">On paper, it lasts</p>
+      <p class="life"><span id="life">5.2 years</span></p>
+      <div class="share" aria-hidden="true"><span class="s-low" id="s-low"></span><span class="s-high" id="s-high"></span></div>
+      <p class="shares"><span id="t-low">4% of the charge goes while it sleeps</span><span id="t-high">96% while it is awake</span></p>
+      <p class="advice" id="advice">Your charge goes on being awake. Halve the time awake and this becomes 10 years.</p>
+      <p class="note">Average current: <span id="avg">186 µA</span>. This ignores cold, ageing, self-discharge and current peaks, and each of those makes the real figure shorter. Working out how much shorter is the job.</p>
+      <p class="act">
+        <a class="button" id="send" href="mailto:ines@example.com?subject=Battery%20life">Email me these numbers</a>
+        <button type="button" class="plain" id="copy">Copy them instead</button>
+      </p>
+      <p class="said" id="said" role="status"></p>
+      <p class="unseen" id="heard" role="status"></p>
+      <noscript><p>The sum needs JavaScript. By hand: average current = (sleep current × time asleep + awake current × time awake) ÷ time between wake-ups. Battery capacity ÷ average current = hours.</p></noscript>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Have something that dies too soon?</h2>
+    <a class="mail" href="mailto:ines@example.com?subject=Contract%20firmware%20work"><span>ines@</span><span>example.com</span></a>
+    <div class="terms">
+      <div>
+        <p>I take contract firmware work on battery-powered products. Any of these in a first email will get you a better answer:</p>
+        <ul>
+          <li>which battery it uses, and how long it is meant to last</li>
+          <li>how often it has to wake, and what for</li>
+          <li>any current measurement you have, even a bad one</li>
+          <li>the date you cannot move</li>
+        </ul>
+      </div>
+      <dl class="facts">
+        <dt>Where I am</dt><dd><mark>[confirm: town and time zone]</mark></dd>
+        <dt>Free from</dt><dd><mark>[confirm: earliest start]</mark></dd>
+        <dt>Rate</dt><dd><mark>[confirm: day rate or range]</mark></dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="end">
+  <p id="slept">This page has no animation loop, no timers and no tracking. When you stop touching it, its code goes to sleep.</p>
+</footer>
+</body>
+</html>

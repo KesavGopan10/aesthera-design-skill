@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Norrgate Physio: book a first appointment</title>
+<meta name="description" content="Two physiotherapists. Most of our patients are over 65 or have just had surgery. Ring us, or send a short form, to book a first appointment.">
+<meta name="theme-color" content="#f5f7f7">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reddit+Sans:wght@400;600&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reddit+Sans:wght@400;600&amp;display=swap"></noscript>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- The handrail. One drawing, used once on wide screens and in two places on phones. -->
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <path id="rail-line" d="M-1700 0H-80Q-30 0 11 28.6L259 201.4Q300 230 350 230H562A24 24 0 0 1 586 254V262"/>
+    <g id="bracket">
+      <path d="M0 0V20A10 10 0 0 0 10 30" class="bracket-arm"/>
+      <circle cx="13" cy="30" r="8" class="bracket-plate"/>
+    </g>
+    <g id="handrail">
+      <use href="#rail-line" class="rail-shadow" y="11"/>
+      <use href="#bracket" x="-1000"/>
+      <use href="#bracket" x="-560" class="bracket-far"/>
+      <use href="#bracket" x="-130"/>
+      <use href="#bracket" x="390" y="230"/>
+      <use href="#rail-line" class="rail-wood"/>
+      <use href="#rail-line" class="rail-varnish" y="-3"/>
+    </g>
+  </defs>
+</svg>
+
+<header class="top wrap">
+  <p class="name">Norrgate Physio</p>
+  <a href="#find-us">Address and hours</a>
+</header>
+
+<main>
+  <section class="opening wrap" aria-labelledby="opening-title">
+    <h1 id="opening-title">The first step is a phone call.</h1>
+    <p class="intro">We are two physiotherapists. Most of the people we see are over 65 or have just had surgery, and many of them feel nervous before they come.</p>
+    <p class="ring">
+      <span class="ring-words">Ring and say “I’d like a first appointment”. That is enough. <mark>[confirm: phone number]</mark></span>
+      <a class="number" href="tel:[confirm-phone-number]">01632 960 123</a>
+    </p>
+  </section>
+
+  <div class="rail" aria-hidden="true">
+    <svg viewBox="-1700 -30 3400 330" focusable="false">
+      <path class="wall-above" d="M-80 0Q-30 0 11 28.6L259 201.4Q300 230 350 230H1700V-30H-80Z"/>
+      <use href="#handrail"/>
+    </svg>
+  </div>
+
+  <div class="below">
+    <div class="wrap landings">
+
+      <p class="choose">
+        <a class="button" href="tel:[confirm-phone-number]">Ring us</a>
+        <a class="button plain" href="#write">Use the form</a>
+      </p>
+
+      <div class="visit">
+        <section aria-labelledby="visit-title">
+          <h2 id="visit-title">At your first visit</h2>
+          <ol class="steps">
+            <li>
+              <h3>You tell us what happened</h3>
+              <p>What hurts, any operation you have had, and what you would like to be able to do again.</p>
+            </li>
+            <li>
+              <h3>We look at how you move</h3>
+              <p>Only as far as you are comfortable. You can stop at any time.</p>
+            </li>
+            <li>
+              <h3>We agree what to do next</h3>
+              <p>We tell you in plain words what we found and what we suggest. You decide.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section aria-labelledby="asked-title">
+          <h2 id="asked-title">Before you come</h2>
+          <dl class="asked">
+            <div>
+              <dt>Do I need a letter from my doctor?</dt>
+              <dd>No, not to see a private physiotherapist. If the hospital gave you a letter or exercises, bring them.</dd>
+            </div>
+            <div>
+              <dt>What should I wear?</dt>
+              <dd>Loose clothes, and the shoes you walk in most. For a knee or a hip, shorts help.</dd>
+            </div>
+            <div>
+              <dt>Can someone come with me?</dt>
+              <dd>Yes. Bring anyone who makes it easier.</dd>
+            </div>
+            <div>
+              <dt>What does it cost?</dt>
+              <dd><mark>[confirm: price and length of a first visit]</mark></dd>
+            </div>
+          </dl>
+        </section>
+      </div>
+
+      <section class="write" id="write" aria-labelledby="write-title">
+        <div class="rail rail-in" aria-hidden="true">
+          <svg viewBox="-1700 -30 3400 330" focusable="false"><use href="#handrail"/></svg>
+        </div>
+
+        <div id="form-part">
+          <h2 id="write-title">Rather not ring?</h2>
+          <p>Leave your name and a way to reach you. We will reply to find a day that suits you, <mark>[confirm: how soon]</mark>.</p>
+
+          <!-- Put the address that receives the form between the quotes of action="".
+               The note marked "unset" then disappears by itself. -->
+          <form id="booking" action="" method="post">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+              <p class="error" id="name-error"></p>
+            </div>
+
+            <fieldset>
+              <legend>How can we reach you? <span>Fill in one, or both.</span></legend>
+              <div class="field">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-error">
+                <p class="error" id="phone-error"></p>
+              </div>
+              <div class="field">
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error">
+                <p class="error" id="email-error"></p>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="times">Days or times that suit you <span>(if you like)</span></label>
+              <input id="times" name="times" type="text" autocomplete="off">
+            </div>
+
+            <p class="hint">Please do not write about your health here. We will ask when we speak.</p>
+
+            <p class="unset"><mark>[confirm: where this form is sent]</mark> Until that is set, it sends nothing.</p>
+
+            <div class="failed" id="failed" role="alert"></div>
+
+            <button class="button" type="submit">Ask for a first appointment</button>
+
+            <p class="hint">How we look after your details: <mark>[confirm: privacy notice]</mark></p>
+          </form>
+        </div>
+
+        <div class="sent" id="sent" tabindex="-1" hidden>
+          <h2>Thank you</h2>
+          <p>We have your message. We will reply to agree a day and a time, <mark>[confirm: how soon]</mark>. You do not need to do anything else.</p>
+          <p>Changed your mind about ringing? <a href="tel:[confirm-phone-number]" class="keep">01632 960 123</a></p>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer id="find-us">
+  <div class="wrap">
+    <h2>Address and hours</h2>
+    <dl class="facts">
+      <div>
+        <dt>Where</dt>
+        <dd><mark>[confirm: address, parking and step-free access]</mark></dd>
+      </div>
+      <div>
+        <dt>Open</dt>
+        <dd><mark>[confirm: opening hours]</mark></dd>
+      </div>
+      <div>
+        <dt>Phone</dt>
+        <dd><a href="tel:[confirm-phone-number]" class="keep">01632 960 123</a></dd>
+      </div>
+      <div>
+        <dt>Your physiotherapists</dt>
+        <dd><mark>[confirm: both names and HCPC registration numbers]</mark></dd>
+      </div>
+    </dl>
+    <p class="urgent">If you suddenly feel very unwell, do not wait for us. Ring <a href="tel:111" class="keep">111</a> for advice, or <a href="tel:999" class="keep">999</a> in an emergency.</p>
+  </div>
+</footer>
+
+<script src="form.js" defer></script>
+</body>
+</html>

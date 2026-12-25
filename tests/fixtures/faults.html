@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"><title></title>
+<!-- Every fault here is planted. tests/render.test.mjs names each one. -->
+<style>
+body{margin:0;font-family:"Nowhere Sans",sans-serif;font-size:16px;background:#fff;color:#222}
+.wide{width:620px;background:#eee}.pale{color:#bbb}.tiny{font-size:9px}.tight a{display:block;width:16px;height:12px;overflow:hidden;font-size:12px}
+.over{position:relative;height:60px}.over p{position:absolute;top:0;left:10px;margin:0;font-size:24px}
+.cut{height:14px;overflow:hidden;width:200px;font-size:28px;line-height:28px}
+.photo{height:120px;background:linear-gradient(#fff,#ddd);color:#fff;font-size:20px;padding:20px}
+.reveal{opacity:0;transition:opacity .3s}.reveal.on{opacity:1}.stuck{opacity:0}
+.spin{width:80px;height:80px;background:#c33;animation:s 2s linear infinite}@keyframes s{to{transform:rotate(1turn)}}
+button,a{outline:none}img{width:200px;height:50px}.long{max-width:none;font-size:14px}
+</style></head><body>
+<h3>Planted faults</h3><div class="wide">This block is wider than a phone</div>
+<p class="pale">This pale sentence is too faint to read.</p><p class="tiny">This text is nine pixels tall.</p>
+<div class="tight"><a href="#">a</a><a href="#">b</a><a href="#nowhere">c</a></div>
+<div class="over"><p>First sentence here</p><p>Second sentence too</p></div><div class="cut">Half of this is gone</div>
+<div class="photo">White words on a pale gradient</div><img src="missing.png"><button></button><button>Press me</button>
+<p class="long">This paragraph runs the whole width of a large screen, which makes it tiring, because the eye has to travel a very long way back to find the start of the next line, and it often lands on the wrong one. It keeps going for a while so that it wraps at every width that is tested here, including the widest.</p>
+<div class="spin"></div><span style="cursor:pointer">Only a mouse can press this</span><p class="reveal">Shown by a script only.</p><p class="reveal">Also shown by a script only.</p><p class="stuck">Nobody ever sees this sentence.</p><p style="visibility:hidden">Shown when an option is chosen.</p>
+<script>document.querySelectorAll('.reveal').forEach(e=>e.classList.add('on'));console.error('planted error');</script></body></html>

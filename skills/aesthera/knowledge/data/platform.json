@@ -1,0 +1,288 @@
+{
+ "about": "Browser support from the Web Platform Status API. widely = in all major browsers for 30 months; newly = in all major browsers now; limited = missing somewhere. advice: safe; safe-with-check = test your audience; enhance = the page must be complete without it; fallback = ship an alternative.",
+ "items": [
+  {
+   "id": "container-queries",
+   "name": "Container queries",
+   "baseline": "widely",
+   "since": "2023-02-14",
+   "use": "Let a component respond to the space it is given, not the window.",
+   "advice": "safe",
+   "url": "https://webstatus.dev/features/container-queries",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "subgrid",
+   "name": "Subgrid",
+   "baseline": "widely",
+   "since": "2023-09-15",
+   "use": "Line up the insides of neighbouring cards on one shared grid.",
+   "advice": "safe",
+   "url": "https://webstatus.dev/features/subgrid",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "has",
+   "name": ":has()",
+   "baseline": "widely",
+   "since": "2023-12-19",
+   "use": "Style a parent by what it contains, such as a form with an error.",
+   "advice": "safe",
+   "url": "https://webstatus.dev/features/has",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "oklab",
+   "name": "OKLCH colour",
+   "baseline": "widely",
+   "since": "2023-05-09",
+   "use": "Build colour ramps whose steps look even to the eye.",
+   "advice": "safe",
+   "url": "https://webstatus.dev/features/oklab",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "light-dark",
+   "name": "light-dark()",
+   "baseline": "widely",
+   "since": "2024-05-13",
+   "use": "Declare light and dark values side by side.",
+   "advice": "safe",
+   "url": "https://webstatus.dev/features/light-dark",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "text-wrap-balance",
+   "name": "text-wrap: balance",
+   "baseline": "widely",
+   "since": "2024-05-13",
+   "use": "Stop headlines ending in one lonely word.",
+   "advice": "safe",
+   "url": "https://webstatus.dev/features/text-wrap-balance",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "linear-easing",
+   "name": "linear() easing",
+   "baseline": "widely",
+   "since": "2023-12-11",
+   "use": "Spring and bounce curves without JavaScript.",
+   "advice": "safe",
+   "url": "https://webstatus.dev/features/linear-easing",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "clip-path",
+   "name": "clip-path",
+   "baseline": "widely",
+   "since": "2021-01-21",
+   "use": "Reveal and crop with real shapes.",
+   "advice": "safe",
+   "url": "https://webstatus.dev/features/clip-path",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "masks",
+   "name": "CSS masks",
+   "baseline": "widely",
+   "since": "2023-12-07",
+   "use": "Fade or cut with images and gradients.",
+   "advice": "safe",
+   "url": "https://webstatus.dev/features/masks",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "scroll-snap",
+   "name": "Scroll snap",
+   "baseline": "widely",
+   "since": "2020-01-15",
+   "use": "Carousels and galleries with no library.",
+   "advice": "safe",
+   "url": "https://webstatus.dev/features/scroll-snap",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dialog",
+   "name": "<dialog>",
+   "baseline": "widely",
+   "since": "2022-03-14",
+   "use": "Modal windows with focus handled by the browser.",
+   "advice": "safe",
+   "url": "https://webstatus.dev/features/dialog",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "nesting",
+   "name": "CSS nesting",
+   "baseline": "widely",
+   "since": "2023-12-11",
+   "use": "Group related rules without a preprocessor.",
+   "advice": "safe",
+   "url": "https://webstatus.dev/features/nesting",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "popover",
+   "name": "Popover",
+   "baseline": "newly",
+   "since": "2025-01-27",
+   "use": "Menus and tips that sit above everything and close properly.",
+   "advice": "safe-with-check",
+   "url": "https://webstatus.dev/features/popover",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "starting-style",
+   "name": "@starting-style",
+   "baseline": "newly",
+   "since": "2024-08-06",
+   "use": "Animate things as they first appear.",
+   "advice": "enhance",
+   "url": "https://webstatus.dev/features/starting-style",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "relative-color",
+   "name": "Relative colour syntax",
+   "baseline": "newly",
+   "since": "2024-09-16",
+   "use": "Derive hovers and tints from one token.",
+   "advice": "safe-with-check",
+   "url": "https://webstatus.dev/features/relative-color",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "view-transitions",
+   "name": "View transitions, same page",
+   "baseline": "newly",
+   "since": "2025-10-14",
+   "use": "Morph one state into another.",
+   "advice": "enhance",
+   "url": "https://webstatus.dev/features/view-transitions",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "cross-document-view-transitions",
+   "name": "View transitions between pages",
+   "baseline": "newly",
+   "since": "2026-12-08",
+   "use": "Page-to-page continuity on ordinary multi-page sites, no router needed.",
+   "advice": "enhance",
+   "url": "https://webstatus.dev/features/cross-document-view-transitions",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "scroll-driven-animations",
+   "name": "Scroll-driven animation",
+   "baseline": "newly",
+   "since": "2026-10-27",
+   "use": "Tie movement to scrolling without JavaScript, off the main thread.",
+   "advice": "enhance",
+   "url": "https://webstatus.dev/features/scroll-driven-animations",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "anchor-positioning",
+   "name": "Anchor positioning",
+   "baseline": "newly",
+   "since": "2026-12-08",
+   "use": "Attach a tooltip or note to any element in CSS.",
+   "advice": "enhance",
+   "url": "https://webstatus.dev/features/anchor-positioning",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "text-box",
+   "name": "text-box trim",
+   "baseline": "newly",
+   "since": "2026-08-18",
+   "use": "Remove the hidden space above and below letters, so type aligns optically.",
+   "advice": "enhance",
+   "url": "https://webstatus.dev/features/text-box",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "sibling-count",
+   "name": "sibling-index()",
+   "baseline": "newly",
+   "since": "2026-08-18",
+   "use": "Stagger or fan items by their position.",
+   "advice": "enhance",
+   "url": "https://webstatus.dev/features/sibling-count",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "container-style-queries",
+   "name": "Container style queries",
+   "baseline": "newly",
+   "since": "2026-05-19",
+   "use": "Switch a component's look from a token set on its parent.",
+   "advice": "enhance",
+   "url": "https://webstatus.dev/features/container-style-queries",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "text-wrap-pretty",
+   "name": "text-wrap: pretty",
+   "baseline": "limited",
+   "use": "Better paragraph endings. Ignored harmlessly where missing.",
+   "advice": "enhance",
+   "url": "https://webstatus.dev/features/text-wrap-pretty",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "webgpu",
+   "name": "WebGPU",
+   "baseline": "limited",
+   "use": "Faster graphics and compute. Not in Firefox by default when checked, so keep a WebGL route.",
+   "advice": "fallback",
+   "url": "https://webstatus.dev/features/webgpu",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "grid-lanes",
+   "name": "Grid lanes (masonry)",
+   "baseline": "limited",
+   "use": "Uneven card walls in CSS. Only Safari when checked.",
+   "advice": "fallback",
+   "url": "https://webstatus.dev/features/grid-lanes",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "corner-shape",
+   "name": "corner-shape",
+   "baseline": "limited",
+   "use": "Squircles, notches and scoops. Not in Firefox when checked.",
+   "advice": "enhance",
+   "url": "https://webstatus.dev/features/corner-shape",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "initial-letter",
+   "name": "initial-letter",
+   "baseline": "limited",
+   "use": "Proper drop caps. Chrome and Edge only when checked.",
+   "advice": "enhance",
+   "url": "https://webstatus.dev/features/initial-letter",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "interpolate-size",
+   "name": "interpolate-size",
+   "baseline": "limited",
+   "use": "Animate to automatic height. Chrome and Edge only when checked.",
+   "advice": "enhance",
+   "url": "https://webstatus.dev/features/interpolate-size",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "customizable-select",
+   "name": "Styleable select",
+   "baseline": "limited",
+   "use": "Design a native select. Not in Firefox when checked.",
+   "advice": "enhance",
+   "url": "https://webstatus.dev/features/customizable-select",
+   "checked": "2026-12-25"
+  }
+ ]
+}

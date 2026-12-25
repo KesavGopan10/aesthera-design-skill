@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "project": {
+    "name": "Orrery Beans",
+    "what": "A small UK shop selling heirloom bean seed, starting with 6 of 14 varieties, each with a story about who kept it going",
+    "audience": "Assumed: UK gardeners and allotment holders, many reading in winter with a cup of tea, half of them on a phone; plus people who like a good story and own a patch of soil",
+    "job": "Read one story, add a packet",
+    "surface": "persuade"
+  },
+  "direction": {
+    "name": "Six covers",
+    "idea": "A magazine whose cover stars are beans. Turn the orrery and the next bean swings round to the front, onto its own coloured paper.",
+    "source": "The orrery (John Rowley's machine for the 4th Earl of Orrery, 1712-13): one body at the centre, the others carried round on arms. Magazine covers: masthead partly hidden by the star, the price on the front, names that send you inside.",
+    "signature": "The turning cover. Each bean takes the centre in turn, the paper changes with it, and it can be bought from there",
+    "style": { "lead": "editorial", "guest": "3d: seed coats drawn at portrait size, lit like people" },
+    "axes": { "opening": "object", "structure": "bands", "type": "slab", "ground": "saturated", "accent": "red", "shape": "irregular", "density": "balanced", "motion": "choreographed", "imagery": "product" }
+  },
+  "color": {
+    "light": {
+      "ground": "#f1f5e8", "surface": "#e1e9cf", "ink": "#24101c", "muted": "#5a4650", "line": "#c3cdab",
+      "edge": "#6d5b60", "accent": "#6b1230", "on-accent": "#fdf6ee", "focus": "#24101c",
+      "positive": "#2c5418", "warning": "#6b4304", "danger": "#8f1626",
+      "paper-stallard": "#a9c65a", "paper-crimson": "#ee8797", "paper-martock": "#e0ae4c",
+      "paper-trail": "#c3abd8", "paper-brighstone": "#7dbcae", "paper-fortune": "#a3bbe6"
+    },
+    "names": {
+      "ground": "the pale lining of a bean pod",
+      "ink": "the dark seed coat of Cherokee Trail of Tears",
+      "accent": "the maroon swirl on Good Mother Stallard; only on things you can press",
+      "paper-stallard": "bean leaf", "paper-crimson": "the flower of the Crimson-Flowered bean, let down with white",
+      "paper-martock": "Ham stone, the gold building stone of south Somerset", "paper-trail": "the bean's purple flower",
+      "paper-brighstone": "the sea off the south-west of the Isle of Wight", "paper-fortune": "the bean's pale blue flower"
+    }
+  },
+  "type": {
+    "display": { "family": "Besley", "fallback": "Rockwell, Georgia, serif", "weight": 800, "tracking": -0.03, "leading": 0.95, "licence": "SIL OFL 1.1" },
+    "text": { "family": "Vollkorn", "fallback": "Georgia, serif", "weight": 400, "tracking": 0, "leading": 1.5, "licence": "SIL OFL 1.1" },
+    "scale": { "small": { "base": 18, "ratio": 1.22 }, "large": { "base": 20, "ratio": 1.34 }, "steps": [-1, 0, 1, 2, 3, 4, 5, 6] }
+  },
+  "space": { "base": 8, "steps": [0.5, 1, 1.5, 2, 3, 4, 6, 9, 14] },
+  "shape": { "radius": { "control": 0, "panel": 0 }, "border": 2, "rule": "Paper and controls are cut square. The only curves are beans and the paths they travel." },
+  "motion": { "fast": 120, "base": 220, "slow": 850, "ease": "cubic-bezier(0.55, 0.05, 0.2, 1)", "rule": "Geared, not sprung: a turn starts under load, runs, and stops dead without a bounce" },
+  "layout": { "measure": "62ch", "page": 1440, "gutter": 32, "columns": 12 },
+  "references": [
+    { "id": "kinfolk", "took": "one object with real room around it on the cover" },
+    { "id": "the-pudding", "took": "give each story its own colour so a list stops feeling like a grid" },
+    { "id": "oryzo", "took": "believable material and light make an ordinary object desirable; use still pictures, not live 3D" }
+  ],
+  "rejected": [
+    { "name": "Handed on", "why": "The dependable one: a white page, donor letters, photographs. It needs good photographs of growers, which do not exist yet" },
+    { "name": "The members' list", "why": "One long printed seed list. Best at 14 varieties and beyond; with six it looks thin, and it hides the stories" }
+  ],
+  "decisions": [
+    { "date": "2026-12-25", "decision": "No photographs; beans are computer drawings made from published descriptions of each seed coat", "why": "None supplied. Said plainly in the footer. Replace with cut-out photographs at the same size" },
+    { "date": "2026-12-25", "decision": "The order form at the back of the home page is the basket itself", "why": "Magazines sold by post with a form on the back page, and it lets a repeat buyer order all six without reading" },
+    { "date": "2026-12-25", "decision": "Cherokee Trail of Tears gets the quietest page and no wordplay", "why": "The story is a forced removal in which thousands died" }
+  ],
+  "open": [ "Seeds per packet", "Dispatch time", "Email and business address", "Returns policy", "Payment provider", "Names of the other eight varieties" ]
+}

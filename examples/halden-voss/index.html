@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Halden Voss, timber buildings for steep, snowy places</title>
+<meta name="description" content="Halden Voss designs timber buildings for steep, snowy places: a ski patrol hut, a chapel and a boathouse. Walk round the hut and change the depth of the snow.">
+<meta name="theme-color" content="#9fbfdd">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<script>
+  // Decide the layout before anything is drawn: a walk if this device can do 3D, still pictures if not.
+  (function (d) {
+    d.classList.add('js');
+    try {
+      var c = document.createElement('canvas').getContext('webgl2');
+      if (c && !(navigator.connection && navigator.connection.saveData)) d.classList.add('can-3d');
+      if (c) { var x = c.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); }
+    } catch (e) {}
+  })(document.documentElement);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:FLAR,wght@0..100,400..800&amp;display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.min.js" } }</script>
+</head>
+<body>
+<a class="skip" href="#why-steep">Skip the walk round the hut</a>
+
+<header class="top" data-page>
+  <a class="name" href="#top">Halden Voss</a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="#chapel">Chapel</a></li>
+      <li><a href="#boathouse">Boathouse</a></li>
+      <li><a class="write" href="#write"><span>Write<span class="long"> to us</span></span></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="walk" aria-labelledby="title">
+
+    <div class="stage" data-stage>
+      <picture>
+        <source media="(max-width: 47.99em)" type="image/avif" srcset="img/hut-run-tall.avif" width="780" height="1688">
+        <source media="(max-width: 47.99em)" srcset="img/hut-run-tall.webp" width="780" height="1688">
+        <source type="image/avif" srcset="img/hut-run.avif" width="1920" height="1200">
+        <img src="img/hut-run.webp" width="1920" height="1200" fetchpriority="high"
+             alt="A timber hut with a steep grey roof stands on slanting legs on a snow slope. The snow is level with its door on the uphill side and falls away beneath it on the other.">
+      </picture>
+    </div>
+
+    <div class="opening" id="run" data-stop>
+      <h1 id="title">Drawn for<br>February.</h1>
+      <div class="board">
+        <p class="lead">Halden Voss designs timber buildings for steep, snowy places. Walk round this patrol hut<span class="if-3d">, then pull the snow down and see what it was hiding</span>.</p>
+        <p class="act"><button type="button" class="main-button" data-free disabled>Look around freely</button></p>
+        <p class="small" data-loading>Getting the hut ready in 3D. You can read on.</p>
+        <p class="small">Stand-in model. <mark class="confirm">[confirm: the real hut]</mark></p>
+      </div>
+    </div>
+
+    <div class="hud" data-hud>
+      <div class="stake">
+        <output class="reading" id="reading" for="snow" data-reading aria-hidden="true"><b>260</b> cm</output>
+        <div class="pole" data-pole>
+          <input id="snow" type="range" min="0" max="320" step="10" value="260" aria-label="Depth of snow" aria-valuetext="260 centimetres. Level with the door." data-snow disabled>
+          <span class="grip"></span>
+        </div>
+        <p class="depth-word" data-word>Level with the door</p>
+      </div>
+
+      <nav class="points" aria-label="Places to stand">
+        <svg viewBox="0 0 160 172" width="160" height="172" aria-hidden="true" focusable="false">
+          <path class="contour" d="M4 26C44 18 98 30 156 20M4 60C36 54 52 58 60 57M100 56C122 53 140 58 156 52M4 100C32 94 46 99 60 97M100 97C124 93 142 98 156 93M4 140C44 132 104 145 156 134"/>
+          <rect class="plan" x="60" y="52" width="40" height="66"/>
+          <path class="plan" d="M60 63h22M90 63h10M60 107h40"/>
+          <path class="ridge" d="M80 52v66"/>
+          <g data-you><path class="view" d="M0 0L-15 -34A37 37 0 0 1 15 -34Z"/><circle class="you" r="5"/></g>
+        </svg>
+        <ul>
+          <li><a href="#top" data-go="0" aria-current="true">The run</a></li>
+          <li><a href="#underneath" data-go="1">Below</a></li>
+          <li><a href="#door" data-go="2">Door</a></li>
+          <li><a href="#inside" data-go="3">Inside</a></li>
+        </ul>
+      </nav>
+
+      <div class="turn" data-turn role="group" aria-label="Move round the hut" hidden>
+        <button type="button" data-move="left">Turn left</button>
+        <button type="button" data-move="right">Turn right</button>
+        <button type="button" data-move="up">Higher</button>
+        <button type="button" data-move="down">Lower</button>
+        <button type="button" data-move="in">Closer</button>
+        <button type="button" data-move="out">Further</button>
+        <button type="button" class="main-button" data-done>Back to the page</button>
+      </div>
+    </div>
+
+    <div class="stops">
+      <article class="stop" id="underneath" data-stop>
+        <img class="still" src="img/hut-underneath.webp" width="1200" height="750" loading="lazy" alt="Seen from below: V-shaped timber legs and thin steel rods hold the floor well clear of the snow.">
+        <div class="board">
+          <h2>The wind keeps its way through</h2>
+          <p>Snow piles up behind anything that blocks the wind. Lift the building and the wind runs under it, so the floor stays clear. Only six feet touch the slope.</p>
+          <p class="act needs-3d"><button type="button" data-set="0">Take the snow away</button></p>
+        </div>
+      </article>
+
+      <article class="stop" id="door" data-stop>
+        <img class="still" src="img/hut-door.webp" width="1200" height="750" loading="lazy" alt="The uphill end: an open door in a sheltered timber porch, level with the snow. A red and white pole stands in front.">
+        <div class="board">
+          <h2>Twelve steps in July. None in February.</h2>
+          <p>The door is set at the height of the winter surface. It is in the end wall because a steep roof drops its snow to the sides, and nobody should open a door into that.</p>
+          <p class="act needs-3d"><button type="button" data-set="0">July</button><button type="button" data-set="260">February</button></p>
+        </div>
+      </article>
+
+      <article class="stop" id="inside" data-stop>
+        <img class="still" src="img/hut-inside.webp" width="1200" height="750" loading="lazy" alt="Inside: pale larch boards, bent timber frames, long benches and a table, with a window as tall as the room looking over the valley.">
+        <div class="board">
+          <h2>Grey outside, honey inside</h2>
+          <p>Larch that meets the weather turns silver. Under the roof it stays warm in colour for years. One bent frame repeats down the room and ends in a window over the valley.</p>
+          <p class="act needs-3d"><button type="button" data-free disabled>Look around freely</button></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="steep" id="why-steep" aria-labelledby="steep-title" data-page>
+    <div class="steep-words">
+      <h2 id="steep-title">At 60 degrees, the roof is let off</h2>
+      <p>European engineers share one rule for snow on a roof. Up to 30 degrees, it must be able to carry four fifths of the snow on the ground. After that every degree helps. From 60 degrees the rule asks for nothing, as long as the snow is free to slide.</p>
+    </div>
+    <figure>
+      <svg viewBox="0 0 1000 330" role="img" aria-label="Three houses of the same width standing in the same depth of snow. The 30 degree roof carries a thick layer, the 45 degree roof half as much, the 60 degree roof none.">
+        <path class="ground-snow" d="M0 268H1000V330H0Z"/>
+        <g class="roof-snow">
+          <path d="M75 208L175 150L275 208V146.4L175 88.4L75 146.4Z"/>
+          <path d="M400 208L500 108L600 208V177.2L500 77.2L400 177.2Z"/>
+        </g>
+        <g class="house">
+          <path d="M90 330V208H75L175 150L275 208H260V330Z"/>
+          <path d="M415 330V208H400L500 108L600 208H585V330Z"/>
+          <path d="M740 330V208H725L825 34.8L925 208H910V330Z"/>
+        </g>
+      </svg>
+      <ul class="pitches">
+        <li><b>30°</b><span>carries 80% of the ground snow</span></li>
+        <li><b>45°</b><span>carries 40%</span></li>
+        <li><b>60°</b><span>carries none</span></li>
+      </ul>
+      <figcaption>From EN 1991-1-3, for an even layer on a two-sided roof. Drifts and national rules add to it. <mark class="confirm">[confirm: your engineer’s wording]</mark></figcaption>
+    </figure>
+  </section>
+
+  <article class="chapel" id="chapel" aria-labelledby="chapel-title" data-page>
+    <picture>
+      <source type="image/avif" srcset="img/chapel.avif">
+      <img src="img/chapel.webp" width="1200" height="1500" loading="lazy" alt="Stand-in model of the chapel: a dark shingled roof that reaches the snow on both sides, with a tall lit window above the doors and spruces behind.">
+    </picture>
+    <div class="words">
+      <h2 id="chapel-title">The chapel is all roof</h2>
+      <p>Two steep planes come down to the snow, and there are no walls to clear. One tall window stands over the doors, so on a dark afternoon you can see from the trees that somebody is in.</p>
+      <dl>
+        <div><dt>Where</dt><dd><mark class="confirm">[confirm: place]</mark></dd></div>
+        <div><dt>For</dt><dd><mark class="confirm">[confirm: parish or owner]</mark></dd></div>
+        <div><dt>Stage</dt><dd><mark class="confirm">[confirm: drawn, on site or finished]</mark></dd></div>
+      </dl>
+      <p class="small">Stand-in model until the real drawings are here.</p>
+    </div>
+  </article>
+
+  <article class="boathouse" id="boathouse" aria-labelledby="boathouse-title" data-page>
+    <picture>
+      <source type="image/avif" srcset="img/boathouse.avif">
+      <img src="img/boathouse.webp" width="1920" height="1080" loading="lazy" alt="Stand-in model of the boathouse: a low grey timber building on crossed logs at the edge of a frozen lake, with rails running from its doors onto the ice.">
+    </picture>
+    <div class="words">
+      <h2 id="boathouse-title">The boathouse lets the lake push</h2>
+      <div>
+        <p>A frozen lake shoves at whatever stands on its edge. So the house sits on stacks of crossed logs, which can take a knock and be mended a log at a time. The doors face the water and the back faces the slope.</p>
+        <dl>
+          <div><dt>Where</dt><dd><mark class="confirm">[confirm: lake]</mark></dd></div>
+          <div><dt>For</dt><dd><mark class="confirm">[confirm: owner]</mark></dd></div>
+          <div><dt>Stage</dt><dd><mark class="confirm">[confirm: drawn, on site or finished]</mark></dd></div>
+        </dl>
+        <p class="small">Stand-in model until the real drawings are here.</p>
+      </div>
+    </div>
+  </article>
+
+  <section class="write-us" id="write" aria-labelledby="write-title" data-page>
+    <h2 id="write-title">Send us your slope</h2>
+    <div class="ask">
+      <p>These four things tell us most. Send the ones you have.</p>
+      <ul>
+        <li>A photograph taken in winter, with a person or a car in it for scale</li>
+        <li>How deep the snow gets, and who measured it</li>
+        <li>How you reach the place when the road is shut</li>
+        <li>What has to keep working in a storm</li>
+      </ul>
+      <p class="act"><a class="main-button" href="mailto:?subject=A%20building%20on%20a%20slope&amp;body=Where%20the%20slope%20is%3A%0A%0AHow%20deep%20the%20snow%20gets%2C%20and%20who%20measured%20it%3A%0A%0AHow%20you%20reach%20it%20when%20the%20road%20is%20shut%3A%0A%0AWhat%20has%20to%20keep%20working%20in%20a%20storm%3A%0A%0A(Attach%20a%20winter%20photograph%20if%20you%20have%20one.)">Start the email</a> <mark class="confirm">[confirm: studio email, so this knows where to go]</mark></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" data-page>
+  <p class="name">Halden Voss</p>
+  <p>Timber buildings for steep, snowy places</p>
+  <address><mark class="confirm">[confirm: street and town]</mark> <mark class="confirm">[confirm: phone]</mark></address>
+</footer>
+
+<p class="visually-hidden" role="status" data-say></p>
+<script src="js/page.js" defer></script>
+</body>
+</html>

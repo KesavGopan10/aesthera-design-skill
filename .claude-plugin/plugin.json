@@ -1,0 +1,8 @@
+{
+  "name": "aesthera",
+  "version": "1.0.0",
+  "description": "Creative director, design researcher and frontend critic for websites. Finds a direction from the subject, builds it, then measures the rendered result.",
+  "author": { "name": "AESTHERA" },
+  "license": "MIT",
+  "keywords": ["design", "frontend", "website", "ui", "accessibility", "threejs", "design-system"]
+}
