@@ -29,11 +29,9 @@ Dogs drawn as long as their appointment. Nobody else could use that page. The li
 
 ## You choose before anything is built
 
-> This is DevBench, my developer tools web app. It looks a bit generic, can you redesign it? I'd love something really good looking with nice animations.
+<img src=".github/images/mockups.webp" alt="Three moving mock-ups for the same swimming pool. A: the pool from above, where every lane is a swim you can book and swimmers cross the water. B: the pool from the side, where a diver jumps in and the headline bobs. C: a big poolside clock whose hand sweeps through the day and stops at the next swim." width="100%">
 
-<img src=".github/images/mockups.webp" alt="Three moving mock-ups of the same app. A: a greeting passes through every tool and each tile shows its result. B: the tools are the keys of a large keyboard that types the greeting. C: a patch panel where a cable swings across and plugs into the right tool." width="100%">
-
-Three answers to that one request, in the page where you try them. (DevBench is an invented app.)
+One swimming pool, three different ideas, in the page where you try them. (Marram Lido is an invented pool.)
 
 1. **It looks at the page you have now**, films it, and lists what is wrong and what is worth keeping.
 2. **It makes mock-ups of your real screen**, with your own words, on a computer and on a phone, and puts them beside your current page.
