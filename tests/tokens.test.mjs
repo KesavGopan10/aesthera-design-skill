@@ -48,3 +48,10 @@ test('extra colours are checked when the contract says how they are used', () =>
   c.color.pairs = [['muted', 'ash', 4.5]]; assert.ok(validate(c).errors.some((e) => /ash/.test(e)));
   c.color.light.ash = '#e4e1d8'; const after = validate(c); assert.deepEqual(after.errors, []); assert.ok(after.checked > before.checked);
 });
+test('dark colours can wait to be chosen, and the accent can sit on another surface', () => {
+  const c = example(); c.color.dark = { ...c.color.light }; assert.ok(validate(c).notes.some((n) => /darkWhen/.test(n)));
+  c.color.darkWhen = 'chosen'; assert.ok(!validate(c).notes.some((n) => /darkWhen/.test(n))); const css = toCss(c); assert.doesNotMatch(css, /prefers-color-scheme/); assert.match(css, /\[data-theme="dark"\]/);
+  c.color.darkWhen = 'night'; assert.ok(validate(c).errors.some((e) => /darkWhen/.test(e)));
+  const k = example(); Object.assign(k.color.light, { ground: '#f7b637', accent: '#ffcb47', 'on-accent': '#2b1320', case: '#43212f' }); assert.ok(validate(k).errors.some((e) => /the accent against the page/.test(e)));
+  k.color.accentOn = 'case'; assert.ok(!validate(k).errors.some((e) => /accent against/.test(e))); k.color.accentOn = 'nothing'; assert.ok(validate(k).errors.some((e) => /accentOn/.test(e)));
+});

@@ -44,13 +44,13 @@ test('every move really moves', { skip, timeout: 110000 }, async () => {
   assert.deepEqual(still, []);
 });
 test('a script that compares two clocks is filmed at its real speed', { skip, timeout: 60000 }, async () => {
-  const r = await film(fileURLToPath(new URL('fixtures/two-clocks.html', import.meta.url)), { length: 1000, count: 5, width: 900 }); assert.ok(r.frames > 12, `${r.frames} frames`); assert.equal(r.scripted[0]?.at, 'div#bar'); assert.ok(r.changed > 25, `${r.changed}% changed`);
+  const r = await film(fileURLToPath(new URL('fixtures/two-clocks.html', import.meta.url)), { length: 1700, count: 5, width: 900 }); assert.equal(r.scripted[0]?.at, 'div#bar'); assert.ok(r.changed > 25, `${r.changed}% changed`); assert.ok(r.times.at(-1) < 900, `the bar takes 600 ms, but was filmed until ${r.times.at(-1)} ms`);
 });
 test('letters can be pressed and things can be dragged', { skip, timeout: 60000 }, async () => {
   const file = page('act.html', '<input id="q"><b id="k"></b><button class="a">A</button><button class="b">B</button>', '.a,.b{position:absolute;top:200px;left:40px;width:80px;height:80px}.b{left:400px}', '<script>addEventListener("keydown",(e)=>{document.querySelector("#k").textContent+=e.key+e.code});addEventListener("pointerup",(e)=>{document.body.dataset.up=`${e.clientX},${e.clientY}`})</script>');
   const browser = await launch(); try {
     const p = await browser.newPage(); await p.viewport(900, 600); await p.goto(pathToFileURL(file).href); await p.act('press j; focus #q; press 7; drag .a to .b'); assert.equal(await p.eval('document.querySelector("#k").textContent'), 'jKeyJ7Digit7'); assert.equal(await p.eval('document.querySelector("#q").value'), '7'); assert.equal(await p.eval('document.body.dataset.up'), '440,240');
-    await p.act('drag .a to 10,-20'); assert.equal(await p.eval('document.body.dataset.up'), '90,220'); await assert.rejects(p.act('drag .a'), /Write it as/); await assert.rejects(p.act('press jj'), /single letters/);
+    await p.act('type #q = ;'); assert.equal(await p.eval('document.querySelector("#q").value'), '', 'a field can be emptied'); await p.act('drag .a to 10,-20'); assert.equal(await p.eval('document.body.dataset.up'), '90,220'); await assert.rejects(p.act('drag .a'), /Write it as/); await assert.rejects(p.act('press jj'), /single letters/);
   } finally { await browser.close(); }
 });
 test('with reduced motion nothing travels', { skip, timeout: 60000 }, async () => {
@@ -64,5 +64,6 @@ test('mock-ups are compared with the page of today, and the page for choosing is
   const out = join(dir, 'mock'); const r = await mockup([plain, b, c], { before: now, out });
   assert.deepEqual(r.items[0].lost.map((l) => l.split(' ')[0]), ['PLAINER', 'FLATTER', 'EMPTIER', 'EMPTIER', 'STILLER']); assert.ok(!r.items[1].lost.some((l) => l.startsWith('PLAINER')));
   assert.ok(r.pairs.find((p) => p.a === 'B' && p.b === 'C').share > 0.9); assert.ok(r.pairs.find((p) => p.a === 'A' && p.b === 'C').share < 0.6);
+  await assert.rejects(mockup([b], { before: now, out: join(dir, 'x.png') }), /folder/); assert.equal(r.pair, false);
   for (const f of ['sheet.png', 'index.html', 'now.png', 'a.png', 'b-phone.png']) assert.ok(existsSync(join(out, f)), f); assert.doesNotMatch(readFileSync(join(out, 'index.html'), 'utf8'), /<img src=x/);
 });

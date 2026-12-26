@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.1, 26 December 2026
+
+After building a chosen mock-up from start to finish for the first time.
+
+- The installer also works for Google Antigravity: `node install.mjs --antigravity`.
+- `render` now holds scripts back, as a slow connection does, and reports a page that jumps when they arrive.
+- `render` reports text that runs over the edge of its own button or card. Addresses such as `#/tasks` are no longer called dead links.
+- Dark colours can wait until somebody chooses them (`darkWhen`), and the accent can be checked on another surface (`accentOn`).
+- `mockup` with one page and `--before` makes a before-and-after, and no longer writes over the mock-ups.
+- The guides now say what to do with buttons that never worked, pages that come later, and small changes to a chosen mock-up.
+
 ## 1.1.0, 26 December 2026
 
 After the first feedback: a redesign had come out plainer than the page it replaced.

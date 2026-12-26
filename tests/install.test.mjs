@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -22,6 +22,13 @@ test('running it again updates in place', () => { writeFileSync(join(home, '.cla
 test('Cursor alone gets a copy; with Claude Code one copy is enough', () => {
   const dir = join(home, 'site'); mkdirSync(dir); assert.equal(run('--cursor', '--project', dir).status, 0); assert.ok(existsSync(join(dir, '.cursor/skills/aesthera/SKILL.md')));
   assert.match(run('--claude', '--cursor', '--dry-run').stdout, /one copy serves both/);
+});
+test('Antigravity gets its own folder, and shares the project folder with Codex', () => {
+  const r = run('--antigravity'); assert.equal(r.status, 0, r.stderr); const g = join(home, '.gemini/config/skills/aesthera-website-design');
+  assert.match(readFileSync(join(g, 'SKILL.md'), 'utf8'), /^name: aesthera-website-design$/m); assert.equal(run('--antigravity', '--uninstall').status, 0); assert.ok(!existsSync(g));
+  const dir = join(home, 'shared'); mkdirSync(dir); const both = run('--codex', '--antigravity', '--project', dir); assert.equal(both.status, 0, both.stderr); assert.match(both.stdout, /one copy serves both/);
+  assert.deepEqual(readdirSync(join(dir, '.agents/skills')), ['aesthera-website-design']); assert.ok(!existsSync(join(dir, '.gemini')));
+  assert.equal(run('--codex', '--antigravity', '--project', dir, '--uninstall').status, 0); assert.deepEqual(readdirSync(join(dir, '.agents/skills')), []);
 });
 test("someone else's folder is never replaced or removed", () => {
   const dir = join(home, 'other'); const theirs = join(dir, '.claude/skills/aesthera'); mkdirSync(theirs, { recursive: true }); writeFileSync(join(theirs, 'SKILL.md'), '---\nname: other\n---\n');

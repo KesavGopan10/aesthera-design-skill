@@ -23,6 +23,10 @@ test('a sound page raises no false alarm', { skip, timeout: 90000 }, async () =>
   for (const s of Object.values(r.shots)) for (const p of Object.values(s)) assert.ok(existsSync(p) && statSync(p).size > 4000, p);
   assert.equal(JSON.parse(readFileSync(join(out, 'considered', 'report.json'))).counts.blocker, 0);
 });
+test('a jump that only a slow connection shows, text outside its button, and addresses for a script', { skip, timeout: 90000 }, async () => {
+  const r = await run('late'); assert.ok(level(r, 'late-shift') === 'fix' || level(r, 'layout-shift') === 'fix', 'the board pushes the text down'); assert.equal(level(r, 'spilt'), 'fix'); assert.equal(r.issues.find((i) => i.id === 'spilt').count, 1);
+  assert.equal(level(r, 'route'), 'look'); assert.equal(level(r, 'dead-link'), undefined);
+});
 test('a generic page shows its habits', { skip, timeout: 90000 }, async () => {
   const r = await run('generic'); const ids = r.habits.map((h) => h.id); for (const id of ['L1', 'L2', 'L3', 'L4', 'T3', 'C1', 'W1', 'V1', 'V3']) assert.ok(ids.includes(id), id);
   assert.equal(r.counts.blocker, 0);

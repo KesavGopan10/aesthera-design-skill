@@ -5,7 +5,7 @@
 <h3 align="center">Beyond templates. Beyond ordinary.</h3>
 
 <p align="center">
-  A free design skill for Claude Code, Codex and Cursor.<br>
+  A free design skill for Claude Code, Codex, Cursor and Antigravity.<br>
   It finds ideas in your subject and shows you moving mock-ups. You pick one, and only then does it build.
 </p>
 
@@ -88,7 +88,7 @@ You need [Node 22 or newer](https://nodejs.org), and Chrome, Edge, Brave or Chro
 /plugin install aesthera@aesthera
 ```
 
-**Codex or Cursor.** Type these lines in a terminal. For Cursor, end the last one with `--cursor`:
+**Codex, Cursor or Antigravity.** Type these lines in a terminal. For Cursor, end the last one with `--cursor`, and for Antigravity with `--antigravity`:
 
 ```
 git clone https://github.com/KesavGopan10/aesthera-design-skill.git
@@ -96,7 +96,7 @@ cd aesthera-design-skill
 node install.mjs --codex
 ```
 
-Add `--project <folder>` for one project only, `--dry-run` to see what would happen, or `--uninstall` to remove it. `--claude` works too, if you prefer it to the plugin. The Codex and Cursor versions follow their documentation, but have not been tried inside those apps yet.
+Add `--project <folder>` for one project only, `--dry-run` to see what would happen, or `--uninstall` to remove it. `--claude` works too, if you prefer it to the plugin. The Codex, Cursor and Antigravity versions follow the documentation of those apps, but have not been tried inside them yet.
 
 ## Use
 
@@ -112,7 +112,7 @@ Start a new session and ask in your own words.
 | "Is this page any good?" | A verdict, a score and what to change |
 | "I know nothing about design. Where do I start?" | A plain-language start |
 
-To call it by name, type `/aesthera` in Claude Code and Cursor (`/aesthera:aesthera` if you installed the plugin), or `$aesthera-website-design` in Codex. It keeps its decisions in `.aesthera/design.json` in your project, so the next session continues in the same style.
+To call it by name, type `/aesthera` in Claude Code and Cursor (`/aesthera:aesthera` if you installed the plugin), `$aesthera-website-design` in Codex, or `/aesthera-website-design` in Antigravity. It keeps its decisions in `.aesthera/design.json` in your project, so the next session continues in the same style.
 
 <details>
 <summary><b>Run its checks yourself</b></summary>

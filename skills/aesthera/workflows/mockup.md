@@ -66,8 +66,9 @@ Send the sheet and the way to open `index.html`. For each one give the name, one
 | They say | You do |
 |---|---|
 | "B" | Build B |
-| "B, but with A's colours" | Change the mock-up, show it once more, then build |
-| "Nice, but..." | That is a change, not a yes. Change it and show it |
+| "B, but with my name in the greeting", "B with a bigger search box. Go ahead" | A small change to something they chose: put it in and build. Say in the closing message how it turned out |
+| "B, but with A's colours" | A change to the look: change the mock-up, show it once more, then build |
+| "Nice, but..." without a clear choice | That is not a yes. Change it and show it |
 | "Average", "none of them", "more" | Ask what is closest or what feels wrong, one question at most. Then start from different material, and go bolder. Never send the same ideas in new colours |
 | "I liked the old one better" | Believe them. Name what the old one had, and offer to improve that page as it stands |
 | "You choose" | Take your recommendation and say so |
@@ -80,4 +81,13 @@ The mock-up is now the agreement. Save the choice and the rejected ideas in the 
 mockup <built page> --before .aesthera/mockups/b.html
 ```
 
-Anything it lost on the way is a fault to fix. Leave the mock-ups in `.aesthera/` and tell the person they can be deleted.
+It writes to `.aesthera/compare/`, so the mock-ups stay as they were. Anything it lost on the way is a fault to fix.
+
+**The mock-up showed things that do not work yet.** Settle each one before you write code:
+
+- **Real, and worked before**: it works in the new page, with the data people already saved.
+- **Was there, but did nothing** (a theme button, a settings icon): connect it if that is small and belongs to this page, and say that you did. Otherwise leave it as it was, and tell them that it does nothing yet.
+- **A page that comes later**: keep the link, and let it say so in plain words: "JSON Formatter has no page yet". Never announce that something opened when nothing did.
+- **New, invented for the mock-up**: name it in your message. If it is large, ask first.
+
+**Build the look they agreed to.** If the mock-up was light, a dark theme must wait until somebody chooses it (`color.darkWhen`, see `system.md`). Leave the mock-ups in `.aesthera/` and tell the person they can be deleted.

@@ -74,6 +74,19 @@ export async function inspect({ phone, layoutOnly }) {
   }
   add('fix', 'clipped', 'Text is cut off', cut);
 
+  // ---- stays inside its own button, key or card
+  const clear = /^(transparent|rgba\(.*, 0(\.0\d*)?\))$/;
+  const drawn = (n) => { const s = getComputedStyle(n); return !/^(inline|contents)$/.test(s.display) && (!clear.test(s.backgroundColor) || s.backgroundImage !== 'none' || (parseFloat(s.borderLeftWidth) > 0 && parseFloat(s.borderRightWidth) > 0 && !clear.test(s.borderLeftColor))); };
+  const spilt = [];
+  for (const t of all) {
+    if (moving(t.el) || t.el.closest('[aria-hidden="true"]')) continue;
+    const up = chain(t.el); const i = up.findIndex((n) => n === document.body || n === root || drawn(n)); const box = up[i]; if (!box || box === document.body || box === root) continue;
+    if (up.slice(0, i).some((n) => /absolute|fixed/.test(getComputedStyle(n).position)) || /hidden|clip|auto|scroll/.test(getComputedStyle(box).overflowX)) continue;
+    const b = box.getBoundingClientRect(); const range = document.createRange(); range.selectNodeContents(t.el);
+    for (const r of range.getClientRects()) { const over = Math.max(r.right - b.right, b.left - r.left); if (r.width > 6 && over > 2 && over < r.width * 0.7 && r.top + r.height / 2 > b.top && r.top + r.height / 2 < b.bottom) { spilt.push(spot(t.el, `${Math.round(over)} px past the edge of ${A.name(box)}`)); break; } }
+  }
+  add('fix', 'spilt', 'Text runs over the edge of its own box', spilt);
+
   // ---- columns that have collapsed
   const thin = [];
   for (const t of all) {
@@ -183,7 +196,9 @@ export async function inspect({ phone, layoutOnly }) {
     return (el.getAttribute('aria-label') || by || [...(el.labels ?? [])].map((l) => l.textContent).join(' ') || el.title || (/^(submit|button|reset)$/.test(el.type) && el.value) || (/^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName) ? el.alt ?? '' : `${el.textContent}${[...el.querySelectorAll('img[alt],[aria-label],svg title')].map((i) => i.alt ?? i.getAttribute('aria-label') ?? i.textContent).join(' ')}`) || (el.tagName === 'INPUT' && /^(submit|reset)$/.test(el.type) ? el.type : '')).trim();
   };
   add('fix', 'no-name', 'Controls have no name for screen readers', controls.filter((el) => !nameOf(el)).map((el) => spot(el, el.outerHTML.slice(0, 90))));
-  add('fix', 'dead-link', 'Links lead nowhere', controls.filter((el) => el.tagName === 'A' && (/^(#|javascript:.*)$/.test(el.getAttribute('href').trim()) || (/^#./.test(el.getAttribute('href')) && !document.getElementById(decodeURIComponent(el.getAttribute('href').slice(1))) && el.getAttribute('href') !== '#top'))).map((el) => spot(el, el.getAttribute('href'))));
+  // "#/tasks" is an address that a script answers. Only trying it shows whether it opens anything.
+  add('look', 'route', 'Links use addresses that a script has to answer, so nobody checked that they open something', controls.filter((el) => el.tagName === 'A' && /^#!?\//.test(el.getAttribute('href'))).map((el) => spot(el, el.getAttribute('href'))), 'Try them with --do. A page that does not exist yet should say so when its link is used.');
+  add('fix', 'dead-link', 'Links lead nowhere', controls.filter((el) => el.tagName === 'A' && !/^#!?\//.test(el.getAttribute('href')) && (/^(#|javascript:.*)$/.test(el.getAttribute('href').trim()) || (/^#./.test(el.getAttribute('href')) && !document.getElementById(decodeURIComponent(el.getAttribute('href').slice(1))) && el.getAttribute('href') !== '#top'))).map((el) => spot(el, el.getAttribute('href'))));
 
   const reach = 'a[href],button,input,select,textarea,summary,label,option,[tabindex],[contenteditable],iframe,video,audio';
   add('fix', 'mouse-only', 'These look clickable but the keyboard cannot reach them', [...document.querySelectorAll('body *')].slice(0, 6000).filter((el) => getComputedStyle(el).cursor === 'pointer' && getComputedStyle(el.parentElement).cursor !== 'pointer' && !el.closest(reach) && !el.querySelector(reach) && A.shown(el)).map((el) => spot(el)));

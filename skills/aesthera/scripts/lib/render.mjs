@@ -166,13 +166,21 @@ async function keyboard(page) {
 
 /** Only the layout, at sizes that people rarely look at: a small phone, between tablet and desktop, a low laptop window, a big screen. */
 const EDGES = [[320, 640], [900, 700], [1280, 620], [1920, 900]];
+/** Holds the first scripts back, as a slow connection does. A page that jumps when they arrive looks perfect on a fast computer. */
+async function lateScripts(page, hold = 600) {
+  let until = null; page.on('Fetch.requestPaused', ({ requestId }) => { until ??= Date.now() + hold; setTimeout(() => page.cdp('Fetch.continueRequest', { requestId }).catch(() => {}), Math.max(0, until - Date.now())); });
+  await page.cdp('Fetch.enable', { patterns: [{ urlPattern: '*', resourceType: 'Script', requestStage: 'Request' }] });
+}
+
+const jumped = (vitals, id, when) => { const shift = Math.round(vitals.cls * 1000) / 1000; return vitals.cls > 0.1 ? [issue('fix', id, `Content jumps while the page loads${when} (shift ${shift}, should be under 0.1)`, Object.values(vitals.moved ?? {}).sort((a, b) => b.by - a.by).map(({ at, text }) => ({ at, text })), 'Usual causes: a late font with other proportions (also when max-width is in "ch"), pictures without a width and height, or content added by a script. Reserve the space.')] : []; };
+
 async function edge(browser, url, [width, height], opts) {
   const page = await browser.newPage();
   try {
-    await page.viewport(width, height); await visit(page, url, opts);
+    await page.viewport(width, height); await lateScripts(page); await visit(page, url, opts);
     if (!(await appeared(page))) return { width, issues: [] };
-    await settled(page); const seen = await page.eval(checks.inspect, { phone: width < 600, layoutOnly: true });
-    return { width, height: seen.height, issues: seen.issues };
+    await settled(page); const vitals = await page.eval('({...window.__v})'); const seen = await page.eval(checks.inspect, { phone: width < 600, layoutOnly: true });
+    return { width, height: seen.height, issues: [...seen.issues, ...jumped(vitals, 'late-shift', ' on a slow connection')] };
   } finally { await page.close(); }
 }
 
@@ -229,7 +237,7 @@ async function measure(browser, url, width, opts) {
     if (opts.full) { out.shots.full = join(opts.out, `${width}-full.png`); writeFileSync(out.shots.full, await page.screenshot({ full: true })); }
     if (opts.steps) { out.shots.scroll = join(opts.out, `${width}-scroll.png`); writeFileSync(out.shots.scroll, (await foldedPage(page, width, { positions: opts.steps })).image); }
     out.facts = { height: seen.height, textMeasured: seen.measured, textNotMeasured: seen.unmeasured, overPictures: seen.overPicture.length, lcp: vitals.lcp, lcpAt: vitals.lcpAt, cls: Math.round(vitals.cls * 1000) / 1000 };
-    if (vitals.cls > 0.1) out.issues.push(issue('fix', 'layout-shift', `Content jumps while the page loads (shift ${out.facts.cls}, should be under 0.1)`, Object.values(vitals.moved ?? {}).sort((a, b) => b.by - a.by).map(({ at, text }) => ({ at, text })), 'Usual causes: a late font with other proportions (also when max-width is in "ch"), pictures without a width and height, or content added by a script.'));
+    out.issues.push(...jumped(vitals, 'layout-shift', ''));
     out.fonts = await fontsUsed(page);
     if (!opts.without?.includes('fonts') && !out.unreachable.length) for (const f of out.fonts.filter((x) => x.missing)) out.issues.push(issue('fix', 'font-missing', `The font "${f.asked}" did not load. This computer drew ${f.drawn} instead`, [{ at: f.at, text: `${f.chars} characters use it` }]));
     if (opts.deep || opts.tab) { const k = await keyboard(page); out.issues.push(...k.issues); out.stops = k.stops; }
@@ -342,6 +350,7 @@ export async function render(target, options = {}) {
     // The same problem at several widths is one problem.
     const merged = new Map();
     for (const r of [...results, ...edges]) for (const i of r.issues) { const key = i.id + (i.id === 'font-missing' ? i.title : i.id === 'contrast' ? i.title.replace(/is [\d.]+:1, /, '') : ''); const e = merged.get(key); if (e) { if (!e.widths.includes(r.width)) e.widths.push(r.width); if (ORDER[i.level] < ORDER[e.level]) e.level = i.level; if (i.count > e.count) Object.assign(e, { count: i.count, places: i.places, title: i.title }); } else merged.set(key, { ...i, widths: [r.width] }); }
+    if (merged.has('layout-shift')) merged.delete('late-shift');
     const main = results.find((r) => r.width === widest); const contractPath = opts.contract ?? findContract(site.file ?? process.cwd());
     const contract = contractPath ? JSON.parse(readFileSync(contractPath, 'utf8')) : null; const owned = new Set((contract?.exceptions ?? []).map((e) => e.id));
     const about = new Map(load('tells').items.map((t) => [t.id, t])); const dedupe = new Map();

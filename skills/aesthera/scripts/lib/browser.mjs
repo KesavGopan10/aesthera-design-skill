@@ -296,7 +296,7 @@ async function makePage({ send, listeners, sessionId, targetId, browserContextId
         if (verb === 'wait') { if (!rest || /^\d+$/.test(rest)) await sleep(Number(rest) || 500); else await page.until(rest); continue; }
         if (verb === 'press') { const one = /^[a-z0-9]$/i.test(rest ?? ''); if (!one && !(rest in keys)) throw new Error(`press knows single letters and digits, and ${Object.keys(keys).join(', ')}.`); await page.press(rest === 'Space' ? ' ' : rest, one ? (/\d/.test(rest) ? `Digit${rest}` : `Key${rest.toUpperCase()}`) : rest, one ? rest.toUpperCase().charCodeAt(0) : keys[rest]); await sleep(120); continue; }
         if (!/^(click|hover|focus|type|scroll|drag)$/.test(verb ?? '')) throw new Error(`"${step}" is not a step. Use click, hover, focus, type, press, drag, scroll or wait.`);
-        const [selector, text] = verb === 'type' ? rest.split(/\s=\s([\s\S]*)/) : verb === 'drag' ? rest.split(/\s+to\s+/) : [rest];
+        const [selector, text] = verb === 'type' ? rest.split(/\s=(?:\s|$)([\s\S]*)/) : verb === 'drag' ? rest.split(/\s+to\s+/) : [rest];
         const at = await page.eval((s) => {
           let el; try { el = document.querySelector(s); } catch { return 'bad'; }
           if (!el) return null;

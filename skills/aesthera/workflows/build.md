@@ -68,7 +68,7 @@ Run it, then:
 render <url or file> --out .aesthera/render
 ```
 
-While you work, `render <file> --quick` takes one picture in a few seconds. Save the full check for the end of a round.
+While you work, `render <file> --quick` takes one picture in a few seconds. Save the full check for the end of a round: it takes up to a minute, so run one page per command.
 
 **Open the pictures and look at them**, the whole page at every width, not only the first screen. Before reading the report, ask:
 
@@ -88,7 +88,7 @@ render <file> --do "type #email = nonsense; click button[type=submit]"
 render <file> --without fonts
 ```
 
-The last one shows what people see when the fonts are late or blocked. Pages that visitors scroll through scene by scene also need `--steps 6`.
+The last one shows what people see when the fonts are late or blocked. **Content that a script puts on the page** needs its space reserved in the stylesheet, or everything below jumps on a slow connection. `render` holds scripts back to look for this. Pages that visitors scroll through scene by scene also need `--steps 6`.
 
 Run `scan <source folder>` for default patterns and drift from the contract.
 
@@ -105,6 +105,7 @@ For important work, hand the screenshots to a second agent with `critique.md`, w
 - Test the main task with the keyboard only, from start to finish. `render <file> --do "press Tab; press Tab"` shows what a person sees at each stop.
 - For an existing page, run `survive <before> <after>` and account for every loss.
 - Put the result beside the chosen mock-up, `mockup <page> --before .aesthera/mockups/b.html`, and fix what was lost on the way.
+- **Old saved data still opens**, damaged data does no harm, and going back to the old version loses nothing. Try all three.
 - `.aesthera/` holds notes and pictures for the next session. Tell the person that it exists, and that it does not belong on the public server.
 - Record new decisions in the contract.
 - If the person makes websites regularly, offer `ledger add`, so that their next project starts somewhere else. Skip it for someone who needs one site. It writes the project's name, the date and nine words to a small file in their home folder, outside this project, so run it only if they agree or have used it before.

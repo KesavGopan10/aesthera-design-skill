@@ -20,7 +20,7 @@ const HELP = `AESTHERA: Beyond templates. Beyond ordinary.
        Without --on it films the arrival. --on "hover .card" | "click .menu" | "scroll 2400"   --do "steps to take first"
        --near ".card" (close-up)  --for 1600  --frames 9  --width 390  --reduced (as people who avoid motion see it)
   mockup <a.html> <b.html>..  Mock-ups side by side for a person to choose from, before anything is built. --out .aesthera/mockups
-       --before <address, file or picture of the current page>   Says what each one lost against it, and which look alike
+       --before <address, file or picture of the current page>   Says what each one lost, and which look alike. One page: before and after
   survive <before> <after>    What a redesign lost: links, form fields, ids, data attributes, titles, figures
   dna <url or file>           Colours, type, shapes and structure of a page. --shot <file.png> --wait 8000 (slow or 3D pages) --width 390 --json
   score <ratings.json>        Weighted score. --report .aesthera/render/report.json
@@ -183,11 +183,11 @@ const commands = {
     if (files.length > 6) throw new Error('Show at most six. Three is easier to choose from.');
     const { mockup } = await import('./lib/mockup.mjs'); const r = await mockup(files, { before: o.before, out: o.out, root: o.root }); if (o.json) return say(JSON.stringify(r, (k, v) => (k === 'shapes' ? undefined : v), 1));
     const facts = (i) => (i.picture ? `colour ${i.colour} (only a picture, so nothing else could be measured)` : `colour ${i.colour}, largest words ${i.contrast} x body, ${i.actions} things to use, ${i.texts} pieces of text, ${i.moves} kinds of movement on arrival`);
-    if (r.before) say(`Now  ${facts(r.before)}`, ''); let bad = 0;
-    for (const i of r.items) { const notes = [...i.lost, i.wide ? 'WIDE     It scrolls sideways on a phone.' : null, i.title ? null : 'NAME     Give it a <title>, and its idea in <meta name="description">.', ...i.errors.map((e) => `ERROR    ${e.slice(0, 160)}`)].filter(Boolean); bad += i.lost.length; say(`${i.letter}  ${i.title}: ${facts(i)}`, ...notes.map((n) => `   ${n}`)); }
+    if (r.before) say(`${r.pair ? 'Before' : 'Now'}  ${facts(r.before)}`, ''); let bad = 0;
+    for (const i of r.items) { const notes = [...i.lost, i.wide ? 'WIDE     It scrolls sideways on a phone.' : null, i.title ? null : 'NAME     Give it a <title>, and its idea in <meta name="description">.', ...i.errors.map((e) => `ERROR    ${e.slice(0, 160)}`)].filter(Boolean); bad += i.lost.length; say(`${r.pair ? 'After' : i.letter}  ${i.title}: ${facts(i)}`, ...notes.map((n) => `   ${n}`)); }
     const same = r.pairs.filter((p) => p.share > 0.6); if (same.length) say('', ...same.map((p) => `ALIKE    ${p.a} and ${p.b} put the same shapes in the same places (${Math.round(p.share * 100)}%). Give the person a real choice.`));
-    if (bad) say('', 'Losing something is allowed when you can say what the visitor gets for it. If you cannot, improve the mock-up before you show it.');
-    const dir = r.out.replaceAll('\\', '/'); say('', `Look at ${dir}/sheet.png. The person can open ${dir}/index.html to try them, see them move, and copy their choice.`);
+    if (bad) say('', 'Losing something is allowed when you can say what the visitor gets for it. If you cannot, improve it before you show it.');
+    const dir = r.out.replaceAll('\\', '/'); say('', r.pair ? `Look at ${dir}/sheet.png: before above, after below.` : `Look at ${dir}/sheet.png. The person can open ${dir}/index.html to try them, see them move, and copy their choice.`);
   },
 
   async survive([before, after]) {

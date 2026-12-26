@@ -37,6 +37,10 @@ Save as `.aesthera/design.json`. Start from `templates/design.json`. Everything 
 
 Add named extras when the idea needs them, such as `glaze-ash`. Name them for what they are. `tokens` checks only the pairs it knows: add `on-glaze-ash` for text on that colour, or list others under `color.pairs`, such as `["ink", "glaze-ash", 4.5]`.
 
+**When does dark appear?** By default the generated file follows the computer, so a person whose computer is dark will never see the light page they chose. If they have not agreed to a dark look, set `"darkWhen": "chosen"` in `color`; it then appears only with `data-theme="dark"`.
+
+**Does the accent sit on something else?** On a coloured page the main button may stand on a panel. Name that colour in `"accentOn": "panel"`, and the accent is checked there instead.
+
 A dark theme is a second design, not an inversion. Lower the chroma of large areas, raise the lightness of text and accent, and check every pair again.
 
 ### Type scale
@@ -63,6 +67,7 @@ Use the format the project already uses. Tailwind 4 reads tokens from CSS with `
 
 - Choose with `find fonts`. Each record carries its licence.
 - Prefer self-hosted `woff2` files, only the weights used, with `font-display: swap`. Preload the one used in the opening.
+- Hosting them yourself means downloading files. If you need permission for that, load them from the service as shown below, and offer the download as a next step.
 - **An ordinary stylesheet link to a font service blocks the page.** Visitors see nothing until that server answers. If you do not host the files yourself, load it without blocking:
 
   ```html

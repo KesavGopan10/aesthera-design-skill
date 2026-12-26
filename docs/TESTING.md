@@ -1,6 +1,6 @@
 # What was tested, and what was not
 
-## Version 1.1.0, 26 December 2026
+## Versions 1.1.0 and 1.1.1, 26 December 2026
 
 The first person who tried a redesign found it plainer than their old page, and the ideas they got on a second try average. This version was made to fix that.
 
@@ -9,8 +9,9 @@ The first person who tried a redesign found it plainer than their old page, and 
 | Automatic tests | All pass |
 | All 23 example movements, filmed | Each one moves, and none travels for people who switch motion off (four were filmed that way) |
 | One redesign request for an invented app, done by a separate agent | Three clearly different, moving mock-ups. It stopped for a choice and changed none of the project's files |
+| The chosen mock-up built into that app by the same agent, then checked separately | 30 of 30 checks passed: data saved by the old version, all the main actions, seven screen widths, damaged data. It looks like the mock-up |
 
-That is **one trial on one app**. It took about 24 minutes and 280,000 tokens, and it ended at the mock-ups: building the chosen one from start to finish has not been tried with this version. The figures below come from version 1.0.0 and were not measured again.
+That is **one trial on one small app**, and the author of the skill also wrote the request and the checks. The mock-ups took about 24 minutes and 280,000 tokens, the build 33 minutes and 175,000. The build also showed five weak spots in the skill, which version 1.1.1 fixes; no second app has been built since. The figures below come from version 1.0.0 and were not measured again.
 
 ## Version 1.0.0
 
@@ -23,9 +24,9 @@ Tested on 25 December 2026, on one Windows 11 computer with Node 22 and Chrome.
 | Three of them repeated without the skill | 19 of 21 met, against 21 of 21 with it |
 | Blind comparison of those three pairs by two AI judges | The page made with the skill preferred in 5 of 6 verdicts |
 | Choosing the skill from its description, 20 requests | 20 of 20 as intended, in a simulation |
-| Installer for all three agents, in temporary folders | Works, including removal |
+| Installer for all four agents, in temporary folders | Works, including removal |
 | Inside Claude Code | Installed and listed. No full job run that way yet |
-| Inside Codex and Cursor | **Not tested.** The folder layouts follow their documentation |
+| Inside Codex, Cursor and Antigravity | **Not tested.** The folder layouts follow their documentation |
 
 Read these numbers with care. The author of the skill also wrote the requests and the pass conditions, and each case ran once, so luck plays a part.
 

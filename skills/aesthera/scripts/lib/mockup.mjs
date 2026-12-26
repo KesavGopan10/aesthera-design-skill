@@ -43,11 +43,11 @@ export function alike(a, b) {
 /** What the new page lost against the old one. A redesign that gives less of everything is not an improvement. */
 export function poorer(now, then) {
   const out = []; const less = (k, share) => then[k] !== undefined && now[k] < then[k] * share;
-  if (then.colour >= 12 && less('colour', 0.6)) out.push(`PLAINER  Colour strength ${now.colour}, the current page has ${then.colour}.`);
-  if (then.contrast >= 1.8 && less('contrast', 0.75)) out.push(`FLATTER  The largest words are ${now.contrast} times the body text, on the current page ${then.contrast} times.`);
-  if (then.actions >= 6 && less('actions', 0.6)) out.push(`EMPTIER  ${now.actions} things to use on the first screen, the current page has ${then.actions}.`);
-  if (then.texts >= 12 && less('texts', 0.55)) out.push(`EMPTIER  ${now.texts} pieces of text on the first screen, the current page has ${then.texts}.`);
-  if (then.moves >= 2 && now.moves < then.moves / 3) out.push(`STILLER  ${now.moves ? `${now.moves} kinds of` : 'No'} movement on arrival, the current page has ${then.moves}.`);
+  if (then.colour >= 12 && less('colour', 0.6)) out.push(`PLAINER  Colour strength ${now.colour}, before ${then.colour}.`);
+  if (then.contrast >= 1.8 && less('contrast', 0.75)) out.push(`FLATTER  The largest words are ${now.contrast} times the body text, before ${then.contrast} times.`);
+  if (then.actions >= 6 && less('actions', 0.6)) out.push(`EMPTIER  ${now.actions} things to use on the first screen, before ${then.actions}.`);
+  if (then.texts >= 12 && less('texts', 0.55)) out.push(`EMPTIER  ${now.texts} pieces of text on the first screen, before ${then.texts}.`);
+  if (then.moves >= 2 && now.moves < then.moves / 3) out.push(`STILLER  ${now.moves ? `${now.moves} kinds of` : 'No'} movement on arrival, before ${then.moves}.`);
   return out;
 }
 
@@ -83,7 +83,9 @@ async function sheetOf(rows) {
   return c.toDataURL('image/png').split(',')[1];
 }
 
-export async function mockup(files, { before, out = join('.aesthera', 'mockups'), root } = {}) {
+/** Several mock-ups are a choice. One page beside another is a comparison, and must not write over the choice. */
+export async function mockup(files, { before, out, root } = {}) {
+  const pair = Boolean(before) && files.length === 1; out ??= join('.aesthera', pair ? 'compare' : 'mockups'); if (/\.(png|jpe?g|webp|html?)$/i.test(out)) throw new Error('--out is a folder here, because several files are written.');
   for (const f of files) if (!existsSync(resolve(f))) throw new Error(`There is no mock-up at ${f}.`);
   mkdirSync(resolve(out), { recursive: true }); const browser = await launch();
   try {
@@ -93,11 +95,11 @@ export async function mockup(files, { before, out = join('.aesthera', 'mockups')
     if (then) { then.shot = save(`now${then.picture ? extname(before).toLowerCase() : '.png'}`, then.desktop); if (then.phone) then.phoneShot = save('now-phone.png', then.phone); }
     for (const i of items) { save(`${i.letter.toLowerCase()}.png`, i.desktop); save(`${i.letter.toLowerCase()}-phone.png`, i.phone); }
     const side = (b, type) => b && { data: b.toString('base64'), type }; const page = await browser.newPage();
-    const rows = [...(then ? [{ label: 'Now', idea: 'the page as it is today', desktop: side(then.desktop, then.type), phone: side(then.phone, 'image/png') }] : []), ...items.map((i) => ({ label: `${i.letter}  ${i.title}`, idea: i.idea, desktop: side(i.desktop, 'image/png'), phone: side(i.phone, 'image/png') }))];
+    const rows = [...(then ? [{ label: pair ? 'Before' : 'Now', idea: pair ? before : 'the page as it is today', desktop: side(then.desktop, then.type), phone: side(then.phone, 'image/png') }] : []), ...items.map((i) => ({ label: pair ? `After  ${i.title}` : `${i.letter}  ${i.title}`, idea: i.idea, desktop: side(i.desktop, 'image/png'), phone: side(i.phone, 'image/png') }))];
     save('sheet.png', Buffer.from(await page.eval(sheetOf, rows), 'base64'));
     save('index.html', chooser(items.map((i) => ({ letter: i.letter, title: i.title, idea: i.idea, src: relative(resolve(out), resolve(i.file)).split(/[\\/]/).map(encodeURIComponent).join('/').replaceAll('%2E%2E', '..') })), then && { shot: then.shot, phone: then.phoneShot }));
     const pairs = []; for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) pairs.push({ a: items[i].letter, b: items[j].letter, share: alike(items[i].facts.shapes, items[j].facts.shapes) });
-    return { out, before: then && { ...then.facts, picture: then.picture }, items: items.map((i) => ({ letter: i.letter, title: i.title, idea: i.idea, ...i.facts, lost: then ? poorer(i.facts, then.facts) : [] })), pairs };
+    return { out, pair, before: then && { ...then.facts, picture: then.picture }, items: items.map((i) => ({ letter: i.letter, title: i.title, idea: i.idea, ...i.facts, lost: then ? poorer(i.facts, then.facts) : [] })), pairs };
   } finally { await browser.close(); }
 }
 

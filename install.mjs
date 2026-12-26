@@ -12,6 +12,7 @@ const HELP = `Install AESTHERA
   node install.mjs --claude            for Claude Code, in all your projects
   node install.mjs --codex             for Codex
   node install.mjs --cursor            for Cursor
+  node install.mjs --antigravity       for Google Antigravity
   node install.mjs --claude --codex    more than one
 
   --project <folder>   only for one project, instead of everywhere
@@ -20,15 +21,17 @@ const HELP = `Install AESTHERA
   --force              replace a folder that is not an AESTHERA copy`;
 
 // Codex shows the model only skill names, so its copy gets a name that says what it is for.
+// Antigravity reads Codex's folders too. The same name there keeps the skill from showing twice.
 const AGENTS = {
   claude: { label: 'Claude Code', dir: '.claude/skills', name: 'aesthera', start: 'Start a new session and ask for a website, or type /aesthera' },
   codex: { label: 'Codex', dir: '.agents/skills', name: 'aesthera-website-design', start: 'Start a new session and ask for a website, or type $aesthera-website-design' },
   cursor: { label: 'Cursor', dir: '.cursor/skills', name: 'aesthera', start: 'Open a new chat and ask for a website, or type /aesthera' },
+  antigravity: { label: 'Antigravity', dir: '.gemini/config/skills', projectDir: '.agents/skills', name: 'aesthera-website-design', start: 'Start a new conversation and ask for a website, or type /aesthera-website-design' },
 };
 
 const args = process.argv.slice(2);
 const has = (f) => args.includes(`--${f}`);
-const known = new Set(['--claude', '--codex', '--cursor', '--project', '--user', '--dry-run', '--uninstall', '--force', '--help']);
+const known = new Set(['--claude', '--codex', '--cursor', '--antigravity', '--project', '--user', '--dry-run', '--uninstall', '--force', '--help']);
 const isOurs = (dir) => { try { return /^name: aesthera/m.test(readFileSync(join(dir, 'SKILL.md'), 'utf8')) && existsSync(join(dir, 'scripts', 'aesthera.mjs')); } catch { return false; } };
 
 function main() {
@@ -47,9 +50,12 @@ function main() {
     picked = picked.filter((p) => p !== 'cursor');
     console.log('Cursor also reads the Claude Code folder, so one copy serves both.');
   }
-  let failed = 0;
+  let failed = 0; const done = new Map();
   for (const key of picked) {
-    const agent = AGENTS[key]; const dest = join(base, ...agent.dir.split('/'), agent.name); const there = existsSync(dest); const ours = there && isOurs(dest);
+    const agent = AGENTS[key]; const dest = join(base, ...((project && agent.projectDir) || agent.dir).split('/'), agent.name);
+    if (done.has(dest)) { console.log(`${agent.label} reads the same project folder as ${done.get(dest)}, so one copy serves both.`); continue; }
+    done.set(dest, agent.label);
+    const there = existsSync(dest); const ours = there && isOurs(dest);
     if (has('uninstall')) {
       if (!there) console.log(`${agent.label}: nothing to remove at ${dest}`);
       else if (!ours) { console.error(`${agent.label}: ${dest} is not an AESTHERA copy, so it was left alone.`); failed++; }
