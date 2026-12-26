@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://aesthera-skills.netlify.app/"><b>Try three mock-ups</b></a> &nbsp;·&nbsp;
   <a href="#install"><b>Install</b></a> &nbsp;·&nbsp;
   <a href="#six-subjects-six-different-sites"><b>See what it makes</b></a> &nbsp;·&nbsp;
   <a href="#support-aesthera"><b>☕ Buy me a coffee</b></a>
