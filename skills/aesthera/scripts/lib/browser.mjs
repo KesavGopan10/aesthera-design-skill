@@ -218,6 +218,8 @@ async function makePage({ send, listeners, sessionId, targetId, browserContextId
   const page = {
     cdp,
     state,
+    /** Listens to one kind of browser event. Returns a function that stops listening. */
+    on(method, run) { const fn = (msg) => { if (msg.sessionId === sessionId && msg.method === method) run(msg.params); }; listeners.add(fn); return () => listeners.delete(fn); },
     async viewport(width, height, { mobile = width < 600, scale = 1 } = {}) {
       await cdp('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: scale, mobile });
       await cdp('Emulation.setTouchEmulationEnabled', { enabled: mobile });
@@ -277,7 +279,7 @@ async function makePage({ send, listeners, sessionId, targetId, browserContextId
     },
     async press(key, code = key, keyCode = 0) {
       const base = { key, code, windowsVirtualKeyCode: keyCode, nativeVirtualKeyCode: keyCode };
-      const text = key === 'Enter' ? '\r' : key === ' ' ? ' ' : undefined; // without text, Enter does not submit a form
+      const text = key === 'Enter' ? '\r' : key.length === 1 ? key : undefined; // without text, Enter does not submit a form
       await cdp('Input.dispatchKeyEvent', { type: text ? 'keyDown' : 'rawKeyDown', text, ...base });
       await cdp('Input.dispatchKeyEvent', { type: 'keyUp', ...base });
     },
@@ -292,9 +294,9 @@ async function makePage({ send, listeners, sessionId, targetId, browserContextId
       for (const step of script.split(';').map((s) => s.trim()).filter(Boolean)) {
         const [, verb, rest] = step.match(/^(\w+)\s*([\s\S]*)$/) ?? [];
         if (verb === 'wait') { if (!rest || /^\d+$/.test(rest)) await sleep(Number(rest) || 500); else await page.until(rest); continue; }
-        if (verb === 'press') { if (!(rest in keys)) throw new Error(`press knows ${Object.keys(keys).join(', ')}.`); await page.press(rest === 'Space' ? ' ' : rest, rest, keys[rest]); await sleep(120); continue; }
-        if (!/^(click|hover|focus|type|scroll)$/.test(verb ?? '')) throw new Error(`"${step}" is not a step. Use click, hover, focus, type, press, scroll or wait.`);
-        const [selector, text] = verb === 'type' ? rest.split(/\s=\s([\s\S]*)/) : [rest];
+        if (verb === 'press') { const one = /^[a-z0-9]$/i.test(rest ?? ''); if (!one && !(rest in keys)) throw new Error(`press knows single letters and digits, and ${Object.keys(keys).join(', ')}.`); await page.press(rest === 'Space' ? ' ' : rest, one ? (/\d/.test(rest) ? `Digit${rest}` : `Key${rest.toUpperCase()}`) : rest, one ? rest.toUpperCase().charCodeAt(0) : keys[rest]); await sleep(120); continue; }
+        if (!/^(click|hover|focus|type|scroll|drag)$/.test(verb ?? '')) throw new Error(`"${step}" is not a step. Use click, hover, focus, type, press, drag, scroll or wait.`);
+        const [selector, text] = verb === 'type' ? rest.split(/\s=\s([\s\S]*)/) : verb === 'drag' ? rest.split(/\s+to\s+/) : [rest];
         const at = await page.eval((s) => {
           let el; try { el = document.querySelector(s); } catch { return 'bad'; }
           if (!el) return null;
@@ -306,6 +308,13 @@ async function makePage({ send, listeners, sessionId, targetId, browserContextId
         if (verb === 'click' || verb === 'hover') {
           await cdp('Input.dispatchMouseEvent', { type: 'mouseMoved', ...at });
           if (verb === 'click') for (const type of ['mousePressed', 'mouseReleased']) await cdp('Input.dispatchMouseEvent', { type, ...at, button: 'left', clickCount: 1 });
+        } else if (verb === 'drag') {
+          const end = /^-?\d+,\s*-?\d+$/.test(text ?? '') ? text.split(',').map(Number) : null;
+          const to = end ? { x: at.x + end[0], y: at.y + end[1] } : text && await page.eval((s) => { const r = document.querySelector(s)?.getBoundingClientRect(); return r && { x: r.x + r.width / 2, y: r.y + r.height / 2 }; }, text);
+          if (!to) throw new Error('Write it as: drag <selector> to <selector>, or: drag <selector> to 200,-40 (pixels to the right and down)');
+          await cdp('Input.dispatchMouseEvent', { type: 'mouseMoved', ...at }); await cdp('Input.dispatchMouseEvent', { type: 'mousePressed', ...at, button: 'left', clickCount: 1 });
+          for (let i = 1; i <= 20; i++) { await cdp('Input.dispatchMouseEvent', { type: 'mouseMoved', x: at.x + ((to.x - at.x) * i) / 20, y: at.y + ((to.y - at.y) * i) / 20, button: 'left', buttons: 1 }); await sleep(16); }
+          await cdp('Input.dispatchMouseEvent', { type: 'mouseReleased', ...to, button: 'left', clickCount: 1 });
         } else if (verb !== 'scroll') {
           await page.eval((s) => { const el = document.querySelector(s); el.focus({ focusVisible: true }); el.select?.(); }, selector);
           if (verb === 'type') { if (text === undefined) throw new Error('Write it as: type <selector> = <text>'); if (text) await cdp('Input.insertText', { text }); else await page.press('Backspace', 'Backspace', 8); }

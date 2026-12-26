@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The panel knows what time it is</title>
+<!-- A greeting panel takes its sky from the real hour. On arrival the sun travels from sunrise to now. It is decoration that also tells the time. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+@property --now { syntax: '<number>'; inherits: true; initial-value: 0; }
+.day { --now: var(--t, .5); position: relative; overflow: clip; width: min(760px, 92vw); height: 300px; padding: 30px; border-radius: 22px; color: var(--ink); background: linear-gradient(var(--high), var(--low)); transition: --now 1400ms cubic-bezier(.22, 1, .36, 1); }
+.day h1 { position: relative; margin: 0; font-size: 44px; line-height: 1.1; } .day p { position: relative; margin: 8px 0 0; font-size: 18px; }
+.day svg { position: absolute; inset: auto 0 0; width: 100%; height: 82%; }
+.day .sun { offset-path: path('M40 230 C 190 -20 570 -20 720 230'); offset-distance: calc(var(--now) * 100%); offset-rotate: 0deg; }
+.day .way { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-dasharray: 1 7; stroke-linecap: round; opacity: .6; }
+@media (prefers-reduced-motion: reduce) { .day { transition: none; } }
+</style>
+<main><section class="day"><h1>Good afternoon</h1><p>Two things are waiting.</p>
+<svg viewBox="0 0 760 246" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="way" d="M40 230 C 190 -20 570 -20 720 230"/><g class="sun"><circle r="26" fill="var(--sun)"/></g><path d="M0 246v-26c120-34 210 8 350-10s240-30 410 4v32z" fill="var(--land)"/></svg></section></main>
+<script type="module">
+// Five skies. Each pair of ink and sky was checked for contrast; check yours too.
+const skies = [
+  { until: 5, hello: 'Still up?', ink: '#f3f0ff', high: '#0e1230', low: '#232a5c', sun: '#e9ecff', land: '#080a1c' },
+  { until: 11, hello: 'Good morning', ink: '#20222e', high: '#ffd9b8', low: '#ffeeda', sun: '#f0643c', land: '#e0a987' },
+  { until: 17, hello: 'Good afternoon', ink: '#0d2433', high: '#a5d8f5', low: '#dff2fb', sun: '#ffc527', land: '#6fa57e' },
+  { until: 21, hello: 'Good evening', ink: '#fff3ea', high: '#4b2150', low: '#a03a4c', sun: '#ffb45e', land: '#2a1233' },
+  { until: 25, hello: 'Good night', ink: '#f3f0ff', high: '#0e1230', low: '#232a5c', sun: '#e9ecff', land: '#080a1c' },
+];
+function setDay(el, when = new Date()) {
+  const h = when.getHours() + when.getMinutes() / 60; const s = skies.find((x) => h < x.until); const day = h >= 5 && h < 21;
+  for (const k of ['ink', 'high', 'low', 'sun', 'land']) el.style.setProperty(`--${k}`, s[k]);
+  el.querySelector('h1').textContent = s.hello; el.style.setProperty('--t', 0);
+  el.offsetWidth; el.style.setProperty('--t', (day ? (h - 5) / 16 : ((h + 3) % 24) / 8).toFixed(3));
+}
+setDay(document.querySelector('.day'));
+</script>

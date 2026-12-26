@@ -13,7 +13,7 @@ Guess what is missing and label the guesses. "A dental clinic" becomes "assumed:
 | Surface | Visitor is | So |
 |---|---|---|
 | Persuade | deciding | One bold idea. The offer is clear in five seconds |
-| Operate | doing a task | Familiar patterns. Character comes from precision |
+| Operate | doing a task | Familiar controls in familiar places. The **home screen, empty states and moments of success** may have as much character as any website; tables and forms stay calm |
 | Read | following an argument | Text leads. Everything else serves it |
 | Experience | exploring | The work is the page. Controls step back |
 
@@ -51,7 +51,9 @@ Open live references if you have a browser or web access; sites change. For each
 
 ## 4. Draft three directions
 
-**If nobody is choosing** ("just build it"), write only the one you will build in full. For the other two, a sentence each is enough (idea, source, opening, why not), plus their nine words for step 5. Skip the sheet in step 6.
+**Write six ideas in one line each before you develop any.** The first ones that come are what anyone would have made. Choose the three that you would most like to see. For each ask: *what will the owner point at when they show it to a friend?* If the answer is "it is clean", drop it.
+
+**If nobody is choosing** ("just build it"), write only the one you will build in full. For the other two, a sentence each is enough (idea, source, opening, why not), plus their nine words for step 5. Mock up only the one you will build.
 
 Each starts from a **different material**, not a different colour. For each write, **in your own notes** (the person gets a much shorter version, see step 6):
 
@@ -61,12 +63,13 @@ Each starts from a **different material**, not a different colour. For each writ
 - **Page**: the order of sections, each with its job
 - **Type**: named faces, with the reason
 - **Colour**: ground, ink and accent as hex values, with where they come from
-- **Shape and surface**, **motion**, **pictures** (nobody has photographs? read `knowledge/pictures.md` now, not later)
-- **Signature**: the one thing people will remember
+- **Shape and surface**, **pictures** (nobody has photographs? read `knowledge/pictures.md` now, not later)
+- **Motion**: the verb from the subject, the one planned moment as an order of events in milliseconds, and the move it is built from (`find moves`)
+- **Signature**: the one thing people will remember, which you can point at
 - **Risk**: what could go wrong, and for whom it is a poor choice
 - **References**: one or two, with the lesson taken
 
-Make one direction the **clear and dependable** choice, one the **expressive** choice, and one that **changes the format**: a tool, an index, a document, a map. Do not pad with a weak option. Drop any idea that needs something this person cannot supply, such as fine photographs or daily updates.
+Make one direction the **clear and dependable** choice, one the **expressive** choice, and one that **changes the format**: a tool, an index, a document, a map, a control panel, a scene. "Dependable" means easy to say yes to, not plain: it still has colour, a clear order of importance and something that moves. Do not pad with a weak option. Drop any idea that needs something this person cannot supply, such as fine photographs or daily updates.
 
 ## 5. Check that they differ
 
@@ -103,9 +106,7 @@ Then do the **swap test** by hand: put a competitor's name on the page. If nothi
 
 ## 6. Present and choose
 
-Show the three briefly and side by side: for each, a name, one sentence and "best if". Lead with your recommendation and the reason. Most people cannot picture a description, so make **one small HTML sheet** showing each opening with its real fonts, colours and words, unless they asked only for text. (`render` will note many type sizes on such a sheet; ignore that.) Keep hex values, axes and reference notes out of the message unless they are asked for.
-
-If the person is deciding, stop and wait. If they asked for the finished thing, go ahead with your recommendation and say so.
+People cannot picture a description, so show them. Follow `mockup.md`: a real mock-up of the main screen for each direction, beside the current page if there is one, judged by you first. Then **stop and wait** for their choice. Keep hex values, axes and reference notes out of the message unless they are asked for.
 
 Save the choice and the two rejected ideas, with reasons, in the contract. Then read `system.md`.
 

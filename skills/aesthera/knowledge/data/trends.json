@@ -154,6 +154,29 @@
    "how": "Show the input and the output of the product instead.",
    "tech": [], "refs": ["elevenlabs"],
    "care": "Animated gradients cost battery for no information."
+  },
+  {
+   "id": "performing-product",
+   "name": "The product performs",
+   "status": "established",
+   "checked": "2026-12-26",
+   "what": "A small working copy of the product carries out one task in front of the visitor, in place of a still screenshot.",
+   "looks": "A window where words are typed, rows arrive and a result is marked, often in a loop.",
+   "why": "Software is sold on what it does over time, and code-drawn windows stay sharp, light and easy to change.",
+   "use": "The value is a sequence: ask, find, send. The steps are real.",
+   "avoid": "You would have to invent customers or results, or the product is a place or an object.",
+   "how": "Draw the window in HTML. Play four to six steps, hold the finished state longest, stop when out of sight, and add a pause button. See the move window-performs.",
+   "tech": [
+    "HTML",
+    "CSS",
+    "Web Animations"
+   ],
+   "refs": [
+    "attio",
+    "linear",
+    "stripe"
+   ],
+   "care": "The window is a picture: hide it from screen readers and describe the task in words. Without scripts it shows the finished state."
   }
  ]
 }

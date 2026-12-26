@@ -5,7 +5,7 @@ import { dirname, join, relative, resolve } from 'node:path';
 
 const HELP = `AESTHERA: Beyond templates. Beyond ordinary.
 
-  find <set> <words>          Search the library. Sets: styles fonts references components trends platform sources tells
+  find <set> <words>          Search the library. Sets: styles fonts references components trends moves platform sources tells
        --limit 5  --full  --json  --for <project name>  and filters: --use fresh --role display --industry finance --category 3d
   specimen <"Font A, Font B">  Set fonts in your own words and measure them. --lines "Headline|Body text" --out specimen.png
   directions <file.json>      Do these directions really differ?
@@ -14,15 +14,20 @@ const HELP = `AESTHERA: Beyond templates. Beyond ordinary.
   scan <folder or file>       Find faults, default patterns and missing facts in code, and drift from the contract. --json --all
   render <url, file, folder>  Pictures and measured problems. --out .aesthera/render --widths 390,768,1440 --wait 0
        --steps 6 (pictures at 6 scroll positions)  --full (one unfolded picture per width)  --dark  --root <folder to serve>  --json
-       --quick (one size, pictures only)  --do "click .menu; type #email = x; press Enter; wait .done" (then look)
+       --quick (one size, pictures only)  --do "click .menu; type #email = x; press Enter; wait .done" (also press j, drag .a to .b)
        --without fonts|webgl|motion (as if they failed or were refused)  --wait-for ".stage.is-ready"  --as-file (opened by double-click)
+  film <url or file>          See movement: moments side by side, and what moved, for how long. --out .aesthera/film.png
+       Without --on it films the arrival. --on "hover .card" | "click .menu" | "scroll 2400"   --do "steps to take first"
+       --near ".card" (close-up)  --for 1600  --frames 9  --width 390  --reduced (as people who avoid motion see it)
+  mockup <a.html> <b.html>..  Mock-ups side by side for a person to choose from, before anything is built. --out .aesthera/mockups
+       --before <address, file or picture of the current page>   Says what each one lost against it, and which look alike
   survive <before> <after>    What a redesign lost: links, form fields, ids, data attributes, titles, figures
   dna <url or file>           Colours, type, shapes and structure of a page. --shot <file.png> --wait 8000 (slow or 3D pages) --width 390 --json
   score <ratings.json>        Weighted score. --report .aesthera/render/report.json
   ledger add <contract> | list | forget <name|--all>
   verify [set]                Re-check links, versions and licences. --older-than <days> --write`;
 
-const FLAGS = new Set(['full', 'json', 'strict', 'write', 'all', 'dark', 'help', 'quick', 'as-file']);
+const FLAGS = new Set(['full', 'json', 'strict', 'write', 'all', 'dark', 'help', 'quick', 'as-file', 'reduced']);
 function parseArgs(argv) {
   const rest = []; const opts = {};
   for (let i = 0; i < argv.length; i++) {
@@ -46,7 +51,7 @@ const commands = {
     if (!SETS.includes(set)) throw new Error(`Choose what to search: ${SETS.join(', ')}.`);
     const { total, results, also, unmatched, weak } = search(set, words, { filters, limit: number(limit ?? 5, 'limit'), seed });
     if (asJson) return say(JSON.stringify([...results, ...also], null, 1));
-    if (!results.length && !also.length) return say(`Nothing in ${set} matches. Try fewer or broader words, or go without.`);
+    if (!results.length && !also.length) return say(set === 'moves' ? 'No move matches. Search for a plain verb (press, pour, sort, open, turn), or use a filter alone: --level expressive.' : `Nothing in ${set} matches. Try fewer or broader words, or go without.`);
     if (weak) say('Nothing fits well. These are only loosely related, so trust your own judgement first:', '');
     if (results.length) say(print(set, results, { full }), '');
     if (also.length && results.length) say(`Few entries matched your words. Others that fit only the filter: ${also.map((i) => i.name).join(', ')}.`, '');
@@ -151,6 +156,40 @@ const commands = {
     return r.counts.blocker || r.incomplete.length ? 1 : 0;
   },
 
+  async film([target], o) {
+    if (!target) throw new Error('Give a web address, an HTML file or a folder with index.html.');
+    const { film } = await import('./lib/film.mjs'); const out = o.out ?? join('.aesthera', 'film.png');
+    const r = await film(target, { on: o.on, setup: o.do, near: o.near, out, length: number(o.for ?? 1600, 'for'), count: number(o.frames ?? 9, 'frames'), width: number(o.width ?? 1280, 'width'), wait: number(o.wait ?? 0, 'wait'), reduced: o.reduced, root: o.root });
+    if (o.json) return say(JSON.stringify({ ...r, sheet: undefined }, null, 1));
+    const what = (m) => `${m.count > 1 ? `${m.count} x ` : ''}${m.at}  ${m.props.slice(0, 5).join(', ')}  ${m.scroll ? 'follows the scroll' : m.ms === null ? '' : `${m.ms} ms`}${m.loops ? ', never stops' : ''}${m.stagger ? `, one every ${m.stagger} ms` : ''}${m.scroll || !m.curve ? '' : `, ${m.curve}`}`;
+    const once = r.moves.filter((m) => !m.loops); const loops = r.moves.filter((m) => m.loops);
+    say(r.changed ? `${r.changed}% of the picture changed, in ${r.frames} frames.` : r.moves.length || r.scripted.length ? 'Only small things moved: less than 1% of the picture changed.' : `Nothing moved${o.on ? ` after "${o.on}"` : ' while the page arrived'}.`);
+    if (once.length) say('', 'Moved once:', ...once.slice(0, 14).map((m) => `  ${what(m)}`), once.length > 14 ? `  and ${once.length - 14} more kinds` : null);
+    if (loops.length) say('', 'Never stops:', ...loops.slice(0, 8).map((m) => `  ${what(m)}`));
+    if (r.scripted.length) say('', 'Moved by a script, step by step:', ...r.scripted.sort((a, b) => b.n - a.n).slice(0, 8).map((s) => `  ${s.at}  ${s.props.slice(0, 5).join(', ')}  (${s.n} changes)`));
+    if (r.canvas) say('', `${r.canvas} canvas or video on the page. What moves inside cannot be measured, only seen.`);
+    const heavy = r.moves.filter((m) => m.heavy.length); const notes = [];
+    if (heavy.length) notes.push(`HEAVY  ${[...new Set(heavy.map((m) => `${m.at} moves ${m.heavy.join(', ')}`))].slice(0, 4).join('; ')}. The page is laid out again for each frame. Use transform, clip-path or opacity.`);
+    if (r.reduced && once.some((m) => m.ms > 250 && m.props.some((p) => /transform|translate|scale|rotate|clip-path/.test(p)))) notes.push('TRAVEL Things still travel for people who asked for less motion.');
+    if (r.reduced && loops.length) notes.push('LOOP   Something never stops for people who asked for less motion.');
+    if (r.late > 3) notes.push(`LATE   ${r.late} frames took more than 50 ms (longest ${r.longest}). Recording costs time too, so check with a real device.`);
+    if (r.shift > 0.02) notes.push(`SHIFT  Content jumped by ${r.shift} while this happened.`);
+    if (notes.length) say('', ...notes);
+    say('', `Now look at ${out.replaceAll('\\', '/')}: ${r.times.length} moments, from ${r.times[0] ?? 0} to ${r.times.at(-1) ?? 0} ms.`);
+  },
+
+  async mockup(files, o) {
+    if (!files.length) throw new Error('Give the mock-ups: mockup a.html b.html c.html --before http://localhost:3000');
+    if (files.length > 6) throw new Error('Show at most six. Three is easier to choose from.');
+    const { mockup } = await import('./lib/mockup.mjs'); const r = await mockup(files, { before: o.before, out: o.out, root: o.root }); if (o.json) return say(JSON.stringify(r, (k, v) => (k === 'shapes' ? undefined : v), 1));
+    const facts = (i) => (i.picture ? `colour ${i.colour} (only a picture, so nothing else could be measured)` : `colour ${i.colour}, largest words ${i.contrast} x body, ${i.actions} things to use, ${i.texts} pieces of text, ${i.moves} kinds of movement on arrival`);
+    if (r.before) say(`Now  ${facts(r.before)}`, ''); let bad = 0;
+    for (const i of r.items) { const notes = [...i.lost, i.wide ? 'WIDE     It scrolls sideways on a phone.' : null, i.title ? null : 'NAME     Give it a <title>, and its idea in <meta name="description">.', ...i.errors.map((e) => `ERROR    ${e.slice(0, 160)}`)].filter(Boolean); bad += i.lost.length; say(`${i.letter}  ${i.title}: ${facts(i)}`, ...notes.map((n) => `   ${n}`)); }
+    const same = r.pairs.filter((p) => p.share > 0.6); if (same.length) say('', ...same.map((p) => `ALIKE    ${p.a} and ${p.b} put the same shapes in the same places (${Math.round(p.share * 100)}%). Give the person a real choice.`));
+    if (bad) say('', 'Losing something is allowed when you can say what the visitor gets for it. If you cannot, improve the mock-up before you show it.');
+    const dir = r.out.replaceAll('\\', '/'); say('', `Look at ${dir}/sheet.png. The person can open ${dir}/index.html to try them, see them move, and copy their choice.`);
+  },
+
   async survive([before, after]) {
     if (!before || !after) throw new Error('Give the page before and after: survive old/index.html new/index.html (files, folders or addresses).');
     const { survive } = await import('./lib/survive.mjs'); const r = await survive(before, after);
@@ -203,7 +242,7 @@ const commands = {
   },
 
   async verify([set], o) {
-    const { SETS, verify } = await import('./lib/library.mjs'); const sets = set ? [set] : SETS.filter((s) => !['styles', 'trends', 'tells'].includes(s));
+    const { SETS, verify } = await import('./lib/library.mjs'); const sets = set ? [set] : SETS.filter((s) => !['styles', 'trends', 'moves', 'tells'].includes(s));
     if (set && !SETS.includes(set)) throw new Error(`Choose from: ${SETS.join(', ')}.`);
     const t = await verify(sets, { write: o.write, olderThan: number(o['older-than'] ?? 0, 'older-than') });
     say('', `${t.ok} answer, ${t.blocked} refuse scripts (open those by hand), ${t.dead} are gone, ${t.unreachable} could not be reached. ${t.changed} packages have a newer version.${o.write ? '' : ' Nothing was changed; add --write to save dates and versions.'}`);

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The headline rises line by line</title>
+<!-- Each line comes up from behind an edge, as if set in place. The words stay one sentence for screen readers, and nothing is hidden if the script fails. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+h1 { margin: 0; max-width: 12ch; font-size: clamp(44px, 9vw, 104px); line-height: 1; letter-spacing: -.03em; }
+h1 .row { display: block; overflow: clip; padding-bottom: .12em; margin-bottom: -.12em; } h1 .row > span { display: block; }
+</style>
+<main><h1>Bread that waits a night before it is baked</h1></main>
+<script type="module">
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+async function rise(h, { ms = 900, step = 85 } = {}) {
+  if (calm.matches) return; await document.fonts.ready; const text = h.textContent;
+  h.innerHTML = text.split(/(\s+)/).map((w) => (w.trim() ? `<span>${w}</span>` : ' ')).join('');
+  const rows = []; let y; for (const w of h.children) { if (w.offsetTop !== y) { rows.push([]); y = w.offsetTop; } rows.at(-1).push(w.textContent); }
+  h.setAttribute('aria-label', text); h.innerHTML = rows.map((r) => `<span class="row" aria-hidden="true"><span></span></span>`).join('');
+  const done = rows.map((r, i) => { const s = h.children[i].firstChild; s.textContent = r.join(' '); return s.animate([{ transform: 'translateY(108%) rotate(2.5deg)' }, { transform: 'none' }], { duration: ms, delay: i * step, easing: 'cubic-bezier(.16, 1, .3, 1)', fill: 'backwards' }).finished; });
+  await Promise.all(done); h.removeAttribute('aria-label'); h.textContent = text; // plain text again, so it can wrap on resize
+}
+rise(document.querySelector('h1'));
+</script>

@@ -1,5 +1,5 @@
 // The weighted quality score, with limits so that a pretty but broken page cannot score well.
-export const WEIGHTS = { originality: 20, typography: 15, layout: 15, hierarchy: 10, color: 10, consistency: 10, motion: 5, responsive: 5, accessibility: 5, performance: 5 };
+export const WEIGHTS = { originality: 15, typography: 15, layout: 15, hierarchy: 10, color: 10, consistency: 10, motion: 10, responsive: 5, accessibility: 5, performance: 5 };
 
 export function score(ratings, report) {
   const rows = Object.entries(WEIGHTS).map(([name, weight]) => {

@@ -47,14 +47,14 @@ const HEIGHT = { phone: 844, tablet: 1024, desk: 900 };
 const heightFor = (w) => (w < 600 ? HEIGHT.phone : w < 1100 ? HEIGHT.tablet : HEIGHT.desk);
 
 /** Waits for entrances to finish, but not for endless loops. */
-const settled = (page, limit = 2500) => page.eval(async (ms) => {
+export const settled = (page, limit = 2500) => page.eval(async (ms) => {
   const end = performance.now() + ms;
   const busy = () => document.getAnimations().some((a) => a.playState === 'running' && a.effect && a.effect.getComputedTiming().iterations !== Infinity && a.timeline === document.timeline);
   do await new Promise((r) => setTimeout(r, 120)); while (busy() && performance.now() < end);
 }, limit);
 
 /** Apps can go quiet between two downloads. Wait until there is something on the page and it stops growing. */
-const appeared = (page, limit = 9000) => page.eval(async (ms) => {
+export const appeared = (page, limit = 9000) => page.eval(async (ms) => {
   const end = performance.now() + ms; const size = () => document.body.innerText.trim().length + document.querySelectorAll('body *').length; let last = -1; let same = 0;
   while (performance.now() < end) { const now = size(); const empty = !document.body.innerText.trim() && !document.querySelector('canvas,img,svg,video'); same = now === last && !empty ? same + 1 : 0; if (same >= 3) return true; last = now; await new Promise((r) => setTimeout(r, 150)); }
   return Boolean(document.body.innerText.trim());

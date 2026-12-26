@@ -1063,6 +1063,29 @@
    "cost": "Per icon.",
    "caution": "Set the stroke to match your text weight.",
    "checked": "2026-12-25"
+  },
+  {
+   "id": "number-flow",
+   "name": "NumberFlow",
+   "category": "motion",
+   "frameworks": [
+    "react",
+    "vue",
+    "svelte",
+    "any"
+   ],
+   "does": "Numbers whose digits roll to a new value, in any currency or number format.",
+   "licence": "MIT",
+   "licenceKind": "open",
+   "repo": "https://github.com/barvian/number-flow",
+   "docs": "https://number-flow.barvian.me",
+   "npm": "@number-flow/react",
+   "install": "npm install @number-flow/react",
+   "version": "0.6.2",
+   "released": "2026-07-18",
+   "cost": "Small.",
+   "caution": "For values that change while people watch. Rolling up from zero on arrival is a worn effect.",
+   "checked": "2026-12-26"
   }
  ]
 }

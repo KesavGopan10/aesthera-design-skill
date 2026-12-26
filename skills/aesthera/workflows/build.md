@@ -1,6 +1,6 @@
 # Build
 
-Turn the contract into a working site. Read `knowledge/compositions.md` and `knowledge/craft.md`; for one short page, `craft.md` is enough. Read `knowledge/motion.md` only if something will move by itself or on scroll.
+Turn the contract into a working site. Read `knowledge/compositions.md` and `knowledge/craft.md`; for one short page, `craft.md` is enough. Read `knowledge/motion.md` as well. **There is a chosen mock-up?** Then it is the agreement: build that, not a new idea. (No choice yet? Go back to `mockup.md`.)
 
 ## 1. Fit the project
 
@@ -16,7 +16,7 @@ Write the page as a list: each section's **job**, its **real content**, and its 
 - Does the size of each section match its importance?
 - Where does the signature appear? Once strongly beats five times weakly.
 - What is the first screen on a 390 px phone? Design it on its own terms. It is often a different arrangement, not a narrower one.
-- Is there a section with no job? Delete it. Fewer, better sections win.
+- Is there a section with no job? Give it one or drop it. Fewer, better sections win, but an app screen that offers less than the old one does not.
 
 Sketch the opening in text at both sizes:
 
@@ -55,7 +55,7 @@ A missing phone number needs a mark in the text and in the `tel:` link. If the n
 3. **Layout** at phone and desktop together. Grid for structure, container queries for components that appear in different places.
 4. **Type.** Set line lengths, balance headlines, check awkward breaks at every width.
 5. **Components with all their states**, including empty, loading, error and very long text.
-6. **Motion last.** The page must be complete without it.
+6. **Motion last in the code, not in the idea.** The page must be complete without it. Then build the planned moment and the quiet layer, and give them real time: this is where a page starts to feel alive. `film` each one.
 7. **3D only if `3d.md` said yes.**
 
 Use new CSS features by their recorded advice (`find platform <feature>`): "safe" freely, "enhance" only when the page is fine without them.
@@ -94,7 +94,7 @@ Run `scan <source folder>` for default patterns and drift from the contract.
 
 ## 6. Refine
 
-**First, hold the page against the person's own words.** Take each adjective from the brief, "minimal", "calm", "premium", and ask whether they would use it for this first screen. A strong idea tends to make a page busier, longer and heavier than they asked for. When the idea and the brief disagree, the brief wins: keep the idea in one place and take the rest away. Then check that the main action is still the easiest thing to find, for example that the phone number is the largest thing on a page for people who will ring.
+**First, hold the page against the person's own words.** Take each adjective from the brief, "minimal", "calm", "premium", and ask whether they would use it for this first screen. A strong idea tends to make a page busier, longer and heavier than they asked for. When the idea and the brief disagree, the brief wins: keep the idea in one strong place and calm the rest. Take care that calming does not empty the page. Then check that the main action is still the easiest thing to find, for example that the phone number is the largest thing on a page for people who will ring.
 
 Choose the **three** changes that help most, make them, and render again. Two rounds usually do it. If the first screen still looks ordinary after two rounds, the composition is the problem, not the details: go back to step 2.
 
@@ -104,6 +104,7 @@ For important work, hand the screenshots to a second agent with `critique.md`, w
 
 - Test the main task with the keyboard only, from start to finish. `render <file> --do "press Tab; press Tab"` shows what a person sees at each stop.
 - For an existing page, run `survive <before> <after>` and account for every loss.
+- Put the result beside the chosen mock-up, `mockup <page> --before .aesthera/mockups/b.html`, and fix what was lost on the way.
 - `.aesthera/` holds notes and pictures for the next session. Tell the person that it exists, and that it does not belong on the public server.
 - Record new decisions in the contract.
 - If the person makes websites regularly, offer `ledger add`, so that their next project starts somewhere else. Skip it for someone who needs one site. It writes the project's name, the date and nine words to a small file in their home folder, outside this project, so run it only if they agree or have used it before.

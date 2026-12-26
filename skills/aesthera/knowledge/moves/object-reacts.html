@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An object from the subject answers</title>
+<!-- One drawn object turns towards the visitor and does its job when they begin: here a lamp looks at the pointer and lights when the field is used. Draw an object from your own subject. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+main { display: grid; justify-items: center; gap: 10px; }
+.lamp { width: 260px; overflow: visible; } .lamp .head { transform-box: view-box; transform-origin: 96px 62px; transform: rotate(var(--turn, 0deg)); transition: transform 420ms linear(0, 0.099, 0.309, 0.537, 0.733, 0.879, 0.973, 1.025, 1.047, 1.049, 1.042, 1.031, 1.02, 1.011, 1.004, 1, 0.998, 0.998, 0.998, 0.998, 0.999, 0.999, 1, 1, 1, 1, 1); }
+.lamp .beam { opacity: 0; transition: opacity 260ms; } .lamp .bulb { transition: fill 260ms; }
+main:focus-within .beam { opacity: 1; } main:focus-within .bulb { fill: #ffd34d; }
+input { font: inherit; width: 300px; min-height: 48px; padding: 0 14px; border: 1px solid #767676; border-radius: 10px; }
+@media (prefers-reduced-motion: reduce) { .lamp .head { transform: none; } }
+</style>
+<main><svg class="lamp" viewBox="0 0 220 190" aria-hidden="true"><path d="M30 182h70M65 182 44 116l52-54" fill="none" stroke="#171717" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="116" r="7"/><g class="head"><path class="beam" d="M112 92 100 190h118L160 70z" fill="#ffe9a3"/><circle class="bulb" cx="138" cy="84" r="13" fill="#cfd5db"/><path d="M92 54l34-18c16 4 34 22 40 40l-52 26c-14-10-22-28-22-48z" fill="#c8452d"/></g></svg>
+<label for="note">What are you working on?</label><input id="note"></main>
+<script type="module">
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const lamp = document.querySelector('.lamp'); let asked = false;
+addEventListener('pointermove', (e) => { if (asked || calm.matches || e.pointerType === 'touch') return; asked = true; requestAnimationFrame(() => { asked = false; const r = lamp.getBoundingClientRect(); const a = Math.atan2(e.clientY - (r.y + r.height * 0.33), e.clientX - (r.x + r.width * 0.44)) * 57.3; lamp.style.setProperty('--turn', `${Math.max(-46, Math.min(34, a - 46))}deg`); }); });
+</script>

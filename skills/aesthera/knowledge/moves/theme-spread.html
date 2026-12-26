@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A change of theme spreads from its switch</title>
+<!-- The new theme opens like ink from the button that was pressed. Use it for any change of the whole screen that has one clear cause. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+:root { color-scheme: light; } :root[data-theme="dark"] { color-scheme: dark; }
+body { transition: none; } [data-theme="dark"] body { color: #f2f2f2; background: #14181d; } [data-theme="dark"] button { background: #14181d; border-color: #9aa3ad; }
+:root.spreading::view-transition-old(root), :root.spreading::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+</style>
+<main><h1>The whole page changes</h1><p>It starts where you pressed.</p><button type="button" aria-pressed="false">Dark theme</button></main>
+<script type="module">
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const root = document.documentElement; const b = document.querySelector('button');
+const swap = () => { const dark = root.dataset.theme !== 'dark'; root.dataset.theme = dark ? 'dark' : 'light'; b.ariaPressed = String(dark); };
+b.onclick = async () => {
+  if (!document.startViewTransition || calm.matches) return swap();
+  const r = b.getBoundingClientRect(); const x = r.x + r.width / 2; const y = r.y + r.height / 2; const far = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  root.classList.add('spreading'); const t = document.startViewTransition(swap); await t.ready;
+  root.animate({ clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${far}px at ${x}px ${y}px)`] }, { duration: 620, easing: 'cubic-bezier(.65, .05, .36, 1)', pseudoElement: '::view-transition-new(root)' });
+  await t.finished; root.classList.remove('spreading');
+};
+</script>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The marker travels to the chosen tab</title>
+<!-- One marker slides to the chosen item and the words change colour exactly where it passes. The coloured copy is clipped, so nothing is laid out again. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+.tabs { position: relative; display: inline-grid; background: #eef1f4; border-radius: 12px; }
+.tabs > * { grid-area: 1 / 1; display: flex; }
+.tabs button, .tabs .top span { min-height: 48px; padding: 0 22px; display: grid; place-items: center; border: 0; border-radius: 12px; background: none; }
+.tabs .top { pointer-events: none; color: #fff; background: #171717; border-radius: 12px; clip-path: inset(4px calc(100% - var(--to, 25%)) 4px var(--from, 0%) round 9px); transition: clip-path 340ms cubic-bezier(.22, 1, .36, 1); }
+@media (prefers-reduced-motion: reduce) { .tabs .top { transition: none; } }
+</style>
+<main>
+<div class="tabs">
+<div role="group" aria-label="Period" class="set"><button type="button" aria-pressed="true">Day</button><button type="button" aria-pressed="false">Week</button><button type="button" aria-pressed="false">Quarter</button><button type="button" aria-pressed="false">Year</button></div>
+</div>
+</main>
+<script type="module">
+const tabs = document.querySelector('.tabs'); const set = tabs.querySelector('.set'); const items = [...set.children];
+const top = document.createElement('div'); top.className = 'top'; top.setAttribute('aria-hidden', 'true');
+top.append(...items.map((b) => Object.assign(document.createElement('span'), { textContent: b.textContent }))); tabs.append(top);
+function choose(b) {
+  items.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  top.style.setProperty('--from', `${(b.offsetLeft + 4) / set.offsetWidth * 100}%`); top.style.setProperty('--to', `${(b.offsetLeft + b.offsetWidth - 4) / set.offsetWidth * 100}%`);
+}
+items.forEach((b) => { b.onclick = () => choose(b); }); choose(items[0]);
+</script>

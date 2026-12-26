@@ -6,7 +6,7 @@
 
 <p align="center">
   A free design skill for Claude Code, Codex and Cursor.<br>
-  It finds an idea in your subject, builds it, then opens the page in a real browser and fixes what is wrong.
+  It finds ideas in your subject and shows you moving mock-ups. You pick one, and only then does it build.
 </p>
 
 <p align="center">
@@ -26,6 +26,27 @@
 | <img src=".github/images/pawse-before.webp" alt="Before: a white page with a violet gradient headline, Supercharge your grooming business, and two buttons in the middle."> | <img src=".github/images/pawse-after.webp" alt="After: a sky-blue page with a pug one hour long and a doodle three hours long, drawn along a timeline. The headline says: A pug takes an hour. A matted doodle takes three."> |
 
 Dogs drawn as long as their appointment. Nobody else could use that page. The links, the sign-up form and the tracking are all still there. (Pawse is an invented company.)
+
+## You choose before anything is built
+
+> This is DevBench, my developer tools web app. It looks a bit generic, can you redesign it? I'd love something really good looking with nice animations.
+
+<img src=".github/images/mockups.webp" alt="Three moving mock-ups of the same app. A: a greeting passes through every tool and each tile shows its result. B: the tools are the keys of a large keyboard that types the greeting. C: a patch panel where a cable swings across and plugs into the right tool." width="100%">
+
+Three answers to that one request, in the page where you try them. (DevBench is an invented app.)
+
+1. **It looks at the page you have now**, films it, and lists what is wrong and what is worth keeping.
+2. **It makes mock-ups of your real screen**, with your own words, on a computer and on a phone, and puts them beside your current page.
+3. **You try them in your browser.** See them move, write what you would change, and copy your answer into the chat.
+4. **It builds the one you picked.** Until then, nothing in your project changes.
+
+Don't like any of them? Say so. It starts again from different material, not with the same ideas in new colours.
+
+## Made to move
+
+<img src=".github/images/moves.webp" alt="Six small animations: a sun crossing an evening sky, a departures board flipping its letters, an object separating into layers, hills moving at different depths, panels dealt like cards, and a needle swinging on a dial." width="100%">
+
+Six of the 23 movements in its library. Each is a small working page that it redraws in the material of your subject. It also **films** pages: it lays the moments side by side, so it can see its own animation and learn the real timing from sites it admires. People who switch off motion on their computer get a calm version.
 
 ## Six subjects, six different sites
 
@@ -53,8 +74,8 @@ Ask an AI for a website and you get violet gradients and three cards. Forbid tho
 - **It starts from your subject.** Colours, type and layout come from the pottery studio's test tiles or the bookkeeper's paperwork, not from a style list.
 - **Its ideas have to differ.** A script compares every proposal on nine points and rejects recoloured copies.
 - **It looks at the finished page.** It takes pictures at three sizes, checks four more, and reports unreadable text, sideways scrolling, lost keyboard focus and more.
-- **A redesign keeps what works.** One command compares links, form fields and tracking before and after.
-- **It names things that exist.** Its library holds 112 fonts, 47 reference sites and 52 components, with addresses, licences and the date each was checked.
+- **A redesign has to beat the old page.** It measures colour, contrast of size, movement and what the first screen offers, and says when a new design has lost something. Links, form fields and tracking are compared as well.
+- **It names things that exist.** Its library holds 112 fonts, 51 reference sites, 53 components and 23 movements, with addresses, licences and the date each was checked.
 
 You do not need to know anything about design. It explains its choices in plain words.
 
@@ -85,9 +106,10 @@ Start a new session and ask in your own words.
 
 | You could say | You get |
 |---|---|
-| "Build a website for my violin repair shop" | A direction, a working site and pictures of it |
-| "Show me three directions before you build anything" | Three different ideas and a recommendation |
-| "Everyone says this page looks AI-made. Fix it" | The three changes that matter most, then the edits |
+| "Build a website for my violin repair shop" | Mock-ups to choose from, then a working site |
+| "Just build it, don't ask me" | It picks the best one itself and tells you why |
+| "Redesign my app, it looks generic" | Mock-ups beside your current page, then the one you choose |
+| "Make this page feel alive" | Movement that fits your subject, filmed so that you can judge it |
 | "Which fonts suit a budgeting app in Polish and Ukrainian?" | A pairing with licences and CSS |
 | "Is this page any good?" | A verdict, a score and what to change |
 | "I know nothing about design. Where do I start?" | A plain-language start |
@@ -101,6 +123,7 @@ To call it by name, type `/aesthera` in Claude Code and Cursor (`/aesthera:aesth
 
 ```
 node skills/aesthera/scripts/aesthera.mjs render https://example.com
+node skills/aesthera/scripts/aesthera.mjs film https://example.com --on "scroll 2000"
 node skills/aesthera/scripts/aesthera.mjs scan ./src
 node skills/aesthera/scripts/aesthera.mjs find fonts calm --script cyrillic
 ```

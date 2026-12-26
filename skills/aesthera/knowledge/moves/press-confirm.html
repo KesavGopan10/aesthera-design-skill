@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A button that works, then confirms</title>
+<!-- The button gives under the finger, shows that it is working, then draws its tick. Its size never changes, so nothing around it jumps. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+.go { display: inline-grid; place-items: center; min-height: 52px; padding: 0 28px; color: #fff; background: #171717; border: 0; border-radius: 12px; transition: transform 140ms ease-out, background-color 200ms; }
+.go:active { transform: scale(.97); }
+.go > * { grid-area: 1 / 1; display: flex; gap: 10px; align-items: center; transition: opacity 160ms, transform 260ms cubic-bezier(.22, 1, .36, 1), filter 160ms; }
+.go[data-state="idle"] > :not(.idle), .go[data-state="busy"] > :not(.busy), .go[data-state="done"] > :not(.done) { opacity: 0; transform: translateY(8px); filter: blur(3px); }
+.go[data-state="done"] { background: #1c6b3c; }
+.go svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.go .tick { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.go[data-state="done"] .tick { stroke-dashoffset: 0; transition: stroke-dashoffset 320ms 120ms ease-out; }
+.go[data-state="busy"] .ring { animation: turn 800ms linear infinite; }
+@keyframes turn { to { rotate: 1turn; } }
+@media (prefers-reduced-motion: reduce) { .go, .go > *, .go .tick { transition-duration: 1ms !important; transition-delay: 0ms !important; transform: none !important; } .go[data-state="busy"] .ring { animation: none; } }
+</style>
+<main>
+<button type="button" class="go" data-state="idle"><span class="idle">Save changes</span><span class="busy" aria-hidden="true"><svg class="ring" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9"/></svg>Saving</span><span class="done" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="tick" pathLength="1" d="m5 12.5 4.5 4.5L19 7.5"/></svg>Saved</span></button>
+<p role="status" style="min-height:1.5em"></p>
+</main>
+<script type="module">
+const b = document.querySelector('.go'); const say = document.querySelector('[role=status]');
+const state = (s, words = '') => { b.dataset.state = s; for (const x of b.children) x.ariaHidden = x.classList.contains(s) ? null : 'true'; say.textContent = words; };
+b.onclick = async () => {
+  if (b.dataset.state !== 'idle') return; state('busy');
+  try { await save(); state('done', 'Your changes are saved.'); } catch { state('idle', 'That did not save. Try again.'); return; }
+  setTimeout(() => state('idle'), 2000);
+};
+const save = () => new Promise((ok) => setTimeout(ok, 700)); // your request goes here
+</script>

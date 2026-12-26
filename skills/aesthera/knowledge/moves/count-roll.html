@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digits roll to a new value</title>
+<!-- A changed number rolls to its new value, the way a counter does. Start from the number the person saw last, never from zero. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+.roll { margin: 0 0 20px; font-size: 96px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.roll .strip { display: inline-flex; overflow: clip; height: 1.1em; }
+.roll .col { display: grid; transform: translateY(calc(var(--d) * -1.1em)); transition: transform 780ms linear(0, 0.099, 0.309, 0.537, 0.733, 0.879, 0.973, 1.025, 1.047, 1.049, 1.042, 1.031, 1.02, 1.011, 1.004, 1, 0.998, 0.998, 0.998, 0.998, 0.999, 0.999, 1, 1, 1, 1, 1); transition-delay: calc(var(--place) * 35ms); }
+.roll .col i { height: 1.1em; font-style: normal; }
+.said { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (prefers-reduced-motion: reduce) { .roll .col { transition: none; } }
+</style>
+<main>
+<p class="roll">1,284</p>
+<button type="button" data-add="1">Add one</button>
+<button type="button" data-add="358">Add 358</button>
+</main>
+<script type="module">
+// roll(element, number) turns plain text into digit columns once, then moves them.
+const show = new Intl.NumberFormat('en');
+function roll(el, value) {
+  const text = show.format(value);
+  if (!el.strip) { el.innerHTML = '<span class="said" role="status"></span><span class="strip" aria-hidden="true"></span>'; el.strip = el.lastChild; el.said = el.firstChild; } else el.said.textContent = text;
+  const chars = [...text]; const old = [...el.strip.children];
+  const cells = chars.map((c, i) => {
+    const place = chars.length - 1 - i; const isDigit = c >= '0' && c <= '9';
+    let cell = old[old.length - 1 - place];
+    if (!cell || cell.matches('.col') !== isDigit) { cell = document.createElement('span'); if (isDigit) { cell.className = 'col'; cell.style.setProperty('--d', 0); cell.innerHTML = '0123456789'.replace(/./g, '<i>$&</i>'); } }
+    if (isDigit) { cell.style.setProperty('--place', place); requestAnimationFrame(() => cell.style.setProperty('--d', c)); } else cell.textContent = c;
+    return cell;
+  });
+  el.strip.replaceChildren(...cells);
+}
+const el = document.querySelector('.roll'); let n = 1284; roll(el, n);
+for (const b of document.querySelectorAll('[data-add]')) b.onclick = () => roll(el, n += Number(b.dataset.add));
+</script>

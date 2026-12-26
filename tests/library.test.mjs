@@ -29,7 +29,7 @@ test('the project name changes the order, and the same name repeats it', () => {
   const top = (seed) => search('fonts', [], { filters: { role: 'display' }, limit: 6, seed }).results.map((f) => f.name).join();
   assert.equal(top('Kiln'), top('Kiln')); assert.equal(new Set(['Kiln', 'Harbour', 'Ledger', 'Orchard'].map(top)).size, 4);
 });
-test('every record prints in short and full form', () => { for (const s of SETS) for (const full of [false, true]) { const text = print(s, all[s], { full }); assert.ok(!/undefined|\[object/.test(text), `${s}: ${text.match(/.*(undefined|\[object).*/)?.[0]}`); } });
+test('every record prints in short and full form', () => { for (const s of SETS) for (const full of [false, true]) { const text = print(s, all[s], { full }); assert.ok(!/undefined|\[object [A-Z]/.test(text), `${s}: ${text.match(/.*(undefined|\[object [A-Z]).*/)?.[0]}`); } });
 
 test('font records say whether numbers line up, and languages are found by name', () => {
   const tabular = search('fonts', ['dashboard'], { filters: { figures: 'tabular', script: 'ukrainian' }, limit: 50 });

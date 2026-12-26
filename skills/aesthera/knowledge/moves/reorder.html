@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rows travel to their new place</title>
+<!-- When a list is sorted or filtered, each row slides from where it was to where it is, so the eye can follow it. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+ul { list-style: none; margin: 16px 0 0; padding: 0; width: 360px; }
+li { display: flex; justify-content: space-between; padding: 12px 14px; margin-bottom: 6px; background: #eef1f4; border-radius: 8px; font-variant-numeric: tabular-nums; }
+</style>
+<main>
+<button type="button" data-by="name">By name</button> <button type="button" data-by="size">By size</button>
+<ul><li data-name="Harbour" data-size="12">Harbour <b>12</b></li><li data-name="Quarry" data-size="48">Quarry <b>48</b></li><li data-name="Mill" data-size="31">Mill <b>31</b></li><li data-name="Bridge" data-size="7">Bridge <b>7</b></li><li data-name="Orchard" data-size="26">Orchard <b>26</b></li></ul>
+</main>
+<script type="module">
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+// Measure, change the page, measure again, then play the difference. Works for any change of order or filter.
+function follow(items, change, { ms = 420, step = 18 } = {}) {
+  const was = new Map(items.map((el) => [el, el.getBoundingClientRect()])); change(); if (calm.matches) return;
+  items.forEach((el, i) => {
+    const a = was.get(el); const b = el.getBoundingClientRect(); if (!b.height || (a.x === b.x && a.y === b.y)) return;
+    el.animate([{ transform: `translate(${a.x - b.x}px, ${a.y - b.y}px)` }, { transform: 'none' }], { duration: ms, delay: Math.min(i, 6) * step, easing: 'cubic-bezier(.22, 1, .36, 1)', fill: 'backwards' });
+  });
+}
+const list = document.querySelector('ul');
+for (const b of document.querySelectorAll('[data-by]')) b.onclick = () => {
+  const items = [...list.children]; const k = b.dataset.by;
+  follow(items, () => list.append(...items.sort((x, y) => (k === 'size' ? y.dataset.size - x.dataset.size : x.dataset.name.localeCompare(y.dataset.name)))));
+};
+</script>

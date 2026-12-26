@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A needle swings and settles</title>
+<!-- A dial shows a level at a glance. The needle overshoots a little and settles, which reads as a real instrument. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+.dial { width: 320px; display: block; }
+.dial .arm { transform-box: view-box; transform-origin: 100px 100px; transform: rotate(calc(var(--level, .35) * 180deg - 90deg)); transition: transform 900ms linear(0, 0.099, 0.309, 0.537, 0.733, 0.879, 0.973, 1.025, 1.047, 1.049, 1.042, 1.031, 1.02, 1.011, 1.004, 1, 0.998, 0.998, 0.998, 0.998, 0.999, 0.999, 1, 1, 1, 1, 1); }
+.dial .done { stroke-dasharray: 1; stroke-dashoffset: calc(1 - var(--level, .35)); transition: stroke-dashoffset 700ms cubic-bezier(.22, 1, .36, 1); }
+output { display: block; margin: 4px 0 18px; text-align: center; font-size: 32px; font-weight: 700; font-variant-numeric: tabular-nums; }
+main { text-align: center; }
+@media (prefers-reduced-motion: reduce) { .dial * { transition: none; } }
+</style>
+<main>
+<svg class="dial" viewBox="0 0 200 112" fill="none" aria-hidden="true"><path d="M12 100a88 88 0 0 1 176 0" stroke="#d9dee3" stroke-width="12"/><path class="done" pathLength="1" d="M12 100a88 88 0 0 1 176 0" stroke="#1f5fbf" stroke-width="12"/><g class="arm"><path d="M97 100 100 26l3 74z" fill="#171717"/><circle cx="100" cy="100" r="8" fill="#171717"/></g></svg>
+<output>35%</output>
+<button type="button" data-to="0.82">Set to 82%</button> <button type="button" data-to="0.2">Set to 20%</button>
+</main>
+<script type="module">
+const dial = document.querySelector('.dial'); const out = document.querySelector('output');
+for (const b of document.querySelectorAll('[data-to]')) b.onclick = () => { dial.style.setProperty('--level', b.dataset.to); out.textContent = `${Math.round(b.dataset.to * 100)}%`; };
+</script>

@@ -279,6 +279,136 @@
    "use": "Receives form messages for a site without a server, and sends them on by email",
    "caution": "The free plan is described as for testing, with 50 messages a month. Do not send health or identity details through it",
    "checked": "2026-12-25"
+  },
+  {
+   "id": "sixtyfps",
+   "name": "60fps",
+   "url": "https://60fps.design",
+   "kind": "motion",
+   "use": "Recordings of movement in real apps, over 2,000 of them, sorted by app and by kind",
+   "caution": "Mostly phone apps; translate gestures to pointer and keyboard",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "designspells",
+   "name": "Design Spells",
+   "url": "https://www.designspells.com",
+   "kind": "motion",
+   "use": "Small surprising details in real products, with filters for desktop, animation, transition and button",
+   "caution": "Many are seasonal jokes; look for the ones that help",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "spottedinprod",
+   "name": "Spotted in Prod",
+   "url": "https://www.spottedinprod.com",
+   "kind": "motion",
+   "use": "Recordings of shipped app interactions, with staff picks",
+   "caution": "Phone apps",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "awwwards-animation",
+   "name": "Awwwards: animation",
+   "url": "https://www.awwwards.com/websites/animation/",
+   "kind": "motion",
+   "use": "Juried sites chosen for their animation",
+   "caution": "Leans towards spectacle; film a site before you learn from it",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "gsap-showcase",
+   "name": "GSAP showcase",
+   "url": "https://gsap.com/showcase/",
+   "kind": "motion",
+   "use": "Sites of the day, tagged by technique: scroll, text, SVG, reduced motion",
+   "caution": "Everything there uses GSAP; many effects now need only CSS",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "viewtransitions-demos",
+   "name": "View transition demos",
+   "url": "https://view-transitions.chrome.dev",
+   "kind": "motion",
+   "use": "Working examples of movement between states and pages, with browser support for each",
+   "caution": "Some demos need features that only one browser has",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "scrolldriven-demos",
+   "name": "Scroll-driven animation demos",
+   "url": "https://scroll-driven-animations.style",
+   "kind": "motion",
+   "use": "Working examples and a visual tool for choosing the range",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "material-motion",
+   "name": "Material motion",
+   "url": "https://m3.material.io/styles/motion/overview/how-it-works",
+   "kind": "motion",
+   "use": "A complete system of springs with a standard and an expressive scheme",
+   "caution": "Copying its values makes a page feel like a Google product",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "apple-motion",
+   "name": "Apple: motion",
+   "url": "https://developer.apple.com/design/human-interface-guidelines/motion",
+   "kind": "motion",
+   "use": "When movement helps, and why it must be brief, optional and easy to cancel",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "nng-duration",
+   "name": "Nielsen Norman: animation duration",
+   "url": "https://www.nngroup.com/articles/animation-duration/",
+   "kind": "motion",
+   "use": "Durations and easing with reasons, from usability research",
+   "caution": "From 2020; the principles hold",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "kowalski-motion",
+   "name": "Emil Kowalski: great animations",
+   "url": "https://emilkowal.ski/ui/great-animations",
+   "kind": "motion",
+   "use": "What makes interface movement feel right: speed, purpose, interruption",
+   "caution": "Written for apps, not for storytelling pages",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "rauno-interaction",
+   "name": "Rauno Freiberg: invisible details",
+   "url": "https://rauno.me/craft/interaction-design",
+   "kind": "motion",
+   "use": "Why some interactions feel natural: metaphor, momentum, frequency, novelty",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "krehel-details",
+   "name": "Jakub Krehel: details",
+   "url": "https://jakub.kr/writing/details-that-make-interfaces-feel-better",
+   "kind": "motion",
+   "use": "Small touches with examples: interruption, icon changes, quiet exits",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "vercel-guidelines",
+   "name": "Web Interface Guidelines",
+   "url": "https://vercel.com/design/guidelines",
+   "kind": "motion",
+   "use": "A checklist for behaviour, including movement, focus and loading states",
+   "caution": "Some rules are for React",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "easing-dev",
+   "name": "easing.dev",
+   "url": "https://www.easing.dev",
+   "kind": "motion",
+   "use": "Compare curves and springs, and copy them as CSS",
+   "checked": "2026-12-26"
   }
  ]
 }

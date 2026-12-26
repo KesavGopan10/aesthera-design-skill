@@ -1779,6 +1779,161 @@
     ]
    },
    "checked": "2026-12-25"
+  },
+  {
+   "id": "family",
+   "name": "Family",
+   "url": "https://family.co",
+   "industry": [
+    "finance"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "illustrated",
+    "motion-driven"
+   ],
+   "does": "A crypto wallet opens with a crowd of small drawn characters and coins on white, all in gentle motion around a plain sentence.",
+   "learn": "A cold subject becomes friendly when its objects are given characters. Two dozen parts share one slow curve of about a second, so the crowd reads as one movement.",
+   "watch": "63 animations run at once and the page weighs 15 MB. Take the idea of a crowd with one curve, with far fewer parts.",
+   "measured": {
+    "ground": "#ffffff",
+    "ink": "#474645",
+    "display": {
+     "family": "Family",
+     "size": 68,
+     "weight": "500",
+     "tracking": -0.02,
+     "lineHeight": 1.1
+    },
+    "textFace": "Inter",
+    "typeSizes": 11,
+    "structure": [
+     "bleed",
+     "grid3",
+     "halves",
+     "halves",
+     "list",
+     "mosaic"
+    ],
+    "kb": 14906,
+    "libraries": []
+   },
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "attio",
+   "name": "Attio",
+   "url": "https://attio.com",
+   "industry": [
+    "saas"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "minimalism",
+    "motion-driven"
+   ],
+   "does": "The product window works through a real request: a question is typed, an answer arrives, a table fills row by row while a short index beside it marks the step.",
+   "learn": "Let the product perform one task instead of describing six. Rows arrive about 140 ms apart and take 300 ms each, which is slow enough to read.",
+   "watch": "Between the scenes the page is quiet and close to other software sites. The performance carries it.",
+   "measured": {
+    "ground": "#fafafb",
+    "ink": "#242629",
+    "display": {
+     "family": "interDisplay",
+     "size": 96,
+     "weight": "600",
+     "tracking": -0.024,
+     "lineHeight": 1
+    },
+    "textFace": "inter",
+    "typeSizes": 14,
+    "structure": [
+     "halves",
+     "grid5",
+     "split",
+     "halves",
+     "bleed",
+     "grid4"
+    ],
+    "kb": 5184,
+    "libraries": []
+   },
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "opal",
+   "name": "Opal Electronics",
+   "url": "https://opalcamera.com",
+   "industry": [
+    "ecommerce"
+   ],
+   "surface": "experience",
+   "styles": [
+    "cinematic",
+    "minimalism"
+   ],
+   "does": "A black page, then a title that types itself, then a photograph of the workshop table comes up like a light behind the text.",
+   "learn": "One slow order of events (name, words, picture) makes a short letter feel like an occasion. It uses three type sizes and nothing else.",
+   "watch": "The first second is almost black. That suits an announcement, not a shop where people came to buy.",
+   "measured": {
+    "ground": "#000000",
+    "ink": "#ffffff",
+    "display": {
+     "family": "Die Grotesk C",
+     "size": 49,
+     "weight": "400",
+     "tracking": 0.02,
+     "lineHeight": 1.1
+    },
+    "textFace": "Die Grotesk C",
+    "typeSizes": 3,
+    "structure": [
+     "column",
+     "bleed"
+    ],
+    "kb": 2699,
+    "libraries": []
+   },
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "things",
+   "name": "Things",
+   "url": "https://culturedcode.com/things/",
+   "industry": [
+    "saas"
+   ],
+   "surface": "persuade",
+   "styles": [
+    "minimalism",
+    "spatial"
+   ],
+   "does": "A large app window lies at an angle below the opening and turns upright as you scroll, then appears again across four devices.",
+   "learn": "Treat the software as an object with weight. One turn, tied to the visitor's own scrolling, does more than ten sections that fade in.",
+   "watch": "The movement needs a large, sharp picture of a product that is good to look at.",
+   "measured": {
+    "ground": "#f2f5f7",
+    "ink": "#303336",
+    "display": {
+     "family": "ui-sans-serif",
+     "size": 36,
+     "weight": "700",
+     "tracking": 0,
+     "lineHeight": 1
+    },
+    "textFace": "ui-sans-serif",
+    "typeSizes": 9,
+    "structure": [
+     "column",
+     "split",
+     "column+media",
+     "grid4",
+     "list",
+     "halves"
+    ],
+    "libraries": []
+   },
+   "checked": "2026-12-26"
   }
  ]
 }

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panels are dealt from one stack</title>
+<!-- On arrival the panels leave one small stack and land in their places, so the screen is set like a table. Once per visit, under a second, and clicks work at once. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+.table { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-auto-rows: 130px; gap: 14px; width: min(860px, 92vw); }
+.table > * { padding: 16px; border-radius: 14px; background: #eef1f4; } .table > :first-child { grid-row: span 2; background: #20324a; color: #fff; }
+@media (max-width: 640px) { .table { grid-template-columns: 1fr 1fr; } .table > :first-child { grid-column: 1 / -1; } }
+</style>
+<main class="table"><section>Now</section><section>Waiting</section><section>Kept</section><section>Recent</section><section>Notes</section></main>
+<script type="module">
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+function deal(cards, { from = cards[0], step = 55, ms = 720 } = {}) {
+  if (calm.matches) return; const o = from.getBoundingClientRect(); const cx = o.x + o.width / 2; const cy = o.y + o.height / 2;
+  cards.forEach((el, i) => {
+    const r = el.getBoundingClientRect(); const dx = cx - (r.x + r.width / 2); const dy = cy - (r.y + r.height / 2);
+    el.animate([{ transform: `translate(${dx}px, ${dy}px) rotate(${(i % 2 ? 1 : -1) * (4 + i)}deg) scale(.72)`, opacity: 0 }, { opacity: 1, offset: 0.25 }, { transform: 'none', opacity: 1 }], { duration: ms, delay: Math.min(i, 7) * step, easing: 'linear(0, 0.099, 0.309, 0.537, 0.733, 0.879, 0.973, 1.025, 1.047, 1.049, 1.042, 1.031, 1.02, 1.011, 1.004, 1, 0.998, 0.998, 0.998, 0.998, 0.999, 0.999, 1, 1, 1, 1, 1)', fill: 'backwards' });
+  });
+}
+deal([...document.querySelectorAll('.table > *')]);
+</script>

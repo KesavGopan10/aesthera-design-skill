@@ -1,5 +1,19 @@
 # What was tested, and what was not
 
+## Version 1.1.0, 26 December 2026
+
+The first person who tried a redesign found it plainer than their old page, and the ideas they got on a second try average. This version was made to fix that.
+
+| Check | Result |
+|---|---|
+| Automatic tests | All pass |
+| All 23 example movements, filmed | Each one moves, and none travels for people who switch motion off (four were filmed that way) |
+| One redesign request for an invented app, done by a separate agent | Three clearly different, moving mock-ups. It stopped for a choice and changed none of the project's files |
+
+That is **one trial on one app**. It took about 24 minutes and 280,000 tokens, and it ended at the mock-ups: building the chosen one from start to finish has not been tried with this version. The figures below come from version 1.0.0 and were not measured again.
+
+## Version 1.0.0
+
 Tested on 25 December 2026, on one Windows 11 computer with Node 22 and Chrome.
 
 | Check | Result |

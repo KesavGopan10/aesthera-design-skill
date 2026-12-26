@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-export const SETS = ['styles', 'fonts', 'references', 'components', 'trends', 'platform', 'sources', 'tells'];
+export const SETS = ['styles', 'fonts', 'references', 'components', 'trends', 'moves', 'platform', 'sources', 'tells'];
 const pathOf = (set) => fileURLToPath(new URL(`../../knowledge/data/${set}.json`, import.meta.url));
 export const load = (set) => JSON.parse(readFileSync(pathOf(set), 'utf8'));
 
@@ -28,8 +28,8 @@ const SAME = {
 const words = (v) => String(v ?? '').toLowerCase().normalize('NFKD').split(/[^\p{L}\p{N}.]+/u).filter(Boolean);
 const flat = (v) => (v && typeof v === 'object' ? Object.values(v).map(flat).join(' ') : String(v ?? ''));
 
-const WEIGHT = { mood: 6, type: 0.4, build: 0.4, faces: 0.4, motion: 0.4, layout: 0.4, components: 0.4, color: 1.5, look: 1.5, id: 6, name: 6, title: 6, industry: 5, category: 4, group: 3, kind: 4, role: 3, feels: 4, good: 3, suits: 4, styles: 4, essence: 3, status: 3, use: 2, frameworks: 3, does: 2 };
-const SKIP = new Set(['checked', 'url', 'docs', 'repo', 'install', 'version', 'released', 'peer', 'cliche', 'avoid', 'watch', 'caution', 'measured', 'licence', 'pair', 'mixes', 'refs']);
+const WEIGHT = { mood: 6, type: 0.4, build: 0.4, faces: 0.4, motion: 0.4, layout: 0.4, components: 0.4, color: 1.5, look: 1.5, id: 6, name: 6, title: 6, industry: 5, category: 4, group: 3, kind: 4, role: 3, feels: 4, good: 3, suits: 4, where: 4, job: 3, verbs: 5, styles: 4, essence: 3, status: 3, use: 2, frameworks: 3, does: 2 };
+const SKIP = new Set(['checked', 'url', 'docs', 'repo', 'install', 'version', 'released', 'peer', 'cliche', 'avoid', 'watch', 'caution', 'measured', 'licence', 'pair', 'mixes', 'refs', 'file', 'play', 'seen']);
 
 /** A small repeatable number from a string, so equal matches come in a different order per project. */
 function seeded(text) {
@@ -88,6 +88,7 @@ export function search(set, query, { filters = {}, limit = 5, seed } = {}) {
   return { total: scored.length, results, also, unmatched: terms.filter((t) => !matched.has(t)), weak: terms.length > 1 && scored.length > 0 && (scored[0].hits < terms.length / 2 || (scored[0].hits === terms.length / 2 && scored[0].top < 4)) };
 }
 
+const skillFile = (path) => fileURLToPath(new URL(`../../${path}`, import.meta.url)).replaceAll('\\', '/');
 const line = (label, value) => (value && value.length !== 0 ? `   ${label}: ${Array.isArray(value) ? value.join(', ') : value}` : null);
 const FORMAT = {
   styles: (i) => [`${i.name}  [${i.id}, ${i.group}]  ${i.essence}`, line('mood', i.mood), line('look', i.look), line('type', i.type), line('faces to consider', i.faces), line('colour', i.color), line('layout', i.layout), line('parts', i.components), line('motion', i.motion), line('suits', i.suits), line('avoid when', i.avoid), line('build', i.build), line('lazy version', i.cliche), line('seen at', i.refs), line('mixes with', i.mixes)],
@@ -95,11 +96,12 @@ const FORMAT = {
   references: (i) => [`${i.name}  ${i.url}  [${i.id}; ${i.industry.join(', ')}; ${i.surface}]`, line('does', i.does), line('learn', i.learn), line('watch out', i.watch), line('styles', i.styles), line('measured', JSON.stringify(i.measured)), line('seen on', i.checked)],
   components: (i) => [`${i.name}  [${i.category}; ${i.frameworks.join(', ')}]  ${i.does}`, line('licence', `${i.licence}${i.licenceKind === 'open' ? '' : `  << ${i.licenceKind.toUpperCase()}: tell the person`}`), line('install', i.install), line('version', i.version && `${i.version}, released ${i.released}`), line('needs', i.peer), line('cost', i.cost), line('caution', i.caution), line('docs', i.docs), line('code', i.repo), line('checked', i.checked)],
   trends: (i) => [`${i.name}  [${i.id}, ${i.status}]  ${i.what}`, line('looks like', i.looks), line('why now', i.why), line('use when', i.use), line('avoid when', i.avoid), line('build', i.how), line('tools', i.tech), line('seen at', i.refs), line('care', i.care), line('observed', i.checked)],
+  moves: (i) => [`${i.name}  [${i.id}, ${i.level}]  ${i.job}`, line('code', skillFile(i.file)), line('use for', i.use), line('avoid when', i.avoid), line('verbs', i.verbs), line('feels', i.feels), line('where', i.where), line('built with', i.needs), line('see it move', `film ${skillFile(i.file)}${i.play ? ` --on "${i.play}"` : ''}`), line('seen at', i.seen), line('filmed on', i.checked)],
   platform: (i) => [`${i.name}  [${i.baseline}${i.since ? ` since ${i.since}` : ''}; ${i.use}]  ${i.advice}`, line('support', i.url), line('checked', i.checked)],
   sources: (i) => [`${i.name}  ${i.url}  [${i.kind}]  ${i.use}`, line('note', i.caution)],
   tells: (i) => [`${i.id} ${i.title}  [${i.group}, weight ${i.weight}]`, line('why', i.why), line('instead', i.instead), line('fine when', i.ok)],
 };
-const SHORT = { styles: 5, fonts: 6, references: 4, components: 9, trends: 5, platform: 2, sources: 2, tells: 4 };
+const SHORT = { styles: 5, fonts: 6, references: 4, components: 9, trends: 5, moves: 4, platform: 2, sources: 2, tells: 4 };
 
 export function print(set, results, { full = false } = {}) {
   return results.map((item) => {

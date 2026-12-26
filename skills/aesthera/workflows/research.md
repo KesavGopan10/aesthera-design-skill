@@ -50,6 +50,37 @@ name · what it looks like · why it is appearing · where it helps · where it 
 
 Say how many sites you looked at and how you chose them. Advise on whether to use a trend for **this** project; often the answer is no.
 
+## Movement
+
+People ask for "better animation" when they mean one of three things: the page feels dead, the product is hard to picture, or they saw something they envy. Find out which, then look.
+
+1. **Start from the subject's verb**, not from an effect. `knowledge/motion.md` explains how.
+2. **Search the moves**: `find moves <verb, need or subject>`, with `--level calm|expressive|showpiece` or `--where dashboard`. Each has code that was filmed and works.
+3. **Look outside**: `find sources motion` lists galleries of recorded interactions, working demos and the best writing on the subject. For apps, look at phone interactions too, and translate the gesture to a pointer and a key.
+4. **Film three to five live examples.** Screenshots of a moving page teach nothing.
+
+   ```
+   film <address>                         the arrival
+   film <address> --on "scroll 3000" --for 2500
+   film <address> --on "hover <part>" --near "<part>"
+   ```
+
+   Go beyond the obvious field. A bank can learn from a game's reward, a tool from an instrument panel.
+5. **Write each one down as a scene**:
+
+| | |
+|---|---|
+| **What leads** | the one thing the eye follows |
+| **Order** | what starts when, in milliseconds |
+| **Curve and time** | from the report, not from memory |
+| **What it tells the visitor** | if it is nothing, look elsewhere |
+| **For us** | the same mechanism, drawn with our material |
+| **Cost** | libraries, weight, what happens with reduced motion |
+
+6. **Choose one moment and a quiet layer**, and say what you left out.
+
+If a site answers with a robot check or a sign-in page, nothing was filmed. Say so and use another.
+
 ## Components and libraries
 
 `find components <need> --category <3d|motion|effects|foundation|scroll|transition|data|icons>`

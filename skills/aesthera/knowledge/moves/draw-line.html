@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The line draws itself</title>
+<!-- A chart line, a route or a signature is drawn from its start to now, then its last point answers. Once, on arrival. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+svg { width: min(640px, 90vw); display: block; }
+.line { stroke: #1f5fbf; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+@media (prefers-reduced-motion: no-preference) {
+  .line { stroke-dasharray: 1; animation: draw 1100ms cubic-bezier(.65, .05, .36, 1) both; }
+  .fill { animation: come 500ms 700ms ease-out both; }
+  .now { transform-box: fill-box; transform-origin: center; animation: pop 520ms 1000ms linear(0, 0.099, 0.309, 0.537, 0.733, 0.879, 0.973, 1.025, 1.047, 1.049, 1.042, 1.031, 1.02, 1.011, 1.004, 1, 0.998, 0.998, 0.998, 0.998, 0.999, 0.999, 1, 1, 1, 1, 1) both; }
+}
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes come { from { opacity: 0; } }
+@keyframes pop { from { transform: scale(0); } }
+</style>
+<main><svg viewBox="0 0 640 240" fill="none" role="img" aria-label="Rises from 12 to 48 over eight weeks, with a dip in week four">
+<path class="fill" d="M10 200 95 176 180 184 265 122 350 150 435 92 520 70 620 34V230H10z" fill="#e4edf9"/>
+<path class="line" pathLength="1" d="M10 200 95 176 180 184 265 122 350 150 435 92 520 70 620 34"/>
+<g class="now"><circle cx="620" cy="34" r="9" fill="#1f5fbf"/><circle cx="620" cy="34" r="4" fill="#fff"/></g>
+</svg></main>

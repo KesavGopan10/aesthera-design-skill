@@ -6,7 +6,7 @@ For someone who has never made a website, or says they do not know where to begi
 
 Do steps 2 to 5 of `direction.md` for yourself, with `knowledge/anti-slop.md` in mind. Leave the other guides for later. Then send one short message, about 300 words, that holds:
 
-1. **One picture of three ideas.** Make a small HTML sheet with three phone screens side by side, using their real trade, name and place. Under each, one sentence on how it works and one "best if". Run `render <sheet> --full --widths 1280`, look at the picture yourself, then attach it.
+1. **One picture of three ideas.** Make three small mock-ups with their real trade, name and place, as in `mockup.md`. Run `mockup a.html b.html c.html`, look at `sheet.png` yourself and improve the weakest one, then attach it. Under it, one sentence on how each works and one "best if". Tell them how to open `index.html` to see the ideas move.
 2. **Your pick**, with one reason about their customers.
 3. **At most two questions**, easy to answer from memory. "Which one do you like?" counts as one, and "you choose" is a fine answer. State your other guesses so that they can correct them.
 4. **What to collect**: photographs (how to take them), prices, times, names. Rough notes are fine.

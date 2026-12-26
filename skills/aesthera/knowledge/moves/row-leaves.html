@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A row leaves, and can come back</title>
+<!-- The finished row slides away, the others close the gap, and an undo stays for a few seconds. Undo puts it back where it was. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+ul { list-style: none; margin: 0; padding: 0; width: 380px; }
+li { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 14px; margin-bottom: 6px; background: #eef1f4; border-radius: 10px; }
+li button { min-height: 32px; width: 32px; padding: 0; border-radius: 50%; }
+.undo { display: flex; gap: 14px; align-items: center; min-height: 52px; margin: 14px 0 0; opacity: 0; translate: 0 10px; visibility: hidden; transition: opacity 180ms, translate 260ms cubic-bezier(.22, 1, .36, 1), visibility 0s 200ms; }
+.undo.on { opacity: 1; translate: 0; visibility: visible; transition-delay: 0s; }
+@media (prefers-reduced-motion: reduce) { .undo { transition: none; } }
+</style>
+<main>
+<ul><li><button type="button" aria-label="Finish: Send the invoice"></button>Send the invoice</li><li><button type="button" aria-label="Finish: Call the printer"></button>Call the printer</li><li><button type="button" aria-label="Finish: Order paper"></button>Order paper</li><li><button type="button" aria-label="Finish: Book the van"></button>Book the van</li></ul>
+<p class="undo" role="status"><span>Done.</span><button type="button">Undo</button></p>
+</main>
+<script type="module">
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const list = document.querySelector('ul'); const bar = document.querySelector('.undo'); let last; let timer;
+const ease = 'cubic-bezier(.22, 1, .36, 1)';
+function settle(change) {
+  const rows = [...list.children]; const was = rows.map((r) => r.getBoundingClientRect().y); change(); if (calm.matches) return;
+  rows.forEach((r, i) => { const d = was[i] - r.getBoundingClientRect().y; if (d && r.isConnected) r.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: 320, easing: ease }); });
+}
+list.onclick = async (e) => {
+  const row = e.target.closest('button')?.closest('li'); if (!row || row.leaving) return; row.leaving = true;
+  if (!calm.matches) await row.animate([{ transform: 'none', opacity: 1 }, { transform: 'translateX(48px)', opacity: 0 }], { duration: 200, easing: 'ease-in', fill: 'forwards' }).finished;
+  last = { row, before: row.nextElementSibling }; settle(() => row.remove());
+  bar.classList.add('on'); bar.querySelector('button').focus(); clearTimeout(timer); timer = setTimeout(() => bar.classList.remove('on'), 6000);
+};
+bar.querySelector('button').onclick = () => {
+  const { row, before } = last; row.getAnimations().forEach((a) => a.cancel()); row.leaving = false; settle(() => list.insertBefore(row, before?.isConnected ? before : null));
+  if (!calm.matches) row.animate([{ transform: 'translateX(48px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 320, easing: ease });
+  bar.classList.remove('on'); row.querySelector('button').focus();
+};
+</script>

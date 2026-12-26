@@ -9,7 +9,9 @@
 3. **Second defaults**: cream paper with a serif and a clay accent, near-black with one acid colour, newspaper hairlines with tiny capitals and 01 / 02 / 03, monospace labels, film grain.
 4. **Third defaults** are forming now: pixel fonts on ordinary pages, one shiny object beside a serif, fake catalogue numbers, "FIG. 1" captions, notes in handwriting.
 
-Avoiding a list always leads to the next list. So use this page to **notice**, and the subject to **decide**.
+5. **The empty page.** Someone avoids all of the above and has nothing left: pale ground, one text size, an even list, no colour, no movement. It cannot be accused of anything, and nobody would choose it.
+
+Avoiding a list always leads to the next list. So use this page to **notice**, and the subject to **decide**. A default pattern that you remove leaves a hole. Fill it with something from the subject that does the same job better: if a violet greeting card goes, the greeting, the colour and the warmth must come back in another form.
 
 ## The four questions
 

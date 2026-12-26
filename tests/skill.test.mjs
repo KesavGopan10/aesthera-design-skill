@@ -25,7 +25,7 @@ test('every file it points to exists, and every guide is pointed to', () => {
 });
 test('every pattern id is explained in the guide', () => { const text = read('knowledge/anti-slop.md'); for (const t of load('tells').items) assert.match(text, new RegExp(`\\b${t.id}\\b`), t.id); });
 test('every command named in the guides exists', () => {
-  const cli = read('scripts/aesthera.mjs'); const names = [...cli.matchAll(/^  async (\w+)\(/gm)].map((m) => m[1]); assert.equal(names.length, 12);
+  const cli = read('scripts/aesthera.mjs'); const names = [...cli.matchAll(/^  async (\w+)\(/gm)].map((m) => m[1]); assert.equal(names.length, 14);
   for (const n of names) assert.ok(main.includes(`\`${n}`), `${n} is missing from SKILL.md`);
 });
 test('plugin files agree with the skill', () => {

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Each tile acts out what it does</title>
+<!-- Pointing at a tool, or reaching it by keyboard, makes its picture do the job in miniature. Every tile moves differently because every tool is different. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+.tools { display: grid; grid-template-columns: repeat(3, 210px); gap: 14px; } .tools a { display: grid; gap: 14px; padding: 18px; border-radius: 16px; background: #eef1f4; color: inherit; text-decoration: none; font-weight: 600; }
+.tools svg { width: 100%; height: 90px; fill: none; stroke: #171717; stroke-width: 5; stroke-linecap: round; } .tools path, .tools g { transition: transform 480ms linear(0, 0.099, 0.309, 0.537, 0.733, 0.879, 0.973, 1.025, 1.047, 1.049, 1.042, 1.031, 1.02, 1.011, 1.004, 1, 0.998, 0.998, 0.998, 0.998, 0.999, 0.999, 1, 1, 1, 1, 1), opacity 240ms; transition-delay: calc(var(--i, 0) * 45ms); transform-box: view-box; }
+.tidy path { transform: translateX(var(--off)); } .tidy:is(:hover, :focus-visible) path { transform: none; }
+.clock .hand { transform-origin: 60px 40px; } .clock:is(:hover, :focus-visible) .hand { transform: rotate(var(--by)); transition-duration: 900ms; }
+.lock .bow { transform: translateY(-9px); } .lock:is(:hover, :focus-visible) .bow { transform: none; }
+.lock .key { transform-origin: 60px 58px; } .lock:is(:hover, :focus-visible) .key { transform: rotate(90deg); transition-delay: 160ms; }
+@media (max-width: 720px) { .tools { grid-template-columns: 1fr; } } @media (prefers-reduced-motion: reduce) { .tools path, .tools g { transition: none; } }
+</style>
+<main class="tools">
+<a class="tidy" href="#format"><svg viewBox="0 0 120 80" aria-hidden="true"><path style="--off:9px" d="M20 14h34"/><path style="--off:-14px;--i:1" d="M34 31h52"/><path style="--off:11px;--i:2" d="M34 48h38"/><path style="--off:-6px;--i:3" d="M20 65h22"/></svg>Tidy the lines</a>
+<a class="clock" href="#time"><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M60 8a32 32 0 1 1-.1 0"/><path class="hand" style="--by:360deg" d="M60 40V18"/><path class="hand" style="--by:120deg" d="M60 40h14"/></svg>Convert a time</a>
+<a class="lock" href="#lock"><svg viewBox="0 0 120 80" aria-hidden="true"><path class="bow" d="M44 38V26a16 16 0 0 1 32 0v12"/><path d="M36 38h48v34H36z" fill="#eef1f4"/><g class="key"><path d="M60 50v14"/></g></svg>Make a password</a>
+</main>

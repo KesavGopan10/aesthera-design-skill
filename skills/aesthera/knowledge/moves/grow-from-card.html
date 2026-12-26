@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A card grows into its panel</title>
+<!-- The panel comes out of the card that was pressed and goes back into it, so nobody wonders where it came from. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+.tiles { display: grid; grid-template-columns: repeat(3, 180px); gap: 16px; }
+.tile { min-height: 130px; padding: 16px; text-align: left; display: grid; align-content: end; background: #eef1f4; border: 0; border-radius: 14px; }
+dialog { width: min(620px, 92vw); min-height: 380px; padding: 28px; border: 0; border-radius: 22px; background: #eef1f4; color: inherit; }
+dialog::backdrop { background: rgb(0 0 0 / .35); }
+::view-transition-group(opened) { animation-duration: 420ms; animation-timing-function: cubic-bezier(.22, 1, .36, 1); }
+::view-transition-old(opened), ::view-transition-new(opened) { height: 100%; width: 100%; object-fit: cover; object-position: 0 0; border-radius: 18px; overflow: clip; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 180ms; }
+@media (max-width: 640px) { .tiles { grid-template-columns: 1fr; } }
+</style>
+<main class="tiles">
+<button type="button" class="tile">First card</button>
+<button type="button" class="tile">Second card</button>
+<button type="button" class="tile">Third card</button>
+</main>
+<dialog aria-labelledby="t"><h2 id="t"></h2><p>The panel holds the detail.</p><button type="button" class="close">Close</button></dialog>
+<script type="module">
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const panel = document.querySelector('dialog'); let from;
+const change = (run) => (document.startViewTransition && !calm.matches ? document.startViewTransition(run) : (run(), null));
+async function open(card) {
+  from = card; card.style.viewTransitionName = 'opened';
+  const t = change(() => { card.style.viewTransitionName = ''; panel.style.viewTransitionName = 'opened'; panel.querySelector('h2').textContent = card.textContent; panel.showModal(); });
+  await t?.finished; panel.style.viewTransitionName = '';
+}
+async function shut() {
+  panel.style.viewTransitionName = 'opened';
+  const t = change(() => { panel.style.viewTransitionName = ''; from.style.viewTransitionName = 'opened'; panel.close(); });
+  await t?.finished; from.style.viewTransitionName = '';
+}
+for (const c of document.querySelectorAll('.tile')) c.onclick = () => open(c);
+panel.querySelector('.close').onclick = shut;
+panel.addEventListener('cancel', (e) => { e.preventDefault(); shut(); });
+</script>

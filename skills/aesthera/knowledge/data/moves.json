@@ -1,0 +1,812 @@
+{
+ "about": "Movements to build with. Each has a small working page in knowledge/moves that was opened and filmed on the date given. They are bare on purpose: take the mechanism, and draw it with the material of the project.",
+ "items": [
+  {
+   "id": "count-roll",
+   "name": "Digits roll to a new value",
+   "level": "calm",
+   "where": [
+    "app",
+    "dashboard",
+    "shop",
+    "pricing"
+   ],
+   "job": "Shows that a number changed, and by how much",
+   "verbs": [
+    "count",
+    "tally",
+    "measure",
+    "weigh",
+    "score",
+    "meter",
+    "odometer",
+    "roll",
+    "turn"
+   ],
+   "feels": [
+    "mechanical",
+    "precise",
+    "lively"
+   ],
+   "use": "Counts, totals, prices and scores that change while the person watches",
+   "avoid": "Rolling up from zero on arrival; numbers that change every second",
+   "needs": "CSS transition, a little script",
+   "play": "click [data-add='358']",
+   "seen": "NumberFlow does this for React, Vue and Svelte: https://number-flow.barvian.me",
+   "file": "knowledge/moves/count-roll.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "grow-from-card",
+   "name": "A card grows into its panel",
+   "level": "calm",
+   "where": [
+    "app",
+    "dashboard",
+    "shop",
+    "portfolio"
+   ],
+   "job": "Shows where a panel came from and where it goes back to",
+   "verbs": [
+    "open",
+    "unfold",
+    "unwrap",
+    "zoom",
+    "expand",
+    "enlarge",
+    "lift",
+    "pick"
+   ],
+   "feels": [
+    "fluid",
+    "connected",
+    "physical"
+   ],
+   "use": "Opening details from a list, a board or a gallery",
+   "avoid": "The panel has no single source, or people open hundreds a day by keyboard",
+   "needs": "View transitions; opens at once without them",
+   "play": "click .tile:nth-child(2)",
+   "seen": "",
+   "file": "knowledge/moves/grow-from-card.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "reorder",
+   "name": "Rows travel to their new place",
+   "level": "calm",
+   "where": [
+    "app",
+    "dashboard",
+    "table",
+    "tool"
+   ],
+   "job": "Lets the eye follow items through a sort or filter",
+   "verbs": [
+    "sort",
+    "rank",
+    "shuffle",
+    "rearrange",
+    "file",
+    "arrange",
+    "queue"
+   ],
+   "feels": [
+    "orderly",
+    "clear"
+   ],
+   "use": "Lists under about 40 visible rows, boards, rankings",
+   "avoid": "Long tables where everything moves at once",
+   "needs": "Web Animations",
+   "play": "click [data-by='size']",
+   "seen": "",
+   "file": "knowledge/moves/reorder.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "travelling-marker",
+   "name": "The marker travels to the chosen tab",
+   "level": "calm",
+   "where": [
+    "app",
+    "navigation",
+    "dashboard",
+    "tool"
+   ],
+   "job": "Shows which view is chosen and where the last one was",
+   "verbs": [
+    "point",
+    "slide",
+    "track",
+    "follow",
+    "select",
+    "mark",
+    "tune",
+    "dial",
+    "plug"
+   ],
+   "feels": [
+    "crisp",
+    "tactile"
+   ],
+   "use": "Tabs, view switches, side navigation",
+   "avoid": "Two or fewer places, or items that wrap to several lines",
+   "needs": "clip-path transition",
+   "play": "click .set button:nth-child(3)",
+   "seen": "",
+   "file": "knowledge/moves/travelling-marker.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "needle",
+   "name": "A needle swings and settles",
+   "level": "expressive",
+   "where": [
+    "dashboard",
+    "app",
+    "landing",
+    "tool"
+   ],
+   "job": "Shows a level at a glance",
+   "verbs": [
+    "swing",
+    "tune",
+    "measure",
+    "gauge",
+    "weigh",
+    "turn",
+    "dial",
+    "level",
+    "pressure",
+    "balance"
+   ],
+   "feels": [
+    "instrumental",
+    "analogue",
+    "precise"
+   ],
+   "use": "One important level: load, progress of a day, stock, risk",
+   "avoid": "Several gauges side by side; exact comparison, where bars are better",
+   "needs": "CSS transition",
+   "play": "click [data-to='0.82']",
+   "seen": "",
+   "file": "knowledge/moves/needle.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "draw-line",
+   "name": "The line draws itself",
+   "level": "expressive",
+   "where": [
+    "dashboard",
+    "landing",
+    "story",
+    "map"
+   ],
+   "job": "Tells the story of a change in the order it happened",
+   "verbs": [
+    "draw",
+    "trace",
+    "sew",
+    "stitch",
+    "thread",
+    "write",
+    "route",
+    "plot",
+    "pour",
+    "flow",
+    "connect",
+    "sketch",
+    "cable",
+    "plug",
+    "wire"
+   ],
+   "feels": [
+    "calm",
+    "narrative",
+    "exact"
+   ],
+   "use": "One chart, route or signature that matters",
+   "avoid": "Every small chart on the page",
+   "needs": "CSS only",
+   "play": "",
+   "seen": "",
+   "file": "knowledge/moves/draw-line.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "press-confirm",
+   "name": "A button that works, then confirms",
+   "level": "calm",
+   "where": [
+    "app",
+    "form",
+    "shop",
+    "tool"
+   ],
+   "job": "Answers: did that work?",
+   "verbs": [
+    "press",
+    "stamp",
+    "seal",
+    "punch",
+    "click",
+    "sign",
+    "approve",
+    "push",
+    "lock",
+    "key",
+    "switch",
+    "tactile"
+   ],
+   "feels": [
+    "reassuring",
+    "tactile"
+   ],
+   "use": "Save, send, pay, copy",
+   "avoid": "Actions that finish at once; then show only the result",
+   "needs": "CSS transition, a little script",
+   "play": "click .go",
+   "seen": "",
+   "file": "knowledge/moves/press-confirm.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "row-leaves",
+   "name": "A row leaves, and can come back",
+   "level": "calm",
+   "where": [
+    "app",
+    "list",
+    "dashboard",
+    "tool"
+   ],
+   "job": "Shows what went, and offers the way back",
+   "verbs": [
+    "remove",
+    "tear",
+    "discard",
+    "archive",
+    "finish",
+    "complete",
+    "sweep",
+    "peel",
+    "cross"
+   ],
+   "feels": [
+    "tidy",
+    "forgiving",
+    "satisfying"
+   ],
+   "use": "Finishing tasks, archiving, removing from a basket",
+   "avoid": "Deletion that cannot be undone",
+   "needs": "Web Animations",
+   "play": "click li:nth-child(2) button",
+   "seen": "",
+   "file": "knowledge/moves/row-leaves.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "theme-spread",
+   "name": "A change of theme spreads from its switch",
+   "level": "expressive",
+   "where": [
+    "app",
+    "landing",
+    "portfolio",
+    "dashboard"
+   ],
+   "job": "Ties a change of the whole screen to its cause",
+   "verbs": [
+    "spread",
+    "ink",
+    "spill",
+    "flood",
+    "light",
+    "switch",
+    "dye",
+    "bleed",
+    "glow"
+   ],
+   "feels": [
+    "surprising",
+    "fluid"
+   ],
+   "use": "Theme, mode or season switches used now and then",
+   "avoid": "Controls pressed many times a minute",
+   "needs": "View transitions; changes at once without them",
+   "play": "click button",
+   "seen": "",
+   "file": "knowledge/moves/theme-spread.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "drag-throw",
+   "name": "A card can be thrown to its place",
+   "level": "expressive",
+   "where": [
+    "app",
+    "board",
+    "dashboard",
+    "tool"
+   ],
+   "job": "Makes sorting feel like handling real things",
+   "verbs": [
+    "throw",
+    "drag",
+    "toss",
+    "flick",
+    "swipe",
+    "spin",
+    "slide",
+    "pull",
+    "catch",
+    "plug",
+    "cable",
+    "drop",
+    "tactile"
+   ],
+   "feels": [
+    "physical",
+    "playful",
+    "direct"
+   ],
+   "use": "Boards, planners, image piles",
+   "avoid": "The only way to do the job: keep keys and buttons too",
+   "needs": "Pointer events and a small spring",
+   "play": "focus .card; press ArrowRight; press ArrowRight",
+   "seen": "",
+   "file": "knowledge/moves/drag-throw.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "deal-the-cards",
+   "name": "Panels are dealt from one stack",
+   "level": "expressive",
+   "where": [
+    "dashboard",
+    "app",
+    "portfolio",
+    "gallery"
+   ],
+   "job": "Sets the scene on arrival and shows that the panels belong together",
+   "verbs": [
+    "deal",
+    "scatter",
+    "lay",
+    "spread",
+    "hand",
+    "serve",
+    "plant",
+    "sow",
+    "place"
+   ],
+   "feels": [
+    "lively",
+    "theatrical",
+    "quick"
+   ],
+   "use": "The first screen of a visit, once",
+   "avoid": "Every return to the page; more than about eight panels",
+   "needs": "Web Animations",
+   "play": "",
+   "seen": "",
+   "file": "knowledge/moves/deal-the-cards.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "day-arc",
+   "name": "The panel knows what time it is",
+   "level": "expressive",
+   "where": [
+    "dashboard",
+    "app",
+    "landing",
+    "hospitality"
+   ],
+   "job": "Greets the person with something true: the hour",
+   "verbs": [
+    "rise",
+    "set",
+    "orbit",
+    "travel",
+    "turn",
+    "pass",
+    "wait",
+    "bake",
+    "grow",
+    "season",
+    "clock"
+   ],
+   "feels": [
+    "warm",
+    "atmospheric",
+    "alive"
+   ],
+   "use": "Home screens with a greeting, places with opening hours, travel, weather",
+   "avoid": "The hour has nothing to do with the subject",
+   "needs": "A registered CSS property and offset-path",
+   "play": "",
+   "seen": "",
+   "file": "knowledge/moves/day-arc.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "object-reacts",
+   "name": "An object from the subject answers",
+   "level": "expressive",
+   "where": [
+    "landing",
+    "form",
+    "app",
+    "empty state"
+   ],
+   "job": "Gives the page one character that notices the visitor",
+   "verbs": [
+    "look",
+    "lean",
+    "breathe",
+    "wake",
+    "greet",
+    "nod",
+    "blink",
+    "watch",
+    "listen",
+    "character"
+   ],
+   "feels": [
+    "playful",
+    "charming",
+    "curious"
+   ],
+   "use": "Empty states, sign-in, contact forms, small brands",
+   "avoid": "Grief, illness, emergencies; more than one per page",
+   "needs": "SVG and a little script",
+   "play": "hover #note; focus #note",
+   "seen": "Family fills its opening with small characters in constant play: https://family.co",
+   "file": "knowledge/moves/object-reacts.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "tile-shows-its-job",
+   "name": "Each tile acts out what it does",
+   "level": "expressive",
+   "where": [
+    "app",
+    "tool",
+    "dashboard",
+    "landing",
+    "features"
+   ],
+   "job": "Explains a tool before it is opened",
+   "verbs": [
+    "demonstrate",
+    "do",
+    "try",
+    "work",
+    "show",
+    "perform",
+    "convert"
+   ],
+   "feels": [
+    "clever",
+    "helpful",
+    "lively"
+   ],
+   "use": "Tool menus, feature lists, category tiles",
+   "avoid": "Tiles that would all get the same wiggle",
+   "needs": "CSS only",
+   "play": "hover .tidy; wait 300; hover .clock; wait 300; hover .lock",
+   "seen": "",
+   "file": "knowledge/moves/tile-shows-its-job.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "lines-from-mask",
+   "name": "The headline rises line by line",
+   "level": "expressive",
+   "where": [
+    "landing",
+    "editorial",
+    "portfolio",
+    "story"
+   ],
+   "job": "Gives the first sentence a beat to land",
+   "verbs": [
+    "reveal",
+    "print",
+    "rise",
+    "lift",
+    "curtain",
+    "announce",
+    "unveil"
+   ],
+   "feels": [
+    "confident",
+    "editorial",
+    "composed"
+   ],
+   "use": "One headline of two to five lines",
+   "avoid": "Every heading on the page; app screens used daily",
+   "needs": "Web Animations",
+   "play": "",
+   "seen": "",
+   "file": "knowledge/moves/lines-from-mask.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "words-light-up",
+   "name": "Words come to full strength as they are read",
+   "level": "expressive",
+   "where": [
+    "landing",
+    "story",
+    "editorial",
+    "product"
+   ],
+   "job": "Slows the reader down at the sentence that matters",
+   "verbs": [
+    "read",
+    "light",
+    "highlight",
+    "speak",
+    "tell",
+    "sing",
+    "recite"
+   ],
+   "feels": [
+    "cinematic",
+    "attentive"
+   ],
+   "use": "One short statement between busier sections",
+   "avoid": "Long text, or facts people came to look up",
+   "needs": "Scroll timelines; full strength without them",
+   "play": "scroll 1500",
+   "seen": "Apple uses it for product statements: https://www.apple.com/airpods-pro/",
+   "file": "knowledge/moves/words-light-up.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "window-performs",
+   "name": "The product does its job in front of you",
+   "level": "showpiece",
+   "where": [
+    "landing",
+    "product",
+    "software"
+   ],
+   "job": "Shows the product working instead of describing it",
+   "verbs": [
+    "type",
+    "print",
+    "compile",
+    "answer",
+    "process",
+    "demonstrate",
+    "run",
+    "cook",
+    "order"
+   ],
+   "feels": [
+    "convincing",
+    "clever",
+    "active"
+   ],
+   "use": "Software and services whose value is a sequence",
+   "avoid": "You would have to invent results or customers",
+   "needs": "Script, with a pause button",
+   "play": "",
+   "seen": "Attio plays out a question, an answer and a filling table: https://attio.com",
+   "file": "knowledge/moves/window-performs.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "pinned-steps",
+   "name": "One figure changes while the text goes by",
+   "level": "showpiece",
+   "where": [
+    "story",
+    "product",
+    "data",
+    "landing"
+   ],
+   "job": "Explains a process at the visitor's own pace",
+   "verbs": [
+    "explain",
+    "step",
+    "follow",
+    "assemble",
+    "teach",
+    "walk",
+    "build",
+    "make"
+   ],
+   "feels": [
+    "clear",
+    "narrative",
+    "guided"
+   ],
+   "use": "Three to six steps that change one picture",
+   "avoid": "Steps that do not share a picture",
+   "needs": "position: sticky and an observer",
+   "play": "scroll 1500",
+   "seen": "",
+   "file": "knowledge/moves/pinned-steps.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "rise-and-straighten",
+   "name": "The product rises and straightens",
+   "level": "expressive",
+   "where": [
+    "landing",
+    "product",
+    "portfolio"
+   ],
+   "job": "Turns a flat screenshot into an object, then lets people read it",
+   "verbs": [
+    "stand",
+    "tilt",
+    "raise",
+    "open",
+    "present",
+    "lift",
+    "straighten"
+   ],
+   "feels": [
+    "cinematic",
+    "solid"
+   ],
+   "use": "One large product picture just below the opening",
+   "avoid": "Several pictures on one page",
+   "needs": "Scroll timelines; upright without them",
+   "play": "scroll 700",
+   "seen": "Things lifts and turns its app window as you scroll: https://culturedcode.com/things/",
+   "file": "knowledge/moves/rise-and-straighten.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "layers-apart",
+   "name": "Layers separate to show what is inside",
+   "level": "showpiece",
+   "where": [
+    "product",
+    "landing",
+    "story",
+    "hardware"
+   ],
+   "job": "Answers: what is it made of?",
+   "verbs": [
+    "separate",
+    "explode",
+    "peel",
+    "slice",
+    "assemble",
+    "stack",
+    "fold",
+    "laminate",
+    "build"
+   ],
+   "feels": [
+    "technical",
+    "revealing",
+    "precise"
+   ],
+   "use": "Things with real layers: devices, clothes, buildings, stacks",
+   "avoid": "Ideas that have no parts; do not invent layers",
+   "needs": "Scroll timelines and 3D transforms; apart without them",
+   "play": "scroll 1300",
+   "seen": "",
+   "file": "knowledge/moves/layers-apart.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "depth-planes",
+   "name": "A place with near and far",
+   "level": "expressive",
+   "where": [
+    "landing",
+    "travel",
+    "hospitality",
+    "story"
+   ],
+   "job": "Makes a drawn place feel deep without 3D",
+   "verbs": [
+    "travel",
+    "walk",
+    "drift",
+    "fly",
+    "look",
+    "landscape",
+    "stage",
+    "move"
+   ],
+   "feels": [
+    "atmospheric",
+    "gentle",
+    "spatial"
+   ],
+   "use": "Places, journeys, seasons, one opening scene",
+   "avoid": "Text on the moving layers",
+   "needs": "Scroll timelines; still without them",
+   "play": "scroll 700",
+   "seen": "",
+   "file": "knowledge/moves/depth-planes.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "split-flap",
+   "name": "Letters flip like a departures board",
+   "level": "expressive",
+   "where": [
+    "landing",
+    "status",
+    "event",
+    "dashboard",
+    "transport"
+   ],
+   "job": "Announces a change of status",
+   "verbs": [
+    "flip",
+    "turn",
+    "announce",
+    "depart",
+    "arrive",
+    "stamp",
+    "print",
+    "change",
+    "call",
+    "key",
+    "type"
+   ],
+   "feels": [
+    "mechanical",
+    "nostalgic",
+    "urgent"
+   ],
+   "use": "Short words: status, times, scores, next event",
+   "avoid": "Sentences, or subjects with no link to boards or machines",
+   "needs": "Web Animations",
+   "play": "click button",
+   "seen": "",
+   "file": "knowledge/moves/split-flap.html",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "field-of-marks",
+   "name": "A field of marks bends around the pointer",
+   "level": "showpiece",
+   "where": [
+    "landing",
+    "portfolio",
+    "experience",
+    "brand"
+   ],
+   "job": "Gives a material a surface you can touch",
+   "verbs": [
+    "gather",
+    "scatter",
+    "swarm",
+    "sow",
+    "grow",
+    "form",
+    "crystallise",
+    "grain",
+    "dust",
+    "knead",
+    "spread"
+   ],
+   "feels": [
+    "tactile",
+    "hypnotic",
+    "organic"
+   ],
+   "use": "Subjects with many small parts: grass, thread, iron filings, seats",
+   "avoid": "Behind text; phones are the main audience, where nobody hovers",
+   "needs": "Canvas",
+   "play": "",
+   "seen": "",
+   "file": "knowledge/moves/field-of-marks.html",
+   "checked": "2026-12-26"
+  }
+ ]
+}

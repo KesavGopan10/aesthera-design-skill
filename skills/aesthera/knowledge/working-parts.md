@@ -6,7 +6,9 @@ Tables, panels, forms, baskets and tools that people use all day. Here the expec
 
 Returns desks, back offices, dashboards, booking lists. The visitor is a trained person doing the same thing two hundred times.
 
-- **Put the work first.** Counters, slogans and pictures shrink or go. The list starts near the top.
+- **Put the work first.** On a screen with a queue, slogans and pictures shrink or go, and the list starts near the top.
+- **A home screen is not a queue.** People arrive there, look around and leave for somewhere else. It should greet them, show the state of things at a glance, make the likely next step large and the rest easy to find. Give it colour, one strong focus and a planned moment. Do not turn it into an even list of links; that is what the navigation is for.
+- **Zero is a design.** "0 tasks" four times says nothing. Show what the space is for, or let it stay small until it has something to say.
 - **Watch one full round of the task** before you judge the screen: find a row, open it, change it, go to the next. The worst faults hide behind the first click.
 - **Say what just happened.** After every action the changed thing shows its new state where the person is looking, in words.
 - **Nothing moves under the pointer.** Opening a panel must not shift the row that was pressed or cover the column it changes.

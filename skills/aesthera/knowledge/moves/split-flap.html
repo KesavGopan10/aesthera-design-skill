@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letters flip like a departures board</title>
+<!-- A short status flips to its next value, letter by letter. For boards, times, counts and anything that arrives. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+button { font: inherit; min-height: 44px; padding: 0 18px; color: inherit; background: #fff; border: 1px solid #767676; border-radius: 8px; cursor: pointer; }
+:focus-visible { outline: 3px solid #1f5fbf; outline-offset: 3px; }
+.board { display: flex; gap: 4px; margin: 0 0 20px; font: 700 54px/1 ui-monospace, Consolas, monospace; } .flap { position: relative; width: 1.05em; height: 1.4em; display: grid; place-items: center; color: #ffd34d; background: #1c1c1c; border-radius: 6px; overflow: clip; perspective: 300px; } .flap::after { content: ''; position: absolute; inset: 50% 0 auto; height: 2px; background: #000; }
+</style>
+<main><p class="board" role="status">ON TIME</p><button type="button">Next status</button></main>
+<script type="module">
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const board = document.querySelector('.board'); const set = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ '; const size = 8; const states = ['ON TIME', 'BOARDING', 'DEPARTED']; let n = 0;
+const cells = [...Array(size)].map(() => Object.assign(document.createElement('span'), { className: 'flap', ariaHidden: 'true' }));
+function show(text, { ms = 70, step = 45 } = {}) {
+  board.replaceChildren(Object.assign(document.createElement('span'), { textContent: text, style: 'position:absolute;clip-path:inset(50%)' }), ...cells);
+  cells.forEach(async (cell, i) => { const to = text[i] ?? ' '; if (cell.textContent === to || calm.matches) { cell.textContent = to; return; } await new Promise((ok) => setTimeout(ok, i * step));
+    const at = Math.max(0, set.indexOf(to)); for (let k = 5; k >= 0; k--) { cell.textContent = set[(at - k + set.length) % set.length]; await cell.animate([{ transform: 'rotateX(-80deg)' }, { transform: 'none' }], { duration: ms, easing: 'ease-out' }).finished; } });
+}
+show(states[0]); document.querySelector('button').onclick = () => show(states[++n % states.length]);
+</script>
