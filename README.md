@@ -82,6 +82,14 @@ You do not need to know anything about design. It explains its choices in plain 
 
 You need [Node 22 or newer](https://nodejs.org), and Chrome, Edge, Brave or Chromium. Nothing else is installed.
 
+**One line for any of them.** Type it in a terminal, then choose your app. This installer needs Node 22.20 or newer:
+
+```
+npx skills add KesavGopan10/aesthera-design-skill
+```
+
+It comes from [skills.sh](https://skills.sh/KesavGopan10/aesthera-design-skill/aesthera), the open skills directory. Or use one of the ways below.
+
 **Claude Code.** Type these two lines inside it:
 
 ```
@@ -113,7 +121,7 @@ Start a new session and ask in your own words.
 | "Is this page any good?" | A verdict, a score and what to change |
 | "I know nothing about design. Where do I start?" | A plain-language start |
 
-To call it by name, type `/aesthera` in Claude Code and Cursor (`/aesthera:aesthera` if you installed the plugin), `$aesthera-website-design` in Codex, or `/aesthera-website-design` in Antigravity. It keeps its decisions in `.aesthera/design.json` in your project, so the next session continues in the same style.
+To call it by name, type `/aesthera` in Claude Code and Cursor (`/aesthera:aesthera` if you installed the plugin), `$aesthera-website-design` in Codex, or `/aesthera-website-design` in Antigravity. With the one-line install, the name is `aesthera` in every app. It keeps its decisions in `.aesthera/design.json` in your project, so the next session continues in the same style.
 
 <details>
 <summary><b>Run its checks yourself</b></summary>
